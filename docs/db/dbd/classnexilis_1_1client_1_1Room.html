@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -135,6 +135,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a42474b41292801b79a3af58caeb1cfb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a32b7eb9268adb74f17508dbc3d815599" id="r_a32b7eb9268adb74f17508dbc3d815599"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="../../d8/d6a/classnexilis_1_1client_1_1ClientSession.html">ClientSession</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a32b7eb9268adb74f17508dbc3d815599">getClients</a> () const</td></tr>
 <tr class="separator:a32b7eb9268adb74f17508dbc3d815599"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a7cf92329bd2a26709b8c11558ef2ac" id="r_a1a7cf92329bd2a26709b8c11558ef2ac"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; std::string &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a1a7cf92329bd2a26709b8c11558ef2ac">getAvailableTeams</a> () const</td></tr>
+<tr class="separator:a1a7cf92329bd2a26709b8c11558ef2ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8d03f1b2e433808ac5ca0b12a4cbbd2" id="r_aa8d03f1b2e433808ac5ca0b12a4cbbd2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#aa8d03f1b2e433808ac5ca0b12a4cbbd2">setAvailableTeams</a> (std::vector&lt; std::string &gt; teams)</td></tr>
+<tr class="separator:aa8d03f1b2e433808ac5ca0b12a4cbbd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4bddda3d4ddec02fcfedaeb806f7114a" id="r_a4bddda3d4ddec02fcfedaeb806f7114a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a4bddda3d4ddec02fcfedaeb806f7114a">addMessage</a> (<a class="el" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html">Room::Communication</a> &amp;&amp;broadcast)</td></tr>
 <tr class="separator:a4bddda3d4ddec02fcfedaeb806f7114a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae62814ff9b342b60aac18e17af09f9cf" id="r_ae62814ff9b342b60aac18e17af09f9cf"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html">Room::Communication</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">getMessages</a> () const</td></tr>
@@ -249,11 +253,11 @@ Friends</h2></td></tr>
 
 <p>Constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00103">103</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  104</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(roomData),</div>
-<div class="line"><span class="lineno">  105</span>      m_clients(std::move(clients))</div>
-<div class="line"><span class="lineno">  106</span>{</div>
-<div class="line"><span class="lineno">  107</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00112">112</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(roomData),</div>
+<div class="line"><span class="lineno">  114</span>      m_clients(std::move(clients))</div>
+<div class="line"><span class="lineno">  115</span>{</div>
+<div class="line"><span class="lineno">  116</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1BaseRoom_html_af07e2b514f1b716c5a243389abc3f848"><div class="ttname"><a href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">nexilis::BaseRoom::BaseRoom</a></div><div class="ttdeci">BaseRoom(const RoomData &amp;roomData)</div><div class="ttdoc">Constructor.</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d63/base__room_8cc_source.html#l00023">base_room.cc:23</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -276,12 +280,13 @@ Friends</h2></td></tr>
 
 <p>Copy constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00078">78</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   79</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(other),</div>
-<div class="line"><span class="lineno">   80</span>      m_clients(other.m_clients),</div>
-<div class="line"><span class="lineno">   81</span>      m_roomMessages(other.m_roomMessages)</div>
-<div class="line"><span class="lineno">   82</span>{</div>
-<div class="line"><span class="lineno">   83</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00084">84</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(other),</div>
+<div class="line"><span class="lineno">   86</span>      m_clients(other.m_clients),</div>
+<div class="line"><span class="lineno">   87</span>      m_availableTeams(other.m_availableTeams),</div>
+<div class="line"><span class="lineno">   88</span>      m_roomMessages(other.m_roomMessages)</div>
+<div class="line"><span class="lineno">   89</span>{</div>
+<div class="line"><span class="lineno">   90</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -311,12 +316,13 @@ Friends</h2></td></tr>
 
 <p>Move constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00085">85</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   86</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(std::move(other)),</div>
-<div class="line"><span class="lineno">   87</span>      m_clients(std::move(other.m_clients)),</div>
-<div class="line"><span class="lineno">   88</span>      m_roomMessages(std::move(other.m_roomMessages))</div>
-<div class="line"><span class="lineno">   89</span>{</div>
-<div class="line"><span class="lineno">   90</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00092">92</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   93</span>    : <a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>(std::move(other)),</div>
+<div class="line"><span class="lineno">   94</span>      m_clients(std::move(other.m_clients)),</div>
+<div class="line"><span class="lineno">   95</span>      m_availableTeams(std::move(other.m_availableTeams)),</div>
+<div class="line"><span class="lineno">   96</span>      m_roomMessages(std::move(other.m_roomMessages))</div>
+<div class="line"><span class="lineno">   97</span>{</div>
+<div class="line"><span class="lineno">   98</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -345,17 +351,17 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00119">119</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  120</span>    {</div>
-<div class="line"><span class="lineno">  121</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; clientId = client.getId();</div>
-<div class="line"><span class="lineno">  122</span>        <span class="keyword">const</span> <span class="keyword">auto</span> duplicate = std::find_if(m_clients.begin(), m_clients.end(),</div>
-<div class="line"><span class="lineno">  123</span>                                            [&amp;clientId](<span class="keyword">const</span> ClientSession&amp; session)</div>
-<div class="line"><span class="lineno">  124</span>                                            { return session.getId() == clientId; });</div>
-<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">if</span> (duplicate != m_clients.end())</div>
-<div class="line"><span class="lineno">  126</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  127</span> </div>
-<div class="line"><span class="lineno">  128</span>        m_clients.emplace_back(std::move(client));</div>
-<div class="line"><span class="lineno">  129</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00126">126</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  127</span>    {</div>
+<div class="line"><span class="lineno">  128</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; clientId = client.getId();</div>
+<div class="line"><span class="lineno">  129</span>        <span class="keyword">const</span> <span class="keyword">auto</span> duplicate = std::find_if(m_clients.begin(), m_clients.end(),</div>
+<div class="line"><span class="lineno">  130</span>                                            [&amp;clientId](<span class="keyword">const</span> ClientSession&amp; session)</div>
+<div class="line"><span class="lineno">  131</span>                                            { return session.getId() == clientId; });</div>
+<div class="line"><span class="lineno">  132</span>        <span class="keywordflow">if</span> (duplicate != m_clients.end())</div>
+<div class="line"><span class="lineno">  133</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  134</span> </div>
+<div class="line"><span class="lineno">  135</span>        m_clients.emplace_back(std::move(client));</div>
+<div class="line"><span class="lineno">  136</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -383,10 +389,10 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00149">149</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  150</span>    {</div>
-<div class="line"><span class="lineno">  151</span>        m_roomMessages.emplace_back(std::move(broadcast));</div>
-<div class="line"><span class="lineno">  152</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00168">168</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  169</span>    {</div>
+<div class="line"><span class="lineno">  170</span>        m_roomMessages.emplace_back(std::move(broadcast));</div>
+<div class="line"><span class="lineno">  171</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -406,10 +412,10 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00115">115</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
-<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">return</span> std::find(m_roomMessages.begin(), m_roomMessages.end(), communication) != m_roomMessages.end();</div>
-<div class="line"><span class="lineno">  118</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00124">124</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  125</span>{</div>
+<div class="line"><span class="lineno">  126</span>    <span class="keywordflow">return</span> std::find(m_roomMessages.begin(), m_roomMessages.end(), communication) != m_roomMessages.end();</div>
+<div class="line"><span class="lineno">  127</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -429,14 +435,45 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00120">120</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  121</span>{</div>
-<div class="line"><span class="lineno">  122</span>    <span class="keyword">auto</span> idComparator = [communicationId](<span class="keyword">const</span> Communication&amp; item)</div>
-<div class="line"><span class="lineno">  123</span>    {</div>
-<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span> item.getId() == communicationId;</div>
-<div class="line"><span class="lineno">  125</span>    };</div>
-<div class="line"><span class="lineno">  126</span>    <span class="keywordflow">return</span> std::find_if(m_roomMessages.begin(), m_roomMessages.end(), idComparator) != m_roomMessages.end();</div>
-<div class="line"><span class="lineno">  127</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00129">129</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
+<div class="line"><span class="lineno">  131</span>    <span class="keyword">auto</span> idComparator = [communicationId](<span class="keyword">const</span> Communication&amp; item)</div>
+<div class="line"><span class="lineno">  132</span>    {</div>
+<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">return</span> item.getId() == communicationId;</div>
+<div class="line"><span class="lineno">  134</span>    };</div>
+<div class="line"><span class="lineno">  135</span>    <span class="keywordflow">return</span> std::find_if(m_roomMessages.begin(), m_roomMessages.end(), idComparator) != m_roomMessages.end();</div>
+<div class="line"><span class="lineno">  136</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a1a7cf92329bd2a26709b8c11558ef2ac" name="a1a7cf92329bd2a26709b8c11558ef2ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a7cf92329bd2a26709b8c11558ef2ac">&#9670;&#160;</a></span>getAvailableTeams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; std::string &gt; &amp; nexilis::client::Room::getAvailableTeams </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Server-advertised names selectable with Packet::Room::Player3D::setTeam. The server remains authoritative if this cached list becomes stale. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00158">158</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  159</span>    {</div>
+<div class="line"><span class="lineno">  160</span>        <span class="keywordflow">return</span> m_availableTeams;</div>
+<div class="line"><span class="lineno">  161</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -463,10 +500,10 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00139">139</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  140</span>    {</div>
-<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">return</span> m_clients;</div>
-<div class="line"><span class="lineno">  142</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00146">146</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  147</span>    {</div>
+<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">return</span> m_clients;</div>
+<div class="line"><span class="lineno">  149</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -493,10 +530,10 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00144">144</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  145</span>    {</div>
-<div class="line"><span class="lineno">  146</span>        <span class="keywordflow">return</span> m_clients;</div>
-<div class="line"><span class="lineno">  147</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00151">151</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>    {</div>
+<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">return</span> m_clients;</div>
+<div class="line"><span class="lineno">  154</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -523,10 +560,10 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00154">154</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  155</span>    {</div>
-<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">return</span> m_roomMessages;</div>
-<div class="line"><span class="lineno">  157</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00173">173</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  174</span>    {</div>
+<div class="line"><span class="lineno">  175</span>        <span class="keywordflow">return</span> m_roomMessages;</div>
+<div class="line"><span class="lineno">  176</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -584,16 +621,17 @@ Friends</h2></td></tr>
 
 <p>Move assignment operator. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00092">92</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   93</span>{</div>
-<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
-<div class="line"><span class="lineno">   95</span>    {</div>
-<div class="line"><span class="lineno">   96</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
-<div class="line"><span class="lineno">   97</span>        m_clients = std::move(other.m_clients);</div>
-<div class="line"><span class="lineno">   98</span>        m_roomMessages = std::move(other.m_roomMessages);</div>
-<div class="line"><span class="lineno">   99</span>    }</div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><span class="lineno">  101</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00100">100</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  101</span>{</div>
+<div class="line"><span class="lineno">  102</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
+<div class="line"><span class="lineno">  103</span>    {</div>
+<div class="line"><span class="lineno">  104</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d49/classnexilis_1_1BaseRoom.html#af07e2b514f1b716c5a243389abc3f848">BaseRoom</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
+<div class="line"><span class="lineno">  105</span>        m_clients = std::move(other.m_clients);</div>
+<div class="line"><span class="lineno">  106</span>        m_availableTeams = std::move(other.m_availableTeams);</div>
+<div class="line"><span class="lineno">  107</span>        m_roomMessages = std::move(other.m_roomMessages);</div>
+<div class="line"><span class="lineno">  108</span>    }</div>
+<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  110</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -621,13 +659,44 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00131">131</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  132</span>    {</div>
-<div class="line"><span class="lineno">  133</span>        m_clients.erase(std::remove_if(m_clients.begin(), m_clients.end(),</div>
-<div class="line"><span class="lineno">  134</span>                                       [&amp;clientId](<span class="keyword">const</span> ClientSession&amp; session)</div>
-<div class="line"><span class="lineno">  135</span>                                       { return clientId == session.getId(); }),</div>
-<div class="line"><span class="lineno">  136</span>                        m_clients.end());</div>
-<div class="line"><span class="lineno">  137</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00138">138</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>    {</div>
+<div class="line"><span class="lineno">  140</span>        m_clients.erase(std::remove_if(m_clients.begin(), m_clients.end(),</div>
+<div class="line"><span class="lineno">  141</span>                                       [&amp;clientId](<span class="keyword">const</span> ClientSession&amp; session)</div>
+<div class="line"><span class="lineno">  142</span>                                       { return clientId == session.getId(); }),</div>
+<div class="line"><span class="lineno">  143</span>                        m_clients.end());</div>
+<div class="line"><span class="lineno">  144</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aa8d03f1b2e433808ac5ca0b12a4cbbd2" name="aa8d03f1b2e433808ac5ca0b12a4cbbd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8d03f1b2e433808ac5ca0b12a4cbbd2">&#9670;&#160;</a></span>setAvailableTeams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::client::Room::setAvailableTeams </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; std::string &gt;&#160;</td>
+          <td class="paramname"><em>teams</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00163">163</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  164</span>    {</div>
+<div class="line"><span class="lineno">  165</span>        m_availableTeams = std::move(teams);</div>
+<div class="line"><span class="lineno">  166</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -668,10 +737,10 @@ Friends</h2></td></tr>
 
 <p>Non-comparison operator overload. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00114">114</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  115</span>    {</div>
-<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">return</span> !(lhs == rhs);</div>
-<div class="line"><span class="lineno">  117</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d99/client_2room_8hh_source.html#l00121">121</a> of file <a class="el" href="../../d7/d99/client_2room_8hh_source.html">room.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>    {</div>
+<div class="line"><span class="lineno">  123</span>        <span class="keywordflow">return</span> !(lhs == rhs);</div>
+<div class="line"><span class="lineno">  124</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -711,11 +780,11 @@ Friends</h2></td></tr>
 
 <p>Comparison operator overload. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00109">109</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  110</span>{</div>
-<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">return</span> lhs.getClients() == rhs.getClients() &amp;&amp;</div>
-<div class="line"><span class="lineno">  112</span>           lhs.getMessages() == rhs.getMessages();</div>
-<div class="line"><span class="lineno">  113</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00118">118</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  119</span>{</div>
+<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">return</span> lhs.getClients() == rhs.getClients() &amp;&amp;</div>
+<div class="line"><span class="lineno">  121</span>           lhs.getMessages() == rhs.getMessages();</div>
+<div class="line"><span class="lineno">  122</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -145,9 +145,9 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Authorizes a client room creation request. Unset denies all client creation, so the application must opt in before serving such requests. Install this and <code><a class="el" href="../../d1/d01/classnexilis_1_1server_1_1Room.html#acd7d2ea54ea9ba532de08e1a2f0dc5e6">Room::setAdmissionHandler</a></code> before serving room traffic. </p>
+<p>Authorizes a client room creation request. Unset denies all client creation, so the application must opt in before serving such requests. Install this before serving client room traffic. Each room stays private until the server admits users with <code><a class="el" href="../../d1/d01/classnexilis_1_1server_1_1Room.html#afdf80c1118b7caecc0dd6fbe83f24f90">Room::addAdmittedUser</a></code>. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d11/room__storage_8hh_source.html#l00048">48</a> of file <a class="el" href="../../df/d11/room__storage_8hh_source.html">room_storage.hh</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d11/room__storage_8hh_source.html#l00049">49</a> of file <a class="el" href="../../df/d11/room__storage_8hh_source.html">room_storage.hh</a>.</p>
 
 </div>
 </div>
@@ -318,7 +318,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   54</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><span class="lineno">   55</span>    }</div>
 <div class="line"><span class="lineno">   56</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_af4bd15bf9f5a93d8043ae9c06792077c"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#af4bd15bf9f5a93d8043ae9c06792077c">nexilis::server::RoomStorage::ClientCreationHandler</a></div><div class="ttdeci">std::function&lt; bool(const User &amp;, const RoomData &amp;)&gt; ClientCreationHandler</div><div class="ttdef"><b>Definition</b> <a href="../../df/d11/room__storage_8hh_source.html#l00048">room_storage.hh:48</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_af4bd15bf9f5a93d8043ae9c06792077c"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#af4bd15bf9f5a93d8043ae9c06792077c">nexilis::server::RoomStorage::ClientCreationHandler</a></div><div class="ttdeci">std::function&lt; bool(const User &amp;, const RoomData &amp;)&gt; ClientCreationHandler</div><div class="ttdef"><b>Definition</b> <a href="../../df/d11/room__storage_8hh_source.html#l00049">room_storage.hh:49</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">

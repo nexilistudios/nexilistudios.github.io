@@ -13,7 +13,7 @@ var searchData=
   ['makehello_10',['makeHello',['../db/d44/namespacenexilis_1_1udp__auth.html#a2f3ec70d456014a8a5ac475216ef3db9',1,'nexilis::udp_auth']]],
   ['makeresponse_11',['makeResponse',['../db/d44/namespacenexilis_1_1udp__auth.html#a9360319b682102f1df18c00e921761e5',1,'nexilis::udp_auth']]],
   ['makesession_12',['makeSession',['../db/d44/namespacenexilis_1_1udp__auth.html#a3513b7d5da077eec133888bd8cfc6a80',1,'nexilis::udp_auth']]],
-  ['management_13',['management',['../d5/da1/structCommandPacketBase_1_1Room_1_1Management.html',1,'CommandPacketBase&lt; Impl &gt;::Room::Management'],['../db/d0c/classnexilis_1_1RoomCommandType.html#acdd2fab4db13f9b25f7d26b50d7cc967ad10af457daa1deed54e2c36b5f295e7e',1,'nexilis::RoomCommandType::management'],['../db/d0c/classnexilis_1_1RoomCommandType.html#a4ec366d57651e02bf03d34c5b1be875c',1,'nexilis::RoomCommandType::Management']]],
+  ['management_13',['management',['../d5/da1/structCommandPacketBase_1_1Room_1_1Management.html',1,'CommandPacketBase&lt; Impl &gt;::Room::Management'],['../db/d0c/classnexilis_1_1RoomCommandType.html#a4ec366d57651e02bf03d34c5b1be875c',1,'nexilis::RoomCommandType::Management'],['../db/d0c/classnexilis_1_1RoomCommandType.html#acdd2fab4db13f9b25f7d26b50d7cc967ad10af457daa1deed54e2c36b5f295e7e',1,'nexilis::RoomCommandType::management']]],
   ['management_2ehh_14',['management.hh',['../d8/d5a/management_8hh.html',1,'']]],
   ['managementtypetostring_15',['ManagementTypeToString',['../db/d0c/classnexilis_1_1RoomCommandType.html#a6a08025bc5078426d320e06333ce7d09',1,'nexilis::RoomCommandType']]],
   ['match_2ehh_16',['match.hh',['../da/da9/match_8hh.html',1,'']]],

@@ -1,9 +1,11 @@
 <map id="nexilis::AuthConfig::getMode" name="nexilis::AuthConfig::getMode">
-<area shape="rect" id="Node000001" title=" " alt="" coords="1123,101,1267,141"/>
-<area shape="rect" id="Node000002" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="899,101,1075,141"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1109,124,1075,124,1075,119,1109,119"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1164,133,1308,173"/>
+<area shape="rect" id="Node000002" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="919,101,1095,141"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1150,144,1095,136,1096,131,1151,139"/>
+<area shape="rect" id="Node000014" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#af3c78251fef035465c2b71962bad2c57" title=" " alt="" coords="899,165,1116,205"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1151,168,1117,173,1116,167,1150,163"/>
 <area shape="rect" id="Node000003" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="643,101,851,141"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="885,124,851,124,851,119,885,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="905,124,851,124,851,119,905,119"/>
 <area shape="rect" id="Node000004" href="$d8/d6b/classnexilis_1_1client_1_1af__inet_1_1TCPClient.html#a3344f385a6c0a606ef330f39b7a44fbf" title="NXProtocol::start() implementation." alt="" coords="429,5,591,45"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="686,98,594,60,563,48,565,43,596,55,688,94"/>
 <area shape="rect" id="Node000005" href="$dd/d79/classnexilis_1_1client_1_1af__inet_1_1UDPClient.html#aaf3c724b4e74a0ddb26ede0c8453632c" title="NXProtocol::start() implementation." alt="" coords="427,69,593,109"/>

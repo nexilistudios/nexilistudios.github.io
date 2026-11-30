@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -381,16 +381,17 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  386</span>    <span class="keyword">auto</span> messages = client_api-&gt;api-&gt;getChatSnapshot(client_api-&gt;api-&gt;clientRoomId());</div>
 <div class="line"><span class="lineno">  387</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = chat_since; i &lt; messages.size(); ++i)</div>
 <div class="line"><span class="lineno">  388</span>        chat.emplace_back(boost::json::object{{<span class="stringliteral">&quot;sender&quot;</span>, std::to_string(messages[i].sender_id)},</div>
-<div class="line"><span class="lineno">  389</span>                                              {<span class="stringliteral">&quot;message&quot;</span>, messages[i].message}});</div>
-<div class="line"><span class="lineno">  390</span>    root[<span class="stringliteral">&quot;chat&quot;</span>] = std::move(chat);</div>
-<div class="line"><span class="lineno">  391</span>    root[<span class="stringliteral">&quot;chatTotal&quot;</span>] = messages.size();</div>
-<div class="line"><span class="lineno">  392</span>    <span class="keyword">auto</span> serialized = boost::json::serialize(root);</div>
-<div class="line"><span class="lineno">  393</span>    <span class="keywordtype">char</span>* result = <span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(std::malloc(serialized.size() + 1));</div>
-<div class="line"><span class="lineno">  394</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">  395</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  396</span>    std::memcpy(result, serialized.c_str(), serialized.size() + 1);</div>
-<div class="line"><span class="lineno">  397</span>    <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  398</span>}</div>
+<div class="line"><span class="lineno">  389</span>                                              {<span class="stringliteral">&quot;message&quot;</span>, messages[i].message},</div>
+<div class="line"><span class="lineno">  390</span>                                              {<span class="stringliteral">&quot;replayed&quot;</span>, messages[i].replayed}});</div>
+<div class="line"><span class="lineno">  391</span>    root[<span class="stringliteral">&quot;chat&quot;</span>] = std::move(chat);</div>
+<div class="line"><span class="lineno">  392</span>    root[<span class="stringliteral">&quot;chatTotal&quot;</span>] = messages.size();</div>
+<div class="line"><span class="lineno">  393</span>    <span class="keyword">auto</span> serialized = boost::json::serialize(root);</div>
+<div class="line"><span class="lineno">  394</span>    <span class="keywordtype">char</span>* result = <span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(std::malloc(serialized.size() + 1));</div>
+<div class="line"><span class="lineno">  395</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">  396</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  397</span>    std::memcpy(result, serialized.c_str(), serialized.size() + 1);</div>
+<div class="line"><span class="lineno">  398</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  399</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -410,10 +411,10 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d0/d6e/client__api__c_8cc_source.html#l00400">400</a> of file <a class="el" href="../../d0/d6e/client__api__c_8cc_source.html">client_api_c.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  401</span>{</div>
-<div class="line"><span class="lineno">  402</span>    std::free(events);</div>
-<div class="line"><span class="lineno">  403</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d0/d6e/client__api__c_8cc_source.html#l00401">401</a> of file <a class="el" href="../../d0/d6e/client__api__c_8cc_source.html">client_api_c.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  402</span>{</div>
+<div class="line"><span class="lineno">  403</span>    std::free(events);</div>
+<div class="line"><span class="lineno">  404</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>

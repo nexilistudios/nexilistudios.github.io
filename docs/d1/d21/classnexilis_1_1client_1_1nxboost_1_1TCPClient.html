@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -332,37 +332,37 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00042">42</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   43</span>    : <a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>(<span class="stringliteral">&quot;client::nxboost::TCPClient&quot;</span>),</div>
-<div class="line"><span class="lineno">   44</span>      <a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>(),</div>
-<div class="line"><span class="lineno">   45</span>      <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>(&amp;api),</div>
-<div class="line"><span class="lineno">   46</span>      m_stopped(std::make_unique&lt;std::atomic&lt;bool&gt;&gt;(<span class="keyword">false</span>)),</div>
-<div class="line"><span class="lineno">   47</span>      m_ioContext(std::make_shared&lt;boost::asio::io_context&gt;()),</div>
-<div class="line"><span class="lineno">   48</span>      m_strand(std::make_shared&lt;boost::asio::io_context::strand&gt;(*m_ioContext)),</div>
-<div class="line"><span class="lineno">   49</span>      m_workGuard(std::make_unique&lt;boost::asio::executor_work_guard&lt;boost::asio::io_context::executor_type&gt;&gt;(</div>
-<div class="line"><span class="lineno">   50</span>              boost::asio::make_work_guard(*m_ioContext))),</div>
-<div class="line"><span class="lineno">   51</span>      m_tlsContext(createTlsContext(api)),</div>
-<div class="line"><span class="lineno">   52</span>      m_tlsEnabled(api.isTlsEnabled()),</div>
-<div class="line"><span class="lineno">   53</span>      m_mainSocket(std::make_shared&lt;TlsSocket&gt;(*m_ioContext, *m_tlsContext)),</div>
-<div class="line"><span class="lineno">   54</span>      m_switchedSocket(std::make_shared&lt;TlsSocket&gt;(*m_ioContext, *m_tlsContext)),</div>
-<div class="line"><span class="lineno">   55</span>      m_activeSocket(),</div>
-<div class="line"><span class="lineno">   56</span>      m_resolver(*m_ioContext),</div>
-<div class="line"><span class="lineno">   57</span>      m_sendMutex(std::make_shared&lt;std::mutex&gt;()),</div>
-<div class="line"><span class="lineno">   58</span>      m_receiveMutex(std::make_shared&lt;std::mutex&gt;()),</div>
-<div class="line"><span class="lineno">   59</span>      m_portSwitchingMutex(std::make_shared&lt;std::mutex&gt;()),</div>
-<div class="line"><span class="lineno">   60</span>      m_mainPort(<a class="code hl_function" href="../../db/d41/classnexilis_1_1Ports.html#a01bfdb03f223f2a958c79f3568001794">Ports::getBoostTCPPort</a>()),</div>
-<div class="line"><span class="lineno">   61</span>      m_switchedPort(0),</div>
-<div class="line"><span class="lineno">   62</span>      m_useSwitchedPort(<span class="keyword">false</span>),</div>
-<div class="line"><span class="lineno">   63</span>      m_pendingSendsMutex(std::make_shared&lt;std::mutex&gt;())</div>
-<div class="line"><span class="lineno">   64</span>{</div>
-<div class="line"><span class="lineno">   65</span>    storeSocket(m_mainSocket);</div>
-<div class="line"><span class="lineno">   66</span> </div>
-<div class="line"><span class="lineno">   67</span>    <span class="comment">// Verify all shared pointers were created.</span></div>
-<div class="line"><span class="lineno">   68</span>    <span class="keywordflow">if</span> (!m_sendMutex || !m_receiveMutex || !m_portSwitchingMutex)</div>
-<div class="line"><span class="lineno">   69</span>    {</div>
-<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Failed to initialize synchronization objects&quot;</span>);</div>
-<div class="line"><span class="lineno">   71</span>    }</div>
-<div class="line"><span class="lineno">   72</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00043">43</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   44</span>    : <a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>(<span class="stringliteral">&quot;client::nxboost::TCPClient&quot;</span>),</div>
+<div class="line"><span class="lineno">   45</span>      <a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>(),</div>
+<div class="line"><span class="lineno">   46</span>      <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>(&amp;api),</div>
+<div class="line"><span class="lineno">   47</span>      m_stopped(std::make_unique&lt;std::atomic&lt;bool&gt;&gt;(<span class="keyword">false</span>)),</div>
+<div class="line"><span class="lineno">   48</span>      m_ioContext(std::make_shared&lt;boost::asio::io_context&gt;()),</div>
+<div class="line"><span class="lineno">   49</span>      m_strand(std::make_shared&lt;boost::asio::io_context::strand&gt;(*m_ioContext)),</div>
+<div class="line"><span class="lineno">   50</span>      m_workGuard(std::make_unique&lt;boost::asio::executor_work_guard&lt;boost::asio::io_context::executor_type&gt;&gt;(</div>
+<div class="line"><span class="lineno">   51</span>              boost::asio::make_work_guard(*m_ioContext))),</div>
+<div class="line"><span class="lineno">   52</span>      m_tlsContext(createTlsContext(api)),</div>
+<div class="line"><span class="lineno">   53</span>      m_tlsEnabled(api.isTlsEnabled()),</div>
+<div class="line"><span class="lineno">   54</span>      m_mainSocket(std::make_shared&lt;TlsSocket&gt;(*m_ioContext, *m_tlsContext)),</div>
+<div class="line"><span class="lineno">   55</span>      m_switchedSocket(std::make_shared&lt;TlsSocket&gt;(*m_ioContext, *m_tlsContext)),</div>
+<div class="line"><span class="lineno">   56</span>      m_activeSocket(),</div>
+<div class="line"><span class="lineno">   57</span>      m_resolver(*m_ioContext),</div>
+<div class="line"><span class="lineno">   58</span>      m_sendMutex(std::make_shared&lt;std::mutex&gt;()),</div>
+<div class="line"><span class="lineno">   59</span>      m_receiveMutex(std::make_shared&lt;std::mutex&gt;()),</div>
+<div class="line"><span class="lineno">   60</span>      m_portSwitchingMutex(std::make_shared&lt;std::mutex&gt;()),</div>
+<div class="line"><span class="lineno">   61</span>      m_mainPort(<a class="code hl_function" href="../../db/d41/classnexilis_1_1Ports.html#a01bfdb03f223f2a958c79f3568001794">Ports::getBoostTCPPort</a>()),</div>
+<div class="line"><span class="lineno">   62</span>      m_switchedPort(0),</div>
+<div class="line"><span class="lineno">   63</span>      m_useSwitchedPort(<span class="keyword">false</span>),</div>
+<div class="line"><span class="lineno">   64</span>      m_pendingSendsMutex(std::make_shared&lt;std::mutex&gt;())</div>
+<div class="line"><span class="lineno">   65</span>{</div>
+<div class="line"><span class="lineno">   66</span>    storeSocket(m_mainSocket);</div>
+<div class="line"><span class="lineno">   67</span> </div>
+<div class="line"><span class="lineno">   68</span>    <span class="comment">// Verify all shared pointers were created.</span></div>
+<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">if</span> (!m_sendMutex || !m_receiveMutex || !m_portSwitchingMutex)</div>
+<div class="line"><span class="lineno">   70</span>    {</div>
+<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Failed to initialize synchronization objects&quot;</span>);</div>
+<div class="line"><span class="lineno">   72</span>    }</div>
+<div class="line"><span class="lineno">   73</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1NXProtocol_html_af09e9806c3da63398b852d39c3a2c06b"><div class="ttname"><a href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">nexilis::NXProtocol::NXProtocol</a></div><div class="ttdeci">NXProtocol()=default</div><div class="ttdoc">Default constructor.</div></div>
 <div class="ttc" id="aclassnexilis_1_1NxClass_html_a0f756bc77e25ee01bdc0eb3c9f75e696"><div class="ttname"><a href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">nexilis::NxClass::NxClass</a></div><div class="ttdeci">NxClass(const std::string &amp;name)</div><div class="ttdef"><b>Definition</b> <a href="../../d1/d8b/nx__class_8cc_source.html#l00022">nx_class.cc:22</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1Ports_html_a01bfdb03f223f2a958c79f3568001794"><div class="ttname"><a href="../../db/d41/classnexilis_1_1Ports.html#a01bfdb03f223f2a958c79f3568001794">nexilis::Ports::getBoostTCPPort</a></div><div class="ttdeci">static uint16_t getBoostTCPPort()</div><div class="ttdef"><b>Definition</b> <a href="../../d1/dfb/ports_8cc_source.html#l00024">ports.cc:24</a></div></div>
@@ -387,12 +387,12 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Destructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00150">150</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  151</span>{</div>
-<div class="line"><span class="lineno">  152</span>    <a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">stop</a>();</div>
-<div class="line"><span class="lineno">  153</span>    m_workGuard.reset();</div>
-<div class="line"><span class="lineno">  154</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1client_1_1nxboost_1_1TCPClient_html_ae43cce69993969249f40e476764d8351"><div class="ttname"><a href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">nexilis::client::nxboost::TCPClient::stop</a></div><div class="ttdeci">void stop() override</div><div class="ttdoc">NXProtocol::stop() implementation.</div><div class="ttdef"><b>Definition</b> <a href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00309">tcp_client.cc:309</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00151">151</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>{</div>
+<div class="line"><span class="lineno">  153</span>    <a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">stop</a>();</div>
+<div class="line"><span class="lineno">  154</span>    m_workGuard.reset();</div>
+<div class="line"><span class="lineno">  155</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1nxboost_1_1TCPClient_html_ae43cce69993969249f40e476764d8351"><div class="ttname"><a href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">nexilis::client::nxboost::TCPClient::stop</a></div><div class="ttdeci">void stop() override</div><div class="ttdoc">NXProtocol::stop() implementation.</div><div class="ttdef"><b>Definition</b> <a href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00313">tcp_client.cc:313</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -430,38 +430,38 @@ Here is the call graph for this function:</div>
 
 <p>Move constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00074">74</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   75</span>    : <a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>(std::move(other)),</div>
-<div class="line"><span class="lineno">   76</span>      <a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>(std::move(other)),</div>
-<div class="line"><span class="lineno">   77</span>      <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>(std::move(other)),</div>
-<div class="line"><span class="lineno">   78</span>      <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>(std::move(other.m_ioContextThread)),</div>
-<div class="line"><span class="lineno">   79</span>      m_stopped(std::move(other.m_stopped)),</div>
-<div class="line"><span class="lineno">   80</span>      m_ioContext(std::move(other.m_ioContext)),</div>
-<div class="line"><span class="lineno">   81</span>      m_strand(std::move(other.m_strand)),</div>
-<div class="line"><span class="lineno">   82</span>      m_workGuard(std::move(other.m_workGuard)),</div>
-<div class="line"><span class="lineno">   83</span>      m_tlsContext(std::move(other.m_tlsContext)),</div>
-<div class="line"><span class="lineno">   84</span>      m_tlsEnabled(other.m_tlsEnabled),</div>
-<div class="line"><span class="lineno">   85</span>      m_mainSocket(std::move(other.m_mainSocket)),</div>
-<div class="line"><span class="lineno">   86</span>      m_switchedSocket(std::move(other.m_switchedSocket)),</div>
-<div class="line"><span class="lineno">   87</span>      m_activeSocket(other.m_activeSocket.load()),</div>
-<div class="line"><span class="lineno">   88</span>      m_resolver(std::move(other.m_resolver)),</div>
-<div class="line"><span class="lineno">   89</span>      m_sendMutex(std::move(other.m_sendMutex)),</div>
-<div class="line"><span class="lineno">   90</span>      m_receiveMutex(std::move(other.m_receiveMutex)),</div>
-<div class="line"><span class="lineno">   91</span>      m_portSwitchingMutex(std::move(other.m_portSwitchingMutex)),</div>
-<div class="line"><span class="lineno">   92</span>      m_mainPort(std::move(other.m_mainPort)),</div>
-<div class="line"><span class="lineno">   93</span>      m_switchedPort(std::move(other.m_switchedPort)),</div>
-<div class="line"><span class="lineno">   94</span>      m_useSwitchedPort(other.m_useSwitchedPort.load()),</div>
-<div class="line"><span class="lineno">   95</span>      m_pendingSends(std::move(other.m_pendingSends)),</div>
-<div class="line"><span class="lineno">   96</span>      m_pendingSendsMutex(std::move(other.m_pendingSendsMutex))</div>
-<div class="line"><span class="lineno">   97</span>{</div>
-<div class="line"><span class="lineno">   98</span>    other.m_stopped.reset();</div>
-<div class="line"><span class="lineno">   99</span>    other.m_strand.reset();</div>
-<div class="line"><span class="lineno">  100</span>    other.m_workGuard.reset();</div>
-<div class="line"><span class="lineno">  101</span>    other.m_sendMutex.reset();</div>
-<div class="line"><span class="lineno">  102</span>    other.m_receiveMutex.reset();</div>
-<div class="line"><span class="lineno">  103</span>    other.m_portSwitchingMutex.reset();</div>
-<div class="line"><span class="lineno">  104</span>    other.m_activeSocket.store(<span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  105</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00075">75</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   76</span>    : <a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>(std::move(other)),</div>
+<div class="line"><span class="lineno">   77</span>      <a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>(std::move(other)),</div>
+<div class="line"><span class="lineno">   78</span>      <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>(std::move(other)),</div>
+<div class="line"><span class="lineno">   79</span>      <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>(std::move(other.m_ioContextThread)),</div>
+<div class="line"><span class="lineno">   80</span>      m_stopped(std::move(other.m_stopped)),</div>
+<div class="line"><span class="lineno">   81</span>      m_ioContext(std::move(other.m_ioContext)),</div>
+<div class="line"><span class="lineno">   82</span>      m_strand(std::move(other.m_strand)),</div>
+<div class="line"><span class="lineno">   83</span>      m_workGuard(std::move(other.m_workGuard)),</div>
+<div class="line"><span class="lineno">   84</span>      m_tlsContext(std::move(other.m_tlsContext)),</div>
+<div class="line"><span class="lineno">   85</span>      m_tlsEnabled(other.m_tlsEnabled),</div>
+<div class="line"><span class="lineno">   86</span>      m_mainSocket(std::move(other.m_mainSocket)),</div>
+<div class="line"><span class="lineno">   87</span>      m_switchedSocket(std::move(other.m_switchedSocket)),</div>
+<div class="line"><span class="lineno">   88</span>      m_activeSocket(other.m_activeSocket.load()),</div>
+<div class="line"><span class="lineno">   89</span>      m_resolver(std::move(other.m_resolver)),</div>
+<div class="line"><span class="lineno">   90</span>      m_sendMutex(std::move(other.m_sendMutex)),</div>
+<div class="line"><span class="lineno">   91</span>      m_receiveMutex(std::move(other.m_receiveMutex)),</div>
+<div class="line"><span class="lineno">   92</span>      m_portSwitchingMutex(std::move(other.m_portSwitchingMutex)),</div>
+<div class="line"><span class="lineno">   93</span>      m_mainPort(std::move(other.m_mainPort)),</div>
+<div class="line"><span class="lineno">   94</span>      m_switchedPort(std::move(other.m_switchedPort)),</div>
+<div class="line"><span class="lineno">   95</span>      m_useSwitchedPort(other.m_useSwitchedPort.load()),</div>
+<div class="line"><span class="lineno">   96</span>      m_pendingSends(std::move(other.m_pendingSends)),</div>
+<div class="line"><span class="lineno">   97</span>      m_pendingSendsMutex(std::move(other.m_pendingSendsMutex))</div>
+<div class="line"><span class="lineno">   98</span>{</div>
+<div class="line"><span class="lineno">   99</span>    other.m_stopped.reset();</div>
+<div class="line"><span class="lineno">  100</span>    other.m_strand.reset();</div>
+<div class="line"><span class="lineno">  101</span>    other.m_workGuard.reset();</div>
+<div class="line"><span class="lineno">  102</span>    other.m_sendMutex.reset();</div>
+<div class="line"><span class="lineno">  103</span>    other.m_receiveMutex.reset();</div>
+<div class="line"><span class="lineno">  104</span>    other.m_portSwitchingMutex.reset();</div>
+<div class="line"><span class="lineno">  105</span>    other.m_activeSocket.store(<span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  106</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1nxboost_1_1TCPClient_html_a8adba8b81029ea9edc22df0521ae1909"><div class="ttname"><a href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">nexilis::client::nxboost::TCPClient::m_ioContextThread</a></div><div class="ttdeci">std::thread m_ioContextThread</div><div class="ttdef"><b>Definition</b> <a href="../../d1/dab/client_2protocol_2nxboost_2tcp__client_8hh_source.html#l00087">tcp_client.hh:87</a></div></div>
 </div><!-- fragment -->
 </div>
@@ -596,48 +596,48 @@ Here is the caller graph for this function:</div>
 
 <p>Move assignment operator. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00107">107</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  108</span>{</div>
-<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
-<div class="line"><span class="lineno">  110</span>    {</div>
-<div class="line"><span class="lineno">  111</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
-<div class="line"><span class="lineno">  112</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
-<div class="line"><span class="lineno">  113</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
-<div class="line"><span class="lineno">  114</span> </div>
-<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.joinable())</div>
-<div class="line"><span class="lineno">  116</span>        {</div>
-<div class="line"><span class="lineno">  117</span>            <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.join();</div>
-<div class="line"><span class="lineno">  118</span>        }</div>
-<div class="line"><span class="lineno">  119</span> </div>
-<div class="line"><span class="lineno">  120</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a> = std::move(other.m_ioContextThread);</div>
-<div class="line"><span class="lineno">  121</span>        m_stopped = std::move(other.m_stopped);</div>
-<div class="line"><span class="lineno">  122</span>        m_ioContext = std::move(other.m_ioContext);</div>
-<div class="line"><span class="lineno">  123</span>        m_strand = std::move(other.m_strand);</div>
-<div class="line"><span class="lineno">  124</span>        m_workGuard = std::move(other.m_workGuard);</div>
-<div class="line"><span class="lineno">  125</span>        m_tlsContext = std::move(other.m_tlsContext);</div>
-<div class="line"><span class="lineno">  126</span>        m_tlsEnabled = other.m_tlsEnabled;</div>
-<div class="line"><span class="lineno">  127</span>        m_mainSocket = std::move(other.m_mainSocket);</div>
-<div class="line"><span class="lineno">  128</span>        m_switchedSocket = std::move(other.m_switchedSocket);</div>
-<div class="line"><span class="lineno">  129</span>        m_activeSocket = other.m_activeSocket.load();</div>
-<div class="line"><span class="lineno">  130</span>        m_resolver = std::move(other.m_resolver);</div>
-<div class="line"><span class="lineno">  131</span>        m_sendMutex = std::move(other.m_sendMutex);</div>
-<div class="line"><span class="lineno">  132</span>        m_receiveMutex = std::move(other.m_receiveMutex);</div>
-<div class="line"><span class="lineno">  133</span>        m_portSwitchingMutex = std::move(other.m_portSwitchingMutex);</div>
-<div class="line"><span class="lineno">  134</span>        m_mainPort = std::move(other.m_mainPort);</div>
-<div class="line"><span class="lineno">  135</span>        m_switchedPort = std::move(other.m_switchedPort);</div>
-<div class="line"><span class="lineno">  136</span>        m_useSwitchedPort = other.m_useSwitchedPort.load();</div>
-<div class="line"><span class="lineno">  137</span>        m_pendingSends = std::move(other.m_pendingSends);</div>
-<div class="line"><span class="lineno">  138</span>        m_pendingSendsMutex = std::move(other.m_pendingSendsMutex);</div>
-<div class="line"><span class="lineno">  139</span> </div>
-<div class="line"><span class="lineno">  140</span>        other.m_stopped.reset();</div>
-<div class="line"><span class="lineno">  141</span>        other.m_workGuard.reset();</div>
-<div class="line"><span class="lineno">  142</span>        other.m_strand.reset();</div>
-<div class="line"><span class="lineno">  143</span>        other.m_sendMutex.reset();</div>
-<div class="line"><span class="lineno">  144</span>        other.m_receiveMutex.reset();</div>
-<div class="line"><span class="lineno">  145</span>        other.m_portSwitchingMutex.reset();</div>
-<div class="line"><span class="lineno">  146</span>    }</div>
-<div class="line"><span class="lineno">  147</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><span class="lineno">  148</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00108">108</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  109</span>{</div>
+<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
+<div class="line"><span class="lineno">  111</span>    {</div>
+<div class="line"><span class="lineno">  112</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#a0f756bc77e25ee01bdc0eb3c9f75e696">NxClass</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
+<div class="line"><span class="lineno">  113</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#af09e9806c3da63398b852d39c3a2c06b">NXProtocol</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
+<div class="line"><span class="lineno">  114</span>        <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>&amp;<span class="keyword">&gt;</span>(*this) = <span class="keyword">static_cast&lt;</span><a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#acc41d5e868dddd01209c4258df695ae1">ClientProtocol</a>&amp;&amp;<span class="keyword">&gt;</span>(other);</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.joinable())</div>
+<div class="line"><span class="lineno">  117</span>        {</div>
+<div class="line"><span class="lineno">  118</span>            <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.join();</div>
+<div class="line"><span class="lineno">  119</span>        }</div>
+<div class="line"><span class="lineno">  120</span> </div>
+<div class="line"><span class="lineno">  121</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a> = std::move(other.m_ioContextThread);</div>
+<div class="line"><span class="lineno">  122</span>        m_stopped = std::move(other.m_stopped);</div>
+<div class="line"><span class="lineno">  123</span>        m_ioContext = std::move(other.m_ioContext);</div>
+<div class="line"><span class="lineno">  124</span>        m_strand = std::move(other.m_strand);</div>
+<div class="line"><span class="lineno">  125</span>        m_workGuard = std::move(other.m_workGuard);</div>
+<div class="line"><span class="lineno">  126</span>        m_tlsContext = std::move(other.m_tlsContext);</div>
+<div class="line"><span class="lineno">  127</span>        m_tlsEnabled = other.m_tlsEnabled;</div>
+<div class="line"><span class="lineno">  128</span>        m_mainSocket = std::move(other.m_mainSocket);</div>
+<div class="line"><span class="lineno">  129</span>        m_switchedSocket = std::move(other.m_switchedSocket);</div>
+<div class="line"><span class="lineno">  130</span>        m_activeSocket = other.m_activeSocket.load();</div>
+<div class="line"><span class="lineno">  131</span>        m_resolver = std::move(other.m_resolver);</div>
+<div class="line"><span class="lineno">  132</span>        m_sendMutex = std::move(other.m_sendMutex);</div>
+<div class="line"><span class="lineno">  133</span>        m_receiveMutex = std::move(other.m_receiveMutex);</div>
+<div class="line"><span class="lineno">  134</span>        m_portSwitchingMutex = std::move(other.m_portSwitchingMutex);</div>
+<div class="line"><span class="lineno">  135</span>        m_mainPort = std::move(other.m_mainPort);</div>
+<div class="line"><span class="lineno">  136</span>        m_switchedPort = std::move(other.m_switchedPort);</div>
+<div class="line"><span class="lineno">  137</span>        m_useSwitchedPort = other.m_useSwitchedPort.load();</div>
+<div class="line"><span class="lineno">  138</span>        m_pendingSends = std::move(other.m_pendingSends);</div>
+<div class="line"><span class="lineno">  139</span>        m_pendingSendsMutex = std::move(other.m_pendingSendsMutex);</div>
+<div class="line"><span class="lineno">  140</span> </div>
+<div class="line"><span class="lineno">  141</span>        other.m_stopped.reset();</div>
+<div class="line"><span class="lineno">  142</span>        other.m_workGuard.reset();</div>
+<div class="line"><span class="lineno">  143</span>        other.m_strand.reset();</div>
+<div class="line"><span class="lineno">  144</span>        other.m_sendMutex.reset();</div>
+<div class="line"><span class="lineno">  145</span>        other.m_receiveMutex.reset();</div>
+<div class="line"><span class="lineno">  146</span>        other.m_portSwitchingMutex.reset();</div>
+<div class="line"><span class="lineno">  147</span>    }</div>
+<div class="line"><span class="lineno">  148</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  149</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -669,10 +669,10 @@ Here is the caller graph for this function:</div>
 
 <p>Implements <a class="el" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a4f1a10ae05e2d672a42a12b956b0e3b5">nexilis::client::ClientProtocol</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00393">393</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  394</span>{</div>
-<div class="line"><span class="lineno">  395</span>    send(message);</div>
-<div class="line"><span class="lineno">  396</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00397">397</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  398</span>{</div>
+<div class="line"><span class="lineno">  399</span>    send(message);</div>
+<div class="line"><span class="lineno">  400</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -734,10 +734,10 @@ Here is the caller graph for this function:</div>
 
 <p>Implements <a class="el" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ae4f4fd1c62b8b2cb38213341be027f28">nexilis::client::ClientProtocol</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00398">398</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  399</span>{</div>
-<div class="line"><span class="lineno">  400</span>    <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a3bedd34391c63ccb9d70483317198ac6">sendMessageWithCallback</a>(message, callback);</div>
-<div class="line"><span class="lineno">  401</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00402">402</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  403</span>{</div>
+<div class="line"><span class="lineno">  404</span>    <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a3bedd34391c63ccb9d70483317198ac6">sendMessageWithCallback</a>(message, callback);</div>
+<div class="line"><span class="lineno">  405</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1ClientProtocol_html_a3bedd34391c63ccb9d70483317198ac6"><div class="ttname"><a href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a3bedd34391c63ccb9d70483317198ac6">nexilis::client::ClientProtocol::sendMessageWithCallback</a></div><div class="ttdeci">void sendMessageWithCallback(const nx_data &amp;message, const std::function&lt; void()&gt; &amp;callback)</div><div class="ttdef"><b>Definition</b> <a href="../../df/d3c/client__protocol_8cc_source.html#l00114">client_protocol.cc:114</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -786,48 +786,48 @@ Here is the call graph for this function:</div>
 
 <p>Implements <a class="el" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a77d317a3d405296a46a8ec2d69c37b69">nexilis::client::ClientProtocol</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00644">644</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  645</span>{</div>
-<div class="line"><span class="lineno">  646</span>    <span class="comment">// Extract message ID (second 8 bytes)</span></div>
-<div class="line"><span class="lineno">  647</span>    <span class="keywordflow">if</span> (message.size() &lt; 16)</div>
-<div class="line"><span class="lineno">  648</span>    {</div>
-<div class="line"><span class="lineno">  649</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Message too small&quot;</span>);</div>
-<div class="line"><span class="lineno">  650</span>        std::promise&lt;void&gt; emptyPromise;</div>
-<div class="line"><span class="lineno">  651</span>        emptyPromise.set_exception(</div>
-<div class="line"><span class="lineno">  652</span>                std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Message too small&quot;</span>)));</div>
-<div class="line"><span class="lineno">  653</span>        <span class="keywordflow">return</span> emptyPromise.get_future();</div>
-<div class="line"><span class="lineno">  654</span>    }</div>
-<div class="line"><span class="lineno">  655</span> </div>
-<div class="line"><span class="lineno">  656</span>    uint64_t messageId = 0;</div>
-<div class="line"><span class="lineno">  657</span>    std::memcpy(&amp;messageId, message.data() + 8, <span class="keyword">sizeof</span>(uint64_t));</div>
-<div class="line"><span class="lineno">  658</span> </div>
-<div class="line"><span class="lineno">  659</span>    <span class="keyword">auto</span> promise = std::make_shared&lt;std::promise&lt;void&gt;&gt;();</div>
-<div class="line"><span class="lineno">  660</span>    <span class="keyword">auto</span> future = promise-&gt;get_future();</div>
-<div class="line"><span class="lineno">  661</span> </div>
-<div class="line"><span class="lineno">  662</span>    <span class="comment">// Store promise BEFORE calling send() so the async_write handler</span></div>
-<div class="line"><span class="lineno">  663</span>    <span class="comment">// can find it when it fires on the io_context thread.</span></div>
-<div class="line"><span class="lineno">  664</span>    {</div>
-<div class="line"><span class="lineno">  665</span>        std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
-<div class="line"><span class="lineno">  666</span>        m_pendingSends[messageId] = promise;</div>
-<div class="line"><span class="lineno">  667</span>    }</div>
-<div class="line"><span class="lineno">  668</span> </div>
-<div class="line"><span class="lineno">  669</span>    <span class="comment">// Send the message (this will trigger async write)</span></div>
-<div class="line"><span class="lineno">  670</span>    <span class="keywordflow">if</span> (!send(message))</div>
-<div class="line"><span class="lineno">  671</span>    {</div>
-<div class="line"><span class="lineno">  672</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Async send failed synchronously&quot;</span>);</div>
-<div class="line"><span class="lineno">  673</span> </div>
-<div class="line"><span class="lineno">  674</span>        <span class="comment">// Remove the promise we just stored and reject the future.</span></div>
-<div class="line"><span class="lineno">  675</span>        {</div>
-<div class="line"><span class="lineno">  676</span>            std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
-<div class="line"><span class="lineno">  677</span>            m_pendingSends.erase(messageId);</div>
-<div class="line"><span class="lineno">  678</span>        }</div>
-<div class="line"><span class="lineno">  679</span>        promise-&gt;set_exception(</div>
-<div class="line"><span class="lineno">  680</span>                std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Send failed&quot;</span>)));</div>
-<div class="line"><span class="lineno">  681</span>        <span class="keywordflow">return</span> future;</div>
-<div class="line"><span class="lineno">  682</span>    }</div>
-<div class="line"><span class="lineno">  683</span> </div>
-<div class="line"><span class="lineno">  684</span>    <span class="keywordflow">return</span> future;</div>
-<div class="line"><span class="lineno">  685</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00648">648</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  649</span>{</div>
+<div class="line"><span class="lineno">  650</span>    <span class="comment">// Extract message ID (second 8 bytes)</span></div>
+<div class="line"><span class="lineno">  651</span>    <span class="keywordflow">if</span> (message.size() &lt; 16)</div>
+<div class="line"><span class="lineno">  652</span>    {</div>
+<div class="line"><span class="lineno">  653</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Message too small&quot;</span>);</div>
+<div class="line"><span class="lineno">  654</span>        std::promise&lt;void&gt; emptyPromise;</div>
+<div class="line"><span class="lineno">  655</span>        emptyPromise.set_exception(</div>
+<div class="line"><span class="lineno">  656</span>                std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Message too small&quot;</span>)));</div>
+<div class="line"><span class="lineno">  657</span>        <span class="keywordflow">return</span> emptyPromise.get_future();</div>
+<div class="line"><span class="lineno">  658</span>    }</div>
+<div class="line"><span class="lineno">  659</span> </div>
+<div class="line"><span class="lineno">  660</span>    uint64_t messageId = 0;</div>
+<div class="line"><span class="lineno">  661</span>    std::memcpy(&amp;messageId, message.data() + 8, <span class="keyword">sizeof</span>(uint64_t));</div>
+<div class="line"><span class="lineno">  662</span> </div>
+<div class="line"><span class="lineno">  663</span>    <span class="keyword">auto</span> promise = std::make_shared&lt;std::promise&lt;void&gt;&gt;();</div>
+<div class="line"><span class="lineno">  664</span>    <span class="keyword">auto</span> future = promise-&gt;get_future();</div>
+<div class="line"><span class="lineno">  665</span> </div>
+<div class="line"><span class="lineno">  666</span>    <span class="comment">// Store promise BEFORE calling send() so the async_write handler</span></div>
+<div class="line"><span class="lineno">  667</span>    <span class="comment">// can find it when it fires on the io_context thread.</span></div>
+<div class="line"><span class="lineno">  668</span>    {</div>
+<div class="line"><span class="lineno">  669</span>        std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
+<div class="line"><span class="lineno">  670</span>        m_pendingSends[messageId] = promise;</div>
+<div class="line"><span class="lineno">  671</span>    }</div>
+<div class="line"><span class="lineno">  672</span> </div>
+<div class="line"><span class="lineno">  673</span>    <span class="comment">// Send the message (this will trigger async write)</span></div>
+<div class="line"><span class="lineno">  674</span>    <span class="keywordflow">if</span> (!send(message))</div>
+<div class="line"><span class="lineno">  675</span>    {</div>
+<div class="line"><span class="lineno">  676</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Async send failed synchronously&quot;</span>);</div>
+<div class="line"><span class="lineno">  677</span> </div>
+<div class="line"><span class="lineno">  678</span>        <span class="comment">// Remove the promise we just stored and reject the future.</span></div>
+<div class="line"><span class="lineno">  679</span>        {</div>
+<div class="line"><span class="lineno">  680</span>            std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
+<div class="line"><span class="lineno">  681</span>            m_pendingSends.erase(messageId);</div>
+<div class="line"><span class="lineno">  682</span>        }</div>
+<div class="line"><span class="lineno">  683</span>        promise-&gt;set_exception(</div>
+<div class="line"><span class="lineno">  684</span>                std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Send failed&quot;</span>)));</div>
+<div class="line"><span class="lineno">  685</span>        <span class="keywordflow">return</span> future;</div>
+<div class="line"><span class="lineno">  686</span>    }</div>
+<div class="line"><span class="lineno">  687</span> </div>
+<div class="line"><span class="lineno">  688</span>    <span class="keywordflow">return</span> future;</div>
+<div class="line"><span class="lineno">  689</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a49959aac4210e93d1ccd1977e08dba80"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">nexilis::Log::error</a></div><div class="ttdeci">static void error(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00123">log.hh:123</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1NxClass_html_aacbc1ef37e00748730aa9f6faa55e2ae"><div class="ttname"><a href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">nexilis::NxClass::header</a></div><div class="ttdeci">const std::string &amp; header() const</div><div class="ttdoc">Get the classes name as header for log messages.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d9e/nx__class_8hh_source.html#l00053">nx_class.hh:53</a></div></div>
 </div><!-- fragment --><div class="dynheader">
@@ -884,54 +884,53 @@ Here is the caller graph for this function:</div>
 
 <p>Implements <a class="el" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a92a8797ca6658c3bef4e7937a6e5918a">nexilis::NXProtocol</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00687">687</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  688</span>{</div>
-<div class="line"><span class="lineno">  689</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a">getClientAPI</a>()-&gt;<a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64">getMode</a>() == <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d">server::AuthenticationMode::password_protected</a> &amp;&amp;</div>
-<div class="line"><span class="lineno">  690</span>        !m_tlsEnabled)</div>
-<div class="line"><span class="lineno">  691</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;Password-protected Boost TCP requires TLS&quot;</span>);</div>
-<div class="line"><span class="lineno">  692</span>    <span class="keywordflow">if</span> (connectToServer())</div>
-<div class="line"><span class="lineno">  693</span>    {</div>
-<div class="line"><span class="lineno">  694</span>        startAsyncRead();</div>
-<div class="line"><span class="lineno">  695</span> </div>
-<div class="line"><span class="lineno">  696</span>        <span class="comment">// clang-format off</span></div>
-<div class="line"><span class="lineno">  697</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a> = std::thread([<span class="keyword">this</span>]()</div>
-<div class="line"><span class="lineno">  698</span>        {</div>
-<div class="line"><span class="lineno">  699</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context thread started.&quot;</span>);</div>
-<div class="line"><span class="lineno">  700</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  701</span>            {</div>
-<div class="line"><span class="lineno">  702</span>                m_ioContext-&gt;run();</div>
-<div class="line"><span class="lineno">  703</span>            }</div>
-<div class="line"><span class="lineno">  704</span>            <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::exception&amp; e)</div>
-<div class="line"><span class="lineno">  705</span>            {</div>
-<div class="line"><span class="lineno">  706</span>                <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context exception: &quot;</span>, e.what());</div>
-<div class="line"><span class="lineno">  707</span>            }</div>
-<div class="line"><span class="lineno">  708</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context thread stopped.&quot;</span>);</div>
-<div class="line"><span class="lineno">  709</span>        });</div>
-<div class="line"><span class="lineno">  710</span>        <span class="comment">// clang-format on</span></div>
-<div class="line"><span class="lineno">  711</span> </div>
-<div class="line"><span class="lineno">  712</span>        <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8">ClientProtocol::start</a>(<a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512">getType</a>());</div>
-<div class="line"><span class="lineno">  713</span> </div>
-<div class="line"><span class="lineno">  714</span>        <span class="comment">// Authentication on the first port only identifies the client. Do not</span></div>
-<div class="line"><span class="lineno">  715</span>        <span class="comment">// report readiness until the session port has also verified the pinned</span></div>
-<div class="line"><span class="lineno">  716</span>        <span class="comment">// server key; otherwise callers can send commands to the closing</span></div>
-<div class="line"><span class="lineno">  717</span>        <span class="comment">// handshake socket and lose them during the switch.</span></div>
-<div class="line"><span class="lineno">  718</span>        <span class="keyword">const</span> <span class="keyword">auto</span> deadline = std::chrono::steady_clock::now() + std::chrono::seconds(5);</div>
-<div class="line"><span class="lineno">  719</span>        <span class="keywordflow">while</span> (!m_useSwitchedPort.load() &amp;&amp; !m_stopped-&gt;load() &amp;&amp;</div>
-<div class="line"><span class="lineno">  720</span>               <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0">getProtocolStatus</a>() == <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2a06aa6fa8bdc2078e7e1bd903e70c8f6a">ProtocolStatus::connected</a> &amp;&amp;</div>
-<div class="line"><span class="lineno">  721</span>               std::chrono::steady_clock::now() &lt; deadline)</div>
-<div class="line"><span class="lineno">  722</span>            std::this_thread::sleep_for(std::chrono::milliseconds(10));</div>
-<div class="line"><span class="lineno">  723</span>        <span class="keywordflow">if</span> (!m_useSwitchedPort.load())</div>
-<div class="line"><span class="lineno">  724</span>        {</div>
-<div class="line"><span class="lineno">  725</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Session port did not verify the server identity&quot;</span>);</div>
-<div class="line"><span class="lineno">  726</span>            <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992">updateProtocolStatus</a>(<a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2acb5e100e5a9a3e7f6d1fd97512215282">ProtocolStatus::error</a>);</div>
-<div class="line"><span class="lineno">  727</span>            <a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">stop</a>();</div>
-<div class="line"><span class="lineno">  728</span>        }</div>
-<div class="line"><span class="lineno">  729</span>    }</div>
-<div class="line"><span class="lineno">  730</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  731</span>    {</div>
-<div class="line"><span class="lineno">  732</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Failed to connect to the server&quot;</span>);</div>
-<div class="line"><span class="lineno">  733</span>    }</div>
-<div class="line"><span class="lineno">  734</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00691">691</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  692</span>{</div>
+<div class="line"><span class="lineno">  693</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a">getClientAPI</a>()-&gt;<a class="code hl_function" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64">getMode</a>() == <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34">server::AuthenticationMode::tls</a> &amp;&amp; !m_tlsEnabled)</div>
+<div class="line"><span class="lineno">  694</span>        <span class="keywordflow">throw</span> std::runtime_error(<span class="stringliteral">&quot;TLS authentication mode requires TLS&quot;</span>);</div>
+<div class="line"><span class="lineno">  695</span>    <span class="keywordflow">if</span> (connectToServer())</div>
+<div class="line"><span class="lineno">  696</span>    {</div>
+<div class="line"><span class="lineno">  697</span>        startAsyncRead();</div>
+<div class="line"><span class="lineno">  698</span> </div>
+<div class="line"><span class="lineno">  699</span>        <span class="comment">// clang-format off</span></div>
+<div class="line"><span class="lineno">  700</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a> = std::thread([<span class="keyword">this</span>]()</div>
+<div class="line"><span class="lineno">  701</span>        {</div>
+<div class="line"><span class="lineno">  702</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context thread started.&quot;</span>);</div>
+<div class="line"><span class="lineno">  703</span>            <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  704</span>            {</div>
+<div class="line"><span class="lineno">  705</span>                m_ioContext-&gt;run();</div>
+<div class="line"><span class="lineno">  706</span>            }</div>
+<div class="line"><span class="lineno">  707</span>            <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::exception&amp; e)</div>
+<div class="line"><span class="lineno">  708</span>            {</div>
+<div class="line"><span class="lineno">  709</span>                <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context exception: &quot;</span>, e.what());</div>
+<div class="line"><span class="lineno">  710</span>            }</div>
+<div class="line"><span class="lineno">  711</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_context thread stopped.&quot;</span>);</div>
+<div class="line"><span class="lineno">  712</span>        });</div>
+<div class="line"><span class="lineno">  713</span>        <span class="comment">// clang-format on</span></div>
+<div class="line"><span class="lineno">  714</span> </div>
+<div class="line"><span class="lineno">  715</span>        <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8">ClientProtocol::start</a>(<a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512">getType</a>());</div>
+<div class="line"><span class="lineno">  716</span> </div>
+<div class="line"><span class="lineno">  717</span>        <span class="comment">// Authentication on the first port only identifies the client. Do not</span></div>
+<div class="line"><span class="lineno">  718</span>        <span class="comment">// report readiness until the session port has also verified the pinned</span></div>
+<div class="line"><span class="lineno">  719</span>        <span class="comment">// server key; otherwise callers can send commands to the closing</span></div>
+<div class="line"><span class="lineno">  720</span>        <span class="comment">// handshake socket and lose them during the switch.</span></div>
+<div class="line"><span class="lineno">  721</span>        <span class="keyword">const</span> <span class="keyword">auto</span> deadline = std::chrono::steady_clock::now() + std::chrono::seconds(5);</div>
+<div class="line"><span class="lineno">  722</span>        <span class="keywordflow">while</span> (!m_useSwitchedPort.load() &amp;&amp; !m_stopped-&gt;load() &amp;&amp;</div>
+<div class="line"><span class="lineno">  723</span>               <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0">getProtocolStatus</a>() == <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2a06aa6fa8bdc2078e7e1bd903e70c8f6a">ProtocolStatus::connected</a> &amp;&amp;</div>
+<div class="line"><span class="lineno">  724</span>               std::chrono::steady_clock::now() &lt; deadline)</div>
+<div class="line"><span class="lineno">  725</span>            std::this_thread::sleep_for(std::chrono::milliseconds(10));</div>
+<div class="line"><span class="lineno">  726</span>        <span class="keywordflow">if</span> (!m_useSwitchedPort.load())</div>
+<div class="line"><span class="lineno">  727</span>        {</div>
+<div class="line"><span class="lineno">  728</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Session port did not verify the server identity&quot;</span>);</div>
+<div class="line"><span class="lineno">  729</span>            <a class="code hl_function" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992">updateProtocolStatus</a>(<a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2acb5e100e5a9a3e7f6d1fd97512215282">ProtocolStatus::error</a>);</div>
+<div class="line"><span class="lineno">  730</span>            <a class="code hl_function" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351">stop</a>();</div>
+<div class="line"><span class="lineno">  731</span>        }</div>
+<div class="line"><span class="lineno">  732</span>    }</div>
+<div class="line"><span class="lineno">  733</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  734</span>    {</div>
+<div class="line"><span class="lineno">  735</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;Failed to connect to the server&quot;</span>);</div>
+<div class="line"><span class="lineno">  736</span>    }</div>
+<div class="line"><span class="lineno">  737</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a8818a693340eed14a9110c9988eac982"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">nexilis::Log::debug</a></div><div class="ttdeci">static void debug(const T &amp;data, const Args &amp;... args)</div><div class="ttdoc">All the overloaded printing functions.</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00105">log.hh:105</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1NXProtocol_html_a3248202c59d7174876a5d268d6021d64"><div class="ttname"><a href="../../d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64">nexilis::NXProtocol::getMode</a></div><div class="ttdeci">static Mode getMode(Type type)</div><div class="ttdoc">Get the mode of a type.</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d86/nx__protocol_8cc_source.html#l00022">nx_protocol.cc:22</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1ClientProtocol_html_a179d25c69c4a8ece4a2b75c81b3fb6d8"><div class="ttname"><a href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8">nexilis::client::ClientProtocol::start</a></div><div class="ttdeci">void start(NXProtocol::Type type)</div><div class="ttdef"><b>Definition</b> <a href="../../df/d3c/client__protocol_8cc_source.html#l00131">client_protocol.cc:131</a></div></div>
@@ -941,136 +940,137 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1nxboost_1_1TCPClient_html_a603d6e40cbf86e6754008c220c620512"><div class="ttname"><a href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512">nexilis::client::nxboost::TCPClient::getType</a></div><div class="ttdeci">NXProtocol::Type getType() override</div><div class="ttdoc">NXProtocol::getType() implementation.</div><div class="ttdef"><b>Definition</b> <a href="../../d1/dab/client_2protocol_2nxboost_2tcp__client_8hh_source.html#l00075">tcp_client.hh:75</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1client_html_af8d5b5008691d1832d523cc9008fede2a06aa6fa8bdc2078e7e1bd903e70c8f6a"><div class="ttname"><a href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2a06aa6fa8bdc2078e7e1bd903e70c8f6a">nexilis::client::ProtocolStatus::connected</a></div><div class="ttdeci">@ connected</div></div>
 <div class="ttc" id="anamespacenexilis_1_1client_html_af8d5b5008691d1832d523cc9008fede2acb5e100e5a9a3e7f6d1fd97512215282"><div class="ttname"><a href="../../d2/dbe/namespacenexilis_1_1client.html#af8d5b5008691d1832d523cc9008fede2acb5e100e5a9a3e7f6d1fd97512215282">nexilis::client::ProtocolStatus::error</a></div><div class="ttdeci">@ error</div></div>
-<div class="ttc" id="anamespacenexilis_1_1server_html_acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d">nexilis::server::AuthenticationMode::password_protected</a></div><div class="ttdeci">@ password_protected</div></div>
+<div class="ttc" id="anamespacenexilis_1_1server_html_acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34">nexilis::server::AuthenticationMode::tls</a></div><div class="ttdeci">@ tls</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient_aa33257eb91ceaddd1289e83aa03d7ba6_cgraph.png" border="0" usemap="#ad1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient_aa33257eb91ceaddd1289e83aa03d7ba6_cgraph" alt=""/></div>
 <map name="ad1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient_aa33257eb91ceaddd1289e83aa03d7ba6_cgraph" id="ad1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient_aa33257eb91ceaddd1289e83aa03d7ba6_cgraph">
-<area shape="rect" title="NXProtocol::start() implementation." alt="" coords="5,811,175,851"/>
-<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982" title="All the overloaded printing functions." alt="" coords="761,635,905,661"/>
-<area shape="poly" title=" " alt="" coords="96,851,110,953,136,1100,154,1175,174,1242,198,1297,211,1318,224,1333,263,1356,318,1375,384,1390,456,1399,527,1401,593,1396,647,1383,669,1374,685,1362,702,1339,714,1308,722,1271,725,1228,723,1131,713,1024,703,916,699,816,701,772,706,732,717,698,733,672,746,660,750,664,737,675,722,701,712,733,706,772,704,816,709,916,719,1023,728,1130,730,1229,727,1272,720,1310,707,1342,689,1366,671,1378,649,1388,594,1401,527,1406,455,1404,383,1395,317,1380,261,1361,221,1337,207,1321,193,1300,169,1244,149,1176,131,1101,105,954,91,851"/>
-<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="515,13,650,38"/>
-<area shape="poly" title=" " alt="" coords="89,810,94,719,112,580,129,500,152,419,182,340,220,265,275,187,301,158,328,133,392,91,478,47,501,37,503,42,480,52,395,96,331,138,305,162,279,190,225,268,187,342,157,421,134,502,117,581,99,720,94,811"/>
-<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a" title=" " alt="" coords="479,112,687,152"/>
-<area shape="poly" title=" " alt="" coords="104,809,154,746,221,671,252,644,281,623,335,592,360,577,383,558,406,534,428,500,447,456,453,416,452,378,448,341,443,305,444,267,453,227,476,185,491,169,508,157,511,161,495,173,481,188,458,229,449,268,449,304,453,341,458,378,459,417,452,458,433,503,410,537,387,562,363,581,338,597,284,628,255,648,225,675,158,749,108,812"/>
-<area shape="rect" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64" title="Get the mode of a type." alt="" coords="510,1184,655,1224"/>
-<area shape="poly" title=" " alt="" coords="110,849,167,911,253,997,360,1089,419,1132,480,1170,498,1179,496,1183,477,1174,416,1136,357,1093,249,1001,163,914,106,853"/>
-<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0" title="Get the connection status of client protocol." alt="" coords="479,1248,687,1288"/>
-<area shape="poly" title=" " alt="" coords="97,850,108,906,132,983,148,1025,169,1066,195,1104,224,1138,279,1180,341,1211,405,1234,466,1249,465,1254,403,1239,339,1216,276,1184,221,1142,190,1107,165,1068,144,1027,127,985,103,908,92,851"/>
-<area shape="rect" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512" title="NXProtocol::getType() implementation." alt="" coords="242,1427,411,1467"/>
-<area shape="poly" title=" " alt="" coords="96,850,110,964,136,1131,154,1217,174,1296,198,1362,225,1406,237,1418,233,1421,221,1410,193,1364,169,1298,148,1218,131,1132,104,965,91,851"/>
-<area shape="rect" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae" title="Get the classes name as header for log messages." alt="" coords="493,62,672,87"/>
-<area shape="poly" title=" " alt="" coords="93,810,108,745,135,651,172,543,220,436,275,328,322,244,350,207,383,171,424,135,477,98,491,90,493,95,480,102,428,139,387,175,354,210,327,246,280,330,225,438,177,545,140,653,114,747,98,811"/>
-<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="223,685,431,725"/>
-<area shape="poly" title=" " alt="" coords="128,808,275,729,277,734,130,813"/>
-<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992" title="Change the connection status of client protocol." alt="" coords="479,1312,687,1352"/>
-<area shape="poly" title=" " alt="" coords="94,851,98,925,104,976,115,1032,131,1090,154,1147,185,1200,225,1246,250,1267,278,1284,340,1309,404,1323,465,1331,464,1336,403,1329,338,1314,276,1288,247,1271,221,1250,180,1203,149,1150,126,1092,110,1034,99,977,92,926,88,851"/>
-<area shape="rect" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351" title="NXProtocol::stop() implementation." alt="" coords="242,449,411,489"/>
-<area shape="poly" title=" " alt="" coords="96,810,142,702,178,633,221,566,253,529,287,497,291,501,257,532,225,570,182,636,147,704,101,812"/>
-<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="1001,699,1167,739"/>
-<area shape="poly" title=" " alt="" coords="884,658,931,671,1005,692,1004,697,930,676,883,663"/>
-<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="749,5,916,45"/>
-<area shape="poly" title=" " alt="" coords="650,23,736,23,736,28,650,28"/>
-<area shape="poly" title=" " alt="" coords="412,683,478,671,620,656,747,648,747,653,620,661,479,676,413,688"/>
-<area shape="poly" title=" " alt="" coords="339,684,384,605,409,554,428,501,436,457,438,400,438,267,439,200,444,138,456,86,465,65,477,47,501,31,504,35,481,51,470,67,461,87,450,139,444,200,443,267,443,401,441,457,433,502,414,556,389,608,344,686"/>
-<area shape="poly" title=" " alt="" coords="357,683,395,649,414,628,428,604,441,572,450,542,455,485,449,432,439,381,431,330,430,279,435,252,443,225,457,198,477,169,487,158,491,162,481,172,462,200,448,227,440,253,436,279,436,329,445,380,455,431,460,485,455,543,446,574,433,607,418,631,399,653,360,687"/>
-<area shape="poly" title=" " alt="" coords="336,725,404,967,447,1099,466,1146,481,1170,499,1183,495,1188,477,1174,461,1148,442,1101,399,969,331,726"/>
-<area shape="poly" title=" " alt="" coords="330,725,332,817,339,881,350,953,369,1028,395,1103,432,1173,455,1205,481,1234,484,1238,481,1242,477,1238,451,1208,428,1175,390,1105,363,1030,345,954,333,882,327,817,325,726"/>
-<area shape="poly" title=" " alt="" coords="339,684,384,605,408,554,428,501,435,462,438,412,439,294,442,234,447,179,458,132,477,98,481,94,485,97,481,102,463,134,452,179,447,234,445,294,443,412,440,462,433,502,413,556,389,608,344,686"/>
-<area shape="rect" href="../../d9/d3d/group__BytevectorConversions.html#ga38e516c60d98cb71153ded26ce2b67e5" title=" " alt="" coords="749,315,916,355"/>
-<area shape="poly" title=" " alt="" coords="356,683,395,649,413,628,428,604,443,563,447,523,444,486,437,449,433,414,435,380,448,347,477,314,511,292,548,279,587,273,628,273,707,286,774,307,772,312,705,291,627,279,588,279,549,284,513,297,480,318,453,349,440,381,438,414,443,449,449,485,452,523,449,564,433,607,417,631,398,653,359,687"/>
-<area shape="rect" href="../../db/df7/classnexilis_1_1client_1_1__Packet.html#a5c1c9bd6e35fecaf62084e5fd9387f83" title=" " alt="" coords="499,328,666,368"/>
-<area shape="poly" title=" " alt="" coords="355,683,394,649,413,628,428,604,442,572,447,543,445,488,444,461,446,434,456,406,477,378,486,370,489,374,481,382,461,409,452,435,449,461,450,487,452,543,447,574,433,607,417,631,397,653,358,687"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#ac9aa7a3e3594d8a15bf6e0efeed2c91c" title=" " alt="" coords="495,749,671,789"/>
-<area shape="poly" title=" " alt="" coords="408,723,490,743,489,749,407,728"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0da5e76dbcd21ea949de27a071b133a1" title=" " alt="" coords="495,813,671,853"/>
-<area shape="poly" title=" " alt="" coords="357,724,412,761,480,799,497,806,495,811,477,804,409,766,354,728"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="495,877,671,917"/>
-<area shape="poly" title=" " alt="" coords="344,724,398,792,437,830,480,863,491,869,488,874,477,868,433,834,395,796,340,727"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="495,941,671,981"/>
-<area shape="poly" title=" " alt="" coords="338,724,358,767,388,821,429,878,454,904,480,927,488,932,485,937,477,931,450,908,425,882,384,824,353,769,334,727"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aa05e1f34d3108b2c4c098a33d222d86c" title="If the client boost TCP connection is ready." alt="" coords="745,227,921,267"/>
-<area shape="poly" title=" " alt="" coords="356,683,395,649,413,628,428,604,445,557,449,513,444,470,437,430,431,390,433,351,446,313,477,274,504,253,534,238,566,227,600,220,668,217,731,222,731,227,667,222,600,226,567,232,536,243,507,258,481,278,451,315,438,352,437,390,442,429,450,470,454,513,450,558,433,607,418,631,399,653,359,687"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1a217bf8d2dfcc6a0f37b7fb0b1eb010" title="Is the server aware of the client, is the ClientAPI and Packet ready for use." alt="" coords="996,507,1172,547"/>
-<area shape="poly" title=" " alt="" coords="334,725,347,781,374,856,393,895,417,932,446,965,480,991,521,1008,576,1022,640,1031,709,1035,777,1034,840,1026,892,1012,929,991,940,977,948,958,957,908,959,847,956,780,953,712,953,649,959,596,966,574,977,557,983,550,987,554,981,560,971,576,964,597,958,649,958,712,961,780,964,847,963,909,954,960,945,980,932,995,894,1017,841,1032,778,1039,709,1041,639,1037,575,1027,519,1014,477,996,442,969,413,935,388,898,369,858,342,783,329,726"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7393249336e504ba53d1182b19022c9f" title="If the client boost UDP connection is ready." alt="" coords="745,163,921,203"/>
-<area shape="poly" title=" " alt="" coords="356,683,395,649,413,628,428,604,438,569,443,523,444,411,445,354,449,301,458,257,466,240,477,226,494,214,519,204,583,190,657,183,731,180,731,185,658,188,584,196,520,209,497,219,481,230,471,243,464,259,454,302,450,354,449,411,448,523,444,570,433,606,418,631,399,653,359,687"/>
-<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a4f1a10ae05e2d672a42a12b956b0e3b5" title="Send nexilis message (nx_data) to server." alt="" coords="479,1056,687,1096"/>
-<area shape="poly" title=" " alt="" coords="334,725,348,785,376,868,395,913,419,957,447,999,480,1035,496,1047,493,1051,477,1039,443,1002,414,960,390,915,371,870,343,786,329,726"/>
-<area shape="rect" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480" title="Returns a string value of the Type." alt="" coords="510,1120,655,1160"/>
-<area shape="poly" title=" " alt="" coords="332,725,342,797,365,899,384,955,410,1010,441,1061,480,1106,499,1119,496,1123,477,1110,437,1064,405,1012,380,957,360,901,336,798,327,726"/>
-<area shape="poly" title=" " alt="" coords="333,725,350,842,381,1015,401,1104,425,1186,452,1253,466,1279,481,1298,484,1302,481,1306,477,1302,461,1282,447,1255,420,1188,396,1105,375,1016,344,843,328,726"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aef58620c267d5289d4bac61a45473e04" title="Steal the runtime until af_inet TCP connection is ready." alt="" coords="493,571,672,611"/>
-<area shape="poly" title=" " alt="" coords="364,683,478,627,511,613,513,618,480,632,366,688"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0e2d5869a2928781d0403ecef064787b" title="Steal the runtime until af_inet UDP connection is ready." alt="" coords="491,392,674,432"/>
-<area shape="poly" title=" " alt="" coords="352,683,391,648,428,604,444,574,451,549,459,523,477,493,505,463,536,438,539,442,508,467,481,496,464,525,456,550,449,576,433,607,395,652,356,687"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a528794b5d8aadca2cb1c196948e76b27" title="Steal the runtime until af_unix DGRAM connection is ready." alt="" coords="481,685,685,725"/>
-<area shape="poly" title=" " alt="" coords="431,703,467,703,467,708,431,708"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7ed744f06b2070ebd3e0e69206cf9d55" title="Steal the runtime until af_unix STREAM connection is ready." alt="" coords="479,507,686,547"/>
-<area shape="poly" title=" " alt="" coords="347,683,477,557,489,550,492,555,480,561,351,687"/>
-<area shape="poly" title=" " alt="" coords="787,315,784,305,791,296,808,290,833,288,861,291,877,298,875,303,860,296,833,293,809,295,794,300,789,306,792,314"/>
-<area shape="poly" title=" " alt="" coords="666,341,736,337,736,342,666,346"/>
-<area shape="rect" href="../../db/df7/classnexilis_1_1client_1_1__Packet.html#afc8bff2cca98f67e7761cd59300be9a6" title=" " alt="" coords="749,379,916,419"/>
-<area shape="poly" title=" " alt="" coords="667,362,736,376,735,382,665,367"/>
-<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#ab95ffc32ccb2385b27dcf463e15e9f0b" title=" " alt="" coords="735,749,931,789"/>
-<area shape="poly" title=" " alt="" coords="671,767,721,767,721,772,671,772"/>
-<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a33bfbfc3337ed0decded7a9f4e86873d" title=" " alt="" coords="735,813,931,853"/>
-<area shape="poly" title=" " alt="" coords="671,831,721,831,721,836,671,836"/>
-<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="761,877,905,917"/>
-<area shape="poly" title=" " alt="" coords="671,895,747,895,747,900,671,900"/>
-<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a6b99a0a749fa94f3696e631d82c56d14" title=" " alt="" coords="761,941,905,981"/>
-<area shape="poly" title=" " alt="" coords="671,959,747,959,747,964,671,964"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a84b44eacc5901081c9d8083047569d86" title="boost TCP" alt="" coords="981,227,1187,267"/>
-<area shape="poly" title=" " alt="" coords="921,244,967,244,967,249,921,249"/>
-<area shape="rect" href="../../d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#acf2fb4a90a19b3e6a393bcf9ffdca10c" title=" " alt="" coords="995,443,1173,483"/>
-<area shape="poly" title=" " alt="" coords="917,265,933,277,947,296,955,316,957,355,960,392,967,411,981,429,985,433,981,437,977,432,962,413,954,394,952,355,949,317,943,299,929,281,914,269"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a51524818393c2a2a704ee3b3db7b7729" title=" " alt="" coords="996,379,1172,419"/>
-<area shape="poly" title=" " alt="" coords="914,265,932,277,950,299,957,322,964,344,981,365,987,369,984,374,977,369,959,346,952,324,945,302,929,281,911,269"/>
-<area shape="poly" title=" " alt="" coords="918,265,933,277,951,305,959,333,960,360,957,387,954,414,955,440,963,466,981,493,986,498,983,502,977,496,958,469,950,441,949,414,952,387,955,360,954,333,947,307,929,280,915,269"/>
-<area shape="rect" href="../../d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#a5b874da4915fb5a4bb056d88f21f294f" title=" " alt="" coords="1243,379,1434,419"/>
-<area shape="poly" title=" " alt="" coords="1172,396,1229,396,1229,401,1172,401"/>
-<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#acdfe3d44bf864dd3916866a369f42ad2" title=" " alt="" coords="1237,507,1440,547"/>
-<area shape="poly" title=" " alt="" coords="1172,524,1223,524,1223,529,1172,529"/>
-<area shape="poly" title=" " alt="" coords="918,201,933,213,951,241,959,269,960,296,957,323,954,350,955,376,963,402,981,429,986,434,982,437,977,432,958,405,950,377,949,350,952,323,955,296,954,269,947,243,929,216,915,205"/>
-<area shape="poly" title=" " alt="" coords="917,201,933,213,947,232,955,252,957,291,960,328,967,347,981,365,986,370,983,374,977,368,962,349,954,330,952,291,949,253,943,235,929,217,914,205"/>
-<area shape="poly" title=" " alt="" coords="919,201,933,213,955,249,964,285,963,321,957,355,951,390,950,424,959,458,981,493,986,499,983,502,977,496,954,460,945,425,946,389,952,355,957,320,959,286,950,251,929,216,915,205"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0384170cf8cea4868f8edc1f54dd1a8b" title="boost UDP" alt="" coords="979,163,1189,203"/>
-<area shape="poly" title=" " alt="" coords="921,180,965,180,965,185,921,185"/>
-<area shape="poly" title=" " alt="" coords="671,608,764,630,763,635,670,613"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aed14aeef5e50d2815d6b7c93dcbcf289" title="If the client TCP af_inet connection is ready." alt="" coords="745,571,921,611"/>
-<area shape="poly" title=" " alt="" coords="672,588,730,588,730,593,672,593"/>
-<area shape="poly" title=" " alt="" coords="909,568,929,557,944,541,952,525,961,509,977,493,986,487,989,491,980,497,965,512,957,528,948,544,932,561,911,573"/>
-<area shape="poly" title=" " alt="" coords="913,568,929,557,941,541,948,526,952,494,956,462,963,445,977,429,982,424,986,428,981,433,968,448,961,463,957,495,953,527,946,544,933,561,916,573"/>
-<area shape="poly" title=" " alt="" coords="911,568,991,547,993,553,913,573"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a3be92a07de9c7a79109dcc16f0b40d05" title="af_inet TCP." alt="" coords="987,635,1181,675"/>
-<area shape="poly" title=" " alt="" coords="913,608,993,629,991,634,911,613"/>
-<area shape="poly" title=" " alt="" coords="664,430,689,449,704,471,711,494,712,538,713,580,721,600,737,621,750,631,747,635,733,625,716,603,708,581,707,538,706,495,699,474,685,453,660,434"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a90e4f340ab3adebf3635862bd9bfc62a" title="Stuff related to specific connnections." alt="" coords="745,443,921,483"/>
-<area shape="poly" title=" " alt="" coords="675,428,732,440,730,445,674,433"/>
-<area shape="poly" title=" " alt="" coords="921,460,981,460,981,465,921,465"/>
-<area shape="poly" title=" " alt="" coords="911,440,991,419,993,425,913,445"/>
-<area shape="poly" title=" " alt="" coords="913,480,993,501,991,506,911,485"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af38da76c91dabe16da1d8a0c7dc446a0" title="af_inet UDP." alt="" coords="985,315,1183,355"/>
-<area shape="poly" title=" " alt="" coords="909,440,929,429,944,413,952,397,961,381,977,365,986,359,989,363,980,369,965,384,957,400,948,416,932,433,911,445"/>
-<area shape="poly" title=" " alt="" coords="670,683,763,661,764,666,671,688"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0f9c82bb43198858b47dbbafefec1366" title="If the client af_unix DGRAM connection is ready." alt="" coords="745,685,921,725"/>
-<area shape="poly" title=" " alt="" coords="685,703,731,703,731,708,685,708"/>
-<area shape="poly" title=" " alt="" coords="914,683,929,672,944,650,951,628,952,584,952,539,960,516,977,493,981,488,985,492,981,496,965,518,958,540,957,584,957,629,949,652,933,675,917,687"/>
-<area shape="poly" title=" " alt="" coords="915,683,929,672,948,642,956,612,956,582,952,552,948,522,948,491,956,460,977,429,983,423,986,427,981,432,961,462,953,492,953,521,957,551,961,582,961,612,953,644,933,675,919,687"/>
-<area shape="poly" title=" " alt="" coords="913,683,929,671,940,658,947,644,952,615,957,586,964,571,977,557,983,552,986,556,981,561,969,574,962,588,957,616,952,646,945,661,932,675,916,687"/>
-<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a5e7f408ec07dd8f294f3bedf1952da2d" title="af_unix DGRAM" alt="" coords="986,763,1182,803"/>
-<area shape="poly" title=" " alt="" coords="899,723,979,748,1005,756,1003,761,978,753,897,728"/>
-<area shape="poly" title=" " alt="" coords="667,545,688,557,704,573,713,590,721,606,736,621,749,628,746,632,733,625,717,609,708,592,700,576,685,561,665,549"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2cdac5ce3d3fb33495382137b06878a5" title="If the client af_unix STREAM connection is ready." alt="" coords="745,507,921,547"/>
-<area shape="poly" title=" " alt="" coords="686,524,731,524,731,529,686,529"/>
-<area shape="poly" title=" " alt="" coords="911,504,991,483,993,489,913,509"/>
-<area shape="poly" title=" " alt="" coords="909,504,929,493,944,477,952,461,961,445,977,429,986,423,989,427,980,433,965,448,957,464,948,480,932,497,911,509"/>
-<area shape="poly" title=" " alt="" coords="921,524,982,524,982,529,921,529"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af44554958311acac3fdbef1d97b5e108" title="af_unix STREAM." alt="" coords="996,571,1172,611"/>
-<area shape="poly" title=" " alt="" coords="913,544,993,565,991,570,911,549"/>
-<area shape="poly" title=" " alt="" coords="411,449,477,442,549,444,586,449,622,459,657,473,688,493,703,507,711,524,715,557,718,590,724,606,736,621,749,630,746,634,733,625,719,608,712,591,709,557,706,525,699,510,685,497,654,478,621,464,585,455,549,449,477,448,412,454"/>
-<area shape="poly" title=" " alt="" coords="337,448,380,367,428,262,439,215,442,174,450,137,460,118,477,98,483,93,487,97,481,102,464,121,455,138,447,175,445,215,433,264,385,370,342,450"/>
+<area shape="rect" title="NXProtocol::start() implementation." alt="" coords="5,545,175,585"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982" title="All the overloaded printing functions." alt="" coords="761,283,905,308"/>
+<area shape="poly" title=" " alt="" coords="98,543,145,459,180,408,221,362,283,303,337,261,397,230,478,204,536,189,583,185,630,189,687,204,722,217,755,235,808,272,805,276,752,239,720,222,686,209,629,195,583,190,537,195,479,209,399,235,340,266,287,307,225,365,184,412,149,462,103,546"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="515,117,650,143"/>
+<area shape="poly" title=" " alt="" coords="88,544,92,471,98,421,109,367,125,311,149,257,180,207,221,165,253,144,287,129,324,118,362,111,436,108,503,113,502,118,436,113,363,117,325,123,289,134,255,149,224,169,184,211,153,259,130,313,114,368,103,422,97,472,94,545"/>
+<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a" title=" " alt="" coords="479,218,687,258"/>
+<area shape="poly" title=" " alt="" coords="112,542,172,491,260,420,365,344,477,274,505,261,508,266,480,279,368,348,263,424,175,495,116,546"/>
+<area shape="rect" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64" title="Get the mode of a type." alt="" coords="510,1253,655,1293"/>
+<area shape="poly" title=" " alt="" coords="104,584,122,616,149,657,183,697,224,732,253,746,280,753,333,753,359,753,384,757,409,768,433,790,453,818,467,846,475,874,478,902,473,957,460,1011,447,1066,441,1120,443,1148,450,1176,462,1204,481,1232,500,1249,496,1253,477,1236,457,1206,445,1177,438,1148,435,1120,441,1065,455,1010,468,956,473,902,470,875,462,848,449,821,429,793,406,772,382,762,358,758,333,758,280,758,251,751,221,736,180,701,145,660,118,619,99,586"/>
+<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0" title="Get the connection status of client protocol." alt="" coords="479,1317,687,1357"/>
+<area shape="poly" title=" " alt="" coords="100,584,115,628,140,683,176,741,199,767,224,789,252,805,279,811,332,809,357,807,383,809,408,819,433,840,454,870,469,899,477,928,480,958,474,1015,459,1073,444,1130,438,1187,440,1216,447,1244,460,1274,481,1303,483,1306,479,1309,477,1306,456,1276,442,1246,435,1216,432,1187,439,1129,454,1071,468,1014,474,958,472,929,464,901,450,873,429,844,406,824,382,815,357,812,332,814,278,816,250,810,221,794,195,771,172,744,135,686,110,630,95,586"/>
+<area shape="rect" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512" title="NXProtocol::getType() implementation." alt="" coords="242,898,411,938"/>
+<area shape="poly" title=" " alt="" coords="97,584,108,641,131,720,148,762,169,804,194,843,224,877,240,889,236,894,221,881,190,846,164,806,143,764,126,721,103,643,91,585"/>
+<area shape="rect" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae" title="Get the classes name as header for log messages." alt="" coords="493,68,672,93"/>
+<area shape="poly" title=" " alt="" coords="92,544,107,452,135,323,153,258,173,199,196,151,221,119,252,97,286,81,323,70,360,63,435,59,501,64,501,69,435,64,361,68,324,75,288,86,255,102,224,123,200,153,178,201,158,259,140,325,113,453,97,545"/>
+<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="223,682,431,722"/>
+<area shape="poly" title=" " alt="" coords="127,583,281,673,278,678,125,587"/>
+<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992" title="Change the connection status of client protocol." alt="" coords="479,1381,687,1421"/>
+<area shape="poly" title=" " alt="" coords="97,584,109,637,132,706,149,743,170,779,195,812,224,840,251,855,278,861,304,861,330,857,357,854,382,855,408,864,433,884,445,903,453,926,462,983,462,1052,459,1126,455,1201,455,1269,463,1327,470,1349,481,1367,483,1370,479,1373,477,1370,465,1352,457,1328,450,1270,450,1200,453,1126,457,1052,456,984,448,927,440,905,429,888,405,869,381,860,357,859,331,862,305,866,277,866,249,860,221,844,191,815,166,782,145,746,128,708,104,638,92,586"/>
+<area shape="rect" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351" title="NXProtocol::stop() implementation." alt="" coords="242,7,411,47"/>
+<area shape="poly" title=" " alt="" coords="88,545,89,459,94,399,104,332,120,261,144,191,177,124,221,64,234,53,237,57,225,68,182,127,149,193,125,262,109,332,100,399,95,459,93,545"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="1001,217,1167,257"/>
+<area shape="poly" title=" " alt="" coords="887,280,987,257,988,262,889,285"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="749,110,916,150"/>
+<area shape="poly" title=" " alt="" coords="650,127,736,127,736,133,650,133"/>
+<area shape="poly" title=" " alt="" coords="334,681,428,457,438,416,441,381,450,349,461,334,477,319,510,298,546,284,584,274,623,269,699,269,765,278,764,283,699,275,624,275,585,279,548,289,513,303,480,323,465,337,455,351,447,382,443,417,433,459,339,683"/>
+<area shape="poly" title=" " alt="" coords="327,681,337,599,362,476,381,407,406,336,438,268,477,204,508,172,543,147,546,152,511,176,481,208,443,271,411,339,386,408,367,477,343,600,332,682"/>
+<area shape="poly" title=" " alt="" coords="336,680,379,591,428,471,436,441,439,415,441,367,448,323,459,299,477,275,490,263,493,267,481,279,463,302,453,324,446,368,445,415,441,442,433,472,384,593,341,683"/>
+<area shape="poly" title=" " alt="" coords="411,720,433,739,454,772,468,804,476,836,479,867,472,928,457,988,443,1048,436,1108,439,1138,446,1169,460,1200,481,1232,500,1249,496,1253,477,1236,455,1203,441,1171,433,1139,431,1108,437,1047,452,987,467,927,473,867,471,837,463,806,449,774,429,743,407,724"/>
+<area shape="poly" title=" " alt="" coords="364,720,402,750,419,769,433,790,447,839,453,902,450,1053,448,1130,451,1201,461,1261,469,1284,481,1303,483,1306,479,1309,477,1306,464,1287,455,1262,445,1202,443,1130,445,1053,447,902,442,840,428,793,415,772,398,754,361,724"/>
+<area shape="poly" title=" " alt="" coords="328,681,344,563,374,389,394,299,418,216,446,149,461,123,477,103,481,99,484,103,481,107,465,126,451,151,423,218,400,300,379,390,349,564,333,682"/>
+<area shape="rect" href="../../db/df7/classnexilis_1_1client_1_1__Packet.html#a5c1c9bd6e35fecaf62084e5fd9387f83" title=" " alt="" coords="499,653,666,693"/>
+<area shape="poly" title=" " alt="" coords="430,688,485,681,486,687,431,693"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#ac9aa7a3e3594d8a15bf6e0efeed2c91c" title=" " alt="" coords="495,818,671,858"/>
+<area shape="poly" title=" " alt="" coords="398,720,432,739,448,754,457,769,466,783,480,797,502,810,499,815,477,802,461,786,452,771,444,757,429,743,396,725"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0da5e76dbcd21ea949de27a071b133a1" title=" " alt="" coords="495,882,671,922"/>
+<area shape="poly" title=" " alt="" coords="406,720,433,739,446,756,453,773,457,806,461,837,468,853,481,868,486,873,482,877,477,872,463,856,456,839,452,806,448,774,441,758,429,743,403,724"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="495,946,671,986"/>
+<area shape="poly" title=" " alt="" coords="408,720,433,739,450,764,457,789,458,814,457,838,455,862,456,886,464,909,481,932,485,937,481,940,477,936,459,911,451,887,450,862,451,838,453,814,452,790,445,767,429,743,405,724"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="495,1010,671,1050"/>
+<area shape="poly" title=" " alt="" coords="409,720,433,739,453,773,461,806,461,839,456,871,452,902,452,933,460,965,481,996,486,1001,482,1005,477,1000,455,967,446,934,447,902,451,870,456,838,456,807,449,775,429,743,406,724"/>
+<area shape="rect" href="../../df/d06/group__RandFunctions.html#gacb4f385a6c9480e76c639947e185ff07" title=" " alt="" coords="493,1074,672,1114"/>
+<area shape="poly" title=" " alt="" coords="410,720,433,739,447,760,457,781,466,823,464,863,456,903,449,942,447,981,456,1021,466,1040,481,1060,484,1064,480,1068,477,1064,461,1043,451,1022,442,982,443,942,451,902,458,863,461,823,452,783,443,763,429,743,407,724"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aa05e1f34d3108b2c4c098a33d222d86c" title="If the client boost TCP connection is ready." alt="" coords="745,741,921,781"/>
+<area shape="poly" title=" " alt="" coords="431,711,731,746,730,752,431,717"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1a217bf8d2dfcc6a0f37b7fb0b1eb010" title="Is the server aware of the client, is the ClientAPI and Packet ready for use." alt="" coords="996,601,1172,641"/>
+<area shape="poly" title=" " alt="" coords="405,720,420,730,433,743,443,761,449,784,456,839,452,972,449,1041,451,1103,460,1154,469,1174,481,1188,505,1206,528,1216,551,1218,574,1216,625,1202,686,1187,762,1180,823,1175,851,1169,877,1157,902,1139,929,1111,949,1082,962,1053,970,1024,972,996,966,940,952,883,938,827,932,769,934,740,942,711,956,681,977,651,983,644,987,648,981,654,960,684,947,712,940,741,937,769,943,826,957,882,971,939,977,996,975,1025,967,1055,953,1084,933,1114,906,1143,879,1162,852,1174,824,1181,762,1186,687,1193,626,1207,575,1221,551,1224,527,1221,502,1211,477,1192,464,1176,455,1156,446,1104,444,1041,447,972,450,839,444,785,438,763,429,746,417,734,402,724"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7393249336e504ba53d1182b19022c9f" title="If the client boost UDP connection is ready." alt="" coords="745,805,921,845"/>
+<area shape="poly" title=" " alt="" coords="389,720,479,746,611,778,732,803,731,808,609,783,478,751,388,725"/>
+<area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a4f1a10ae05e2d672a42a12b956b0e3b5" title="Send nexilis message (nx_data) to server." alt="" coords="479,1138,687,1178"/>
+<area shape="poly" title=" " alt="" coords="411,720,433,739,450,765,461,790,468,815,470,840,466,888,456,935,446,982,442,1029,445,1052,452,1076,463,1100,481,1124,484,1128,480,1131,477,1128,459,1103,447,1078,440,1054,437,1029,440,981,451,934,461,887,465,840,463,816,456,792,445,767,429,743,407,724"/>
+<area shape="rect" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480" title="Returns a string value of the Type." alt="" coords="510,525,655,565"/>
+<area shape="poly" title=" " alt="" coords="345,680,401,628,438,599,477,574,496,566,498,570,480,579,441,604,405,632,349,684"/>
+<area shape="poly" title=" " alt="" coords="350,720,394,772,416,805,433,841,444,892,448,958,445,1112,445,1191,448,1263,460,1324,469,1348,481,1367,483,1370,479,1373,477,1370,464,1350,455,1325,443,1264,439,1191,440,1112,443,958,439,893,428,843,411,808,390,775,346,724"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aef58620c267d5289d4bac61a45473e04" title="Steal the runtime until af_inet TCP connection is ready." alt="" coords="493,461,672,501"/>
+<area shape="poly" title=" " alt="" coords="336,680,358,644,390,598,430,551,477,511,487,505,489,509,480,515,433,555,394,601,362,647,341,683"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0e2d5869a2928781d0403ecef064787b" title="Steal the runtime until af_inet UDP connection is ready." alt="" coords="491,333,674,373"/>
+<area shape="poly" title=" " alt="" coords="335,681,412,511,453,425,477,383,483,378,486,382,481,386,458,427,417,513,339,683"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a528794b5d8aadca2cb1c196948e76b27" title="Steal the runtime until af_unix DGRAM connection is ready." alt="" coords="481,589,685,629"/>
+<area shape="poly" title=" " alt="" coords="373,680,478,638,500,630,502,636,480,643,375,684"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7ed744f06b2070ebd3e0e69206cf9d55" title="Steal the runtime until af_unix STREAM connection is ready." alt="" coords="479,397,686,437"/>
+<area shape="poly" title=" " alt="" coords="332,681,350,633,380,570,422,504,448,473,477,447,485,441,488,446,480,451,452,477,426,507,384,573,355,635,337,683"/>
+<area shape="rect" href="../../d9/d3d/group__BytevectorConversions.html#ga38e516c60d98cb71153ded26ce2b67e5" title=" " alt="" coords="749,677,916,717"/>
+<area shape="poly" title=" " alt="" coords="666,678,736,685,735,690,666,683"/>
+<area shape="rect" href="../../db/df7/classnexilis_1_1client_1_1__Packet.html#afc8bff2cca98f67e7761cd59300be9a6" title=" " alt="" coords="749,589,916,629"/>
+<area shape="poly" title=" " alt="" coords="661,650,740,630,742,635,662,655"/>
+<area shape="poly" title=" " alt="" coords="787,677,784,667,791,658,808,652,833,650,861,653,877,660,875,665,860,658,833,655,809,657,794,662,789,668,792,676"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#ab95ffc32ccb2385b27dcf463e15e9f0b" title=" " alt="" coords="735,869,931,909"/>
+<area shape="poly" title=" " alt="" coords="671,853,722,864,721,869,670,859"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a33bfbfc3337ed0decded7a9f4e86873d" title=" " alt="" coords="735,933,931,973"/>
+<area shape="poly" title=" " alt="" coords="671,917,722,928,721,933,670,923"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="761,997,905,1037"/>
+<area shape="poly" title=" " alt="" coords="671,981,748,997,747,1002,670,987"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a6b99a0a749fa94f3696e631d82c56d14" title=" " alt="" coords="761,1061,905,1101"/>
+<area shape="poly" title=" " alt="" coords="671,1045,748,1061,747,1066,670,1051"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a84b44eacc5901081c9d8083047569d86" title="boost TCP" alt="" coords="981,741,1187,781"/>
+<area shape="poly" title=" " alt="" coords="921,758,967,758,967,763,921,763"/>
+<area shape="rect" href="../../d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#acf2fb4a90a19b3e6a393bcf9ffdca10c" title=" " alt="" coords="995,537,1173,577"/>
+<area shape="poly" title=" " alt="" coords="913,739,929,727,942,710,949,693,952,658,955,623,963,605,977,587,982,583,985,587,981,591,967,607,960,624,957,659,954,694,947,713,933,731,917,743"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a51524818393c2a2a704ee3b3db7b7729" title=" " alt="" coords="996,473,1172,513"/>
+<area shape="poly" title=" " alt="" coords="915,739,929,727,946,702,953,677,954,652,952,627,949,601,951,575,959,549,977,523,983,517,986,521,981,527,963,551,956,576,955,601,957,626,959,652,958,678,951,704,933,731,918,743"/>
+<area shape="poly" title=" " alt="" coords="910,738,929,727,945,709,952,690,960,670,977,651,985,645,988,650,980,655,964,673,957,692,949,711,932,731,913,743"/>
+<area shape="rect" href="../../d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#a5b874da4915fb5a4bb056d88f21f294f" title=" " alt="" coords="1243,473,1434,513"/>
+<area shape="poly" title=" " alt="" coords="1172,490,1229,490,1229,495,1172,495"/>
+<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#acdfe3d44bf864dd3916866a369f42ad2" title=" " alt="" coords="1237,601,1440,641"/>
+<area shape="poly" title=" " alt="" coords="1172,618,1223,618,1223,623,1172,623"/>
+<area shape="poly" title=" " alt="" coords="915,803,929,791,946,766,953,741,954,716,952,691,949,665,951,639,959,613,977,587,982,582,986,586,981,590,963,615,956,640,955,665,957,690,959,716,958,742,951,768,933,795,918,807"/>
+<area shape="poly" title=" " alt="" coords="915,803,929,791,950,758,958,725,957,692,952,659,946,625,946,592,954,557,977,523,983,517,986,521,981,526,959,560,951,592,952,625,957,658,962,691,963,725,955,760,933,795,919,807"/>
+<area shape="poly" title=" " alt="" coords="913,803,929,791,942,774,949,757,952,722,955,687,963,669,977,651,982,646,986,650,981,655,967,671,960,688,957,723,954,758,947,777,933,795,917,807"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0384170cf8cea4868f8edc1f54dd1a8b" title="boost UDP" alt="" coords="979,805,1189,845"/>
+<area shape="poly" title=" " alt="" coords="921,822,965,822,965,827,921,827"/>
+<area shape="poly" title=" " alt="" coords="669,459,685,447,697,432,704,416,708,384,712,351,719,335,733,319,746,309,749,314,736,323,724,338,717,353,713,385,709,418,702,434,689,451,672,463"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aed14aeef5e50d2815d6b7c93dcbcf289" title="If the client TCP af_inet connection is ready." alt="" coords="745,461,921,501"/>
+<area shape="poly" title=" " alt="" coords="672,478,730,478,730,483,672,483"/>
+<area shape="poly" title=" " alt="" coords="901,498,1005,530,1003,535,899,503"/>
+<area shape="poly" title=" " alt="" coords="921,482,982,485,982,491,921,488"/>
+<area shape="poly" title=" " alt="" coords="913,499,932,511,949,530,957,550,964,569,980,587,988,592,985,596,977,591,960,572,952,552,945,533,929,515,910,503"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a3be92a07de9c7a79109dcc16f0b40d05" title="af_inet TCP." alt="" coords="987,409,1181,449"/>
+<area shape="poly" title=" " alt="" coords="920,460,973,449,974,454,922,465"/>
+<area shape="poly" title=" " alt="" coords="670,330,763,309,764,314,671,335"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a90e4f340ab3adebf3635862bd9bfc62a" title="Stuff related to specific connnections." alt="" coords="745,333,921,373"/>
+<area shape="poly" title=" " alt="" coords="674,350,731,350,731,355,674,355"/>
+<area shape="poly" title=" " alt="" coords="917,371,933,383,947,401,954,419,957,455,960,489,967,506,981,523,985,527,982,531,977,527,963,509,955,491,952,455,949,420,942,404,929,387,913,375"/>
+<area shape="poly" title=" " alt="" coords="913,371,932,383,949,402,957,422,964,441,980,459,988,464,985,468,977,463,960,444,952,424,945,405,929,387,910,375"/>
+<area shape="poly" title=" " alt="" coords="918,371,933,383,951,409,958,436,959,462,957,487,955,512,956,537,963,562,981,587,986,592,983,596,977,591,959,564,951,538,949,512,952,487,954,461,953,436,946,412,929,387,915,375"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af38da76c91dabe16da1d8a0c7dc446a0" title="af_inet UDP." alt="" coords="985,281,1183,321"/>
+<area shape="poly" title=" " alt="" coords="920,332,973,321,974,326,922,337"/>
+<area shape="poly" title=" " alt="" coords="671,587,685,575,705,543,713,512,712,480,707,448,702,416,702,384,711,351,733,319,747,308,750,312,737,323,716,354,707,385,708,416,713,448,718,480,718,512,710,545,689,579,674,591"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0f9c82bb43198858b47dbbafefec1366" title="If the client af_unix DGRAM connection is ready." alt="" coords="745,525,921,565"/>
+<area shape="poly" title=" " alt="" coords="661,586,740,566,742,571,662,591"/>
+<area shape="poly" title=" " alt="" coords="921,546,981,549,981,555,921,552"/>
+<area shape="poly" title=" " alt="" coords="920,524,982,511,983,516,922,529"/>
+<area shape="poly" title=" " alt="" coords="901,562,1005,594,1003,599,899,567"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a5e7f408ec07dd8f294f3bedf1952da2d" title="af_unix DGRAM" alt="" coords="986,665,1182,705"/>
+<area shape="poly" title=" " alt="" coords="913,563,932,575,949,594,957,614,964,633,980,651,988,656,985,660,977,655,960,636,952,616,945,597,929,579,910,567"/>
+<area shape="poly" title=" " alt="" coords="665,394,685,383,700,367,708,351,717,335,733,319,746,311,749,316,736,323,721,338,713,354,704,370,688,387,667,399"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2cdac5ce3d3fb33495382137b06878a5" title="If the client af_unix STREAM connection is ready." alt="" coords="745,397,921,437"/>
+<area shape="poly" title=" " alt="" coords="686,414,731,414,731,419,686,419"/>
+<area shape="poly" title=" " alt="" coords="913,435,932,447,949,466,957,486,964,505,980,523,988,528,985,532,977,527,960,508,952,488,945,469,929,451,910,439"/>
+<area shape="poly" title=" " alt="" coords="901,434,1005,466,1003,471,899,439"/>
+<area shape="poly" title=" " alt="" coords="917,435,933,447,947,465,954,483,957,519,960,553,967,570,981,587,986,592,982,596,977,591,963,573,955,555,952,519,949,484,942,468,929,451,913,439"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af44554958311acac3fdbef1d97b5e108" title="af_unix STREAM." alt="" coords="996,345,1172,385"/>
+<area shape="poly" title=" " alt="" coords="920,396,982,383,983,388,922,401"/>
+<area shape="poly" title=" " alt="" coords="411,9,476,3,549,6,586,11,622,21,656,35,688,53,711,77,719,102,725,130,737,161,777,221,814,270,810,273,772,224,732,163,720,131,714,104,706,80,685,58,654,39,620,26,584,17,548,11,476,9,412,14"/>
+<area shape="poly" title=" " alt="" coords="412,42,508,63,507,68,411,48"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1119,89 +1119,89 @@ Here is the caller graph for this function:</div>
 
 <p>Implements <a class="el" href="../../d5/da4/classnexilis_1_1NXProtocol.html#a5b08f5492a6471e803b3dc73b9f5ce50">nexilis::NXProtocol</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00309">309</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  310</span>{</div>
-<div class="line"><span class="lineno">  311</span>    <span class="keywordflow">if</span> (m_stopped &amp;&amp; m_stopped-&gt;exchange(<span class="keyword">true</span>))</div>
-<div class="line"><span class="lineno">  312</span>    {</div>
-<div class="line"><span class="lineno">  313</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  314</span>    }</div>
-<div class="line"><span class="lineno">  315</span> </div>
-<div class="line"><span class="lineno">  316</span>    <span class="comment">// Close the sockets from the strand. The io_context thread is the only</span></div>
-<div class="line"><span class="lineno">  317</span>    <span class="comment">// thread allowed to touch the ssl::stream objects; closing them from this</span></div>
-<div class="line"><span class="lineno">  318</span>    <span class="comment">// thread while an async SSL operation is in flight is a data race that</span></div>
-<div class="line"><span class="lineno">  319</span>    <span class="comment">// crashes sporadically during shutdown (intermittent SIGSEGV). Closing on</span></div>
-<div class="line"><span class="lineno">  320</span>    <span class="comment">// the strand cancels the pending async reads/writes cleanly from the io</span></div>
-<div class="line"><span class="lineno">  321</span>    <span class="comment">// thread itself.</span></div>
-<div class="line"><span class="lineno">  322</span>    <span class="keywordflow">if</span> (m_strand &amp;&amp; m_ioContext)</div>
-<div class="line"><span class="lineno">  323</span>    {</div>
-<div class="line"><span class="lineno">  324</span>        <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  325</span>        {</div>
-<div class="line"><span class="lineno">  326</span>            boost::asio::post(*m_strand,</div>
-<div class="line"><span class="lineno">  327</span>                              [<span class="keyword">this</span>]()</div>
-<div class="line"><span class="lineno">  328</span>                              {</div>
-<div class="line"><span class="lineno">  329</span>                                  boost::system::error_code ec;</div>
-<div class="line"><span class="lineno">  330</span>                                  <span class="keywordflow">for</span> (<span class="keyword">auto</span>* socket : {m_mainSocket.get(), m_switchedSocket.get()})</div>
-<div class="line"><span class="lineno">  331</span>                                  {</div>
-<div class="line"><span class="lineno">  332</span>                                      <span class="keywordflow">if</span> (socket &amp;&amp; socket-&gt;lowest_layer().is_open())</div>
-<div class="line"><span class="lineno">  333</span>                                      {</div>
-<div class="line"><span class="lineno">  334</span>                                          socket-&gt;lowest_layer().close(ec);</div>
-<div class="line"><span class="lineno">  335</span>                                      }</div>
-<div class="line"><span class="lineno">  336</span>                                  }</div>
-<div class="line"><span class="lineno">  337</span>                              });</div>
-<div class="line"><span class="lineno">  338</span>        }</div>
-<div class="line"><span class="lineno">  339</span>        <span class="keywordflow">catch</span> (...)</div>
-<div class="line"><span class="lineno">  340</span>        {</div>
-<div class="line"><span class="lineno">  341</span>        }</div>
-<div class="line"><span class="lineno">  342</span>    }</div>
-<div class="line"><span class="lineno">  343</span> </div>
-<div class="line"><span class="lineno">  344</span>    <span class="comment">// Let the io thread observe the close, run its remaining handlers and exit</span></div>
-<div class="line"><span class="lineno">  345</span>    <span class="comment">// on its own. The posted close unblocks the pending read/write, so run()</span></div>
-<div class="line"><span class="lineno">  346</span>    <span class="comment">// returns once both the handlers and the work guard are gone.</span></div>
-<div class="line"><span class="lineno">  347</span>    m_workGuard.reset();</div>
-<div class="line"><span class="lineno">  348</span> </div>
-<div class="line"><span class="lineno">  349</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.joinable())</div>
-<div class="line"><span class="lineno">  350</span>    {</div>
-<div class="line"><span class="lineno">  351</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.join();</div>
-<div class="line"><span class="lineno">  352</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_contextThread stopped&quot;</span>);</div>
-<div class="line"><span class="lineno">  353</span>    }</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    <span class="keywordflow">if</span> (m_pendingSendsMutex)</div>
-<div class="line"><span class="lineno">  356</span>    {</div>
-<div class="line"><span class="lineno">  357</span>        std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
-<div class="line"><span class="lineno">  358</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; pair : m_pendingSends)</div>
-<div class="line"><span class="lineno">  359</span>        {</div>
-<div class="line"><span class="lineno">  360</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  361</span>            {</div>
-<div class="line"><span class="lineno">  362</span>                pair.second-&gt;set_exception(</div>
-<div class="line"><span class="lineno">  363</span>                        std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Connection closed&quot;</span>)));</div>
-<div class="line"><span class="lineno">  364</span>            }</div>
-<div class="line"><span class="lineno">  365</span>            <span class="keywordflow">catch</span> (...)</div>
-<div class="line"><span class="lineno">  366</span>            {</div>
-<div class="line"><span class="lineno">  367</span>            }</div>
-<div class="line"><span class="lineno">  368</span>        }</div>
-<div class="line"><span class="lineno">  369</span>        m_pendingSends.clear();</div>
-<div class="line"><span class="lineno">  370</span>    }</div>
-<div class="line"><span class="lineno">  371</span> </div>
-<div class="line"><span class="lineno">  372</span>    <span class="comment">// Drain any queued (not yet initiated) writes. The io context has been</span></div>
-<div class="line"><span class="lineno">  373</span>    <span class="comment">// joined by now so the strand can no longer be running; reject their</span></div>
-<div class="line"><span class="lineno">  374</span>    <span class="comment">// promises so no future hangs.</span></div>
-<div class="line"><span class="lineno">  375</span>    <span class="keywordflow">while</span> (!m_writeQueue.empty())</div>
-<div class="line"><span class="lineno">  376</span>    {</div>
-<div class="line"><span class="lineno">  377</span>        QueuedWrite w(std::move(m_writeQueue.front()));</div>
-<div class="line"><span class="lineno">  378</span>        m_writeQueue.pop_front();</div>
-<div class="line"><span class="lineno">  379</span>        <span class="keywordflow">if</span> (w.handler)</div>
-<div class="line"><span class="lineno">  380</span>        {</div>
-<div class="line"><span class="lineno">  381</span>            <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  382</span>            {</div>
-<div class="line"><span class="lineno">  383</span>                w.handler(boost::asio::error::operation_aborted, 0);</div>
-<div class="line"><span class="lineno">  384</span>            }</div>
-<div class="line"><span class="lineno">  385</span>            <span class="keywordflow">catch</span> (...)</div>
+<p class="definition">Definition at line <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html#l00313">313</a> of file <a class="el" href="../../de/d2b/client_2protocol_2nxboost_2tcp__client_8cc_source.html">tcp_client.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  314</span>{</div>
+<div class="line"><span class="lineno">  315</span>    <span class="keywordflow">if</span> (m_stopped &amp;&amp; m_stopped-&gt;exchange(<span class="keyword">true</span>))</div>
+<div class="line"><span class="lineno">  316</span>    {</div>
+<div class="line"><span class="lineno">  317</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  318</span>    }</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>    <span class="comment">// Close the sockets from the strand. The io_context thread is the only</span></div>
+<div class="line"><span class="lineno">  321</span>    <span class="comment">// thread allowed to touch the ssl::stream objects; closing them from this</span></div>
+<div class="line"><span class="lineno">  322</span>    <span class="comment">// thread while an async SSL operation is in flight is a data race that</span></div>
+<div class="line"><span class="lineno">  323</span>    <span class="comment">// crashes sporadically during shutdown (intermittent SIGSEGV). Closing on</span></div>
+<div class="line"><span class="lineno">  324</span>    <span class="comment">// the strand cancels the pending async reads/writes cleanly from the io</span></div>
+<div class="line"><span class="lineno">  325</span>    <span class="comment">// thread itself.</span></div>
+<div class="line"><span class="lineno">  326</span>    <span class="keywordflow">if</span> (m_strand &amp;&amp; m_ioContext)</div>
+<div class="line"><span class="lineno">  327</span>    {</div>
+<div class="line"><span class="lineno">  328</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  329</span>        {</div>
+<div class="line"><span class="lineno">  330</span>            boost::asio::post(*m_strand,</div>
+<div class="line"><span class="lineno">  331</span>                              [<span class="keyword">this</span>]()</div>
+<div class="line"><span class="lineno">  332</span>                              {</div>
+<div class="line"><span class="lineno">  333</span>                                  boost::system::error_code ec;</div>
+<div class="line"><span class="lineno">  334</span>                                  <span class="keywordflow">for</span> (<span class="keyword">auto</span>* socket : {m_mainSocket.get(), m_switchedSocket.get()})</div>
+<div class="line"><span class="lineno">  335</span>                                  {</div>
+<div class="line"><span class="lineno">  336</span>                                      <span class="keywordflow">if</span> (socket &amp;&amp; socket-&gt;lowest_layer().is_open())</div>
+<div class="line"><span class="lineno">  337</span>                                      {</div>
+<div class="line"><span class="lineno">  338</span>                                          socket-&gt;lowest_layer().close(ec);</div>
+<div class="line"><span class="lineno">  339</span>                                      }</div>
+<div class="line"><span class="lineno">  340</span>                                  }</div>
+<div class="line"><span class="lineno">  341</span>                              });</div>
+<div class="line"><span class="lineno">  342</span>        }</div>
+<div class="line"><span class="lineno">  343</span>        <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  344</span>        {</div>
+<div class="line"><span class="lineno">  345</span>        }</div>
+<div class="line"><span class="lineno">  346</span>    }</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>    <span class="comment">// Let the io thread observe the close, run its remaining handlers and exit</span></div>
+<div class="line"><span class="lineno">  349</span>    <span class="comment">// on its own. The posted close unblocks the pending read/write, so run()</span></div>
+<div class="line"><span class="lineno">  350</span>    <span class="comment">// returns once both the handlers and the work guard are gone.</span></div>
+<div class="line"><span class="lineno">  351</span>    m_workGuard.reset();</div>
+<div class="line"><span class="lineno">  352</span> </div>
+<div class="line"><span class="lineno">  353</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.joinable())</div>
+<div class="line"><span class="lineno">  354</span>    {</div>
+<div class="line"><span class="lineno">  355</span>        <a class="code hl_variable" href="../../d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a8adba8b81029ea9edc22df0521ae1909">m_ioContextThread</a>.join();</div>
+<div class="line"><span class="lineno">  356</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<a class="code hl_function" href="../../d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae">header</a>(), <span class="stringliteral">&quot;io_contextThread stopped&quot;</span>);</div>
+<div class="line"><span class="lineno">  357</span>    }</div>
+<div class="line"><span class="lineno">  358</span> </div>
+<div class="line"><span class="lineno">  359</span>    <span class="keywordflow">if</span> (m_pendingSendsMutex)</div>
+<div class="line"><span class="lineno">  360</span>    {</div>
+<div class="line"><span class="lineno">  361</span>        std::lock_guard&lt;std::mutex&gt; lock(*m_pendingSendsMutex);</div>
+<div class="line"><span class="lineno">  362</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; pair : m_pendingSends)</div>
+<div class="line"><span class="lineno">  363</span>        {</div>
+<div class="line"><span class="lineno">  364</span>            <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  365</span>            {</div>
+<div class="line"><span class="lineno">  366</span>                pair.second-&gt;set_exception(</div>
+<div class="line"><span class="lineno">  367</span>                        std::make_exception_ptr(std::runtime_error(<span class="stringliteral">&quot;Connection closed&quot;</span>)));</div>
+<div class="line"><span class="lineno">  368</span>            }</div>
+<div class="line"><span class="lineno">  369</span>            <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  370</span>            {</div>
+<div class="line"><span class="lineno">  371</span>            }</div>
+<div class="line"><span class="lineno">  372</span>        }</div>
+<div class="line"><span class="lineno">  373</span>        m_pendingSends.clear();</div>
+<div class="line"><span class="lineno">  374</span>    }</div>
+<div class="line"><span class="lineno">  375</span> </div>
+<div class="line"><span class="lineno">  376</span>    <span class="comment">// Drain any queued (not yet initiated) writes. The io context has been</span></div>
+<div class="line"><span class="lineno">  377</span>    <span class="comment">// joined by now so the strand can no longer be running; reject their</span></div>
+<div class="line"><span class="lineno">  378</span>    <span class="comment">// promises so no future hangs.</span></div>
+<div class="line"><span class="lineno">  379</span>    <span class="keywordflow">while</span> (!m_writeQueue.empty())</div>
+<div class="line"><span class="lineno">  380</span>    {</div>
+<div class="line"><span class="lineno">  381</span>        QueuedWrite w(std::move(m_writeQueue.front()));</div>
+<div class="line"><span class="lineno">  382</span>        m_writeQueue.pop_front();</div>
+<div class="line"><span class="lineno">  383</span>        <span class="keywordflow">if</span> (w.handler)</div>
+<div class="line"><span class="lineno">  384</span>        {</div>
+<div class="line"><span class="lineno">  385</span>            <span class="keywordflow">try</span></div>
 <div class="line"><span class="lineno">  386</span>            {</div>
-<div class="line"><span class="lineno">  387</span>            }</div>
-<div class="line"><span class="lineno">  388</span>        }</div>
-<div class="line"><span class="lineno">  389</span>    }</div>
-<div class="line"><span class="lineno">  390</span>    m_writeInFlight = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  391</span>}</div>
+<div class="line"><span class="lineno">  387</span>                w.handler(boost::asio::error::operation_aborted, 0);</div>
+<div class="line"><span class="lineno">  388</span>            }</div>
+<div class="line"><span class="lineno">  389</span>            <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  390</span>            {</div>
+<div class="line"><span class="lineno">  391</span>            }</div>
+<div class="line"><span class="lineno">  392</span>        }</div>
+<div class="line"><span class="lineno">  393</span>    }</div>
+<div class="line"><span class="lineno">  394</span>    m_writeInFlight = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  395</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

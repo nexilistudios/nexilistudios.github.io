@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -104,20 +104,20 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Send data using <a class="el" href="../../db/d65/namespacenexilis_1_1server_1_1af__inet.html">af_inet</a> UDP. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00319">319</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  320</span>{</div>
-<div class="line"><span class="lineno">  321</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
-<div class="line"><span class="lineno">  322</span>    {</div>
-<div class="line"><span class="lineno">  323</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  324</span>        send = m_inetUDPSendToClient;</div>
-<div class="line"><span class="lineno">  325</span>    }</div>
-<div class="line"><span class="lineno">  326</span>    <span class="keywordflow">if</span> (send)</div>
-<div class="line"><span class="lineno">  327</span>    {</div>
-<div class="line"><span class="lineno">  328</span>        send(data);</div>
-<div class="line"><span class="lineno">  329</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  330</span>    }</div>
-<div class="line"><span class="lineno">  331</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  332</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00325">325</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  326</span>{</div>
+<div class="line"><span class="lineno">  327</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
+<div class="line"><span class="lineno">  328</span>    {</div>
+<div class="line"><span class="lineno">  329</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  330</span>        send = m_inetUDPSendToClient;</div>
+<div class="line"><span class="lineno">  331</span>    }</div>
+<div class="line"><span class="lineno">  332</span>    <span class="keywordflow">if</span> (send)</div>
+<div class="line"><span class="lineno">  333</span>    {</div>
+<div class="line"><span class="lineno">  334</span>        send(data);</div>
+<div class="line"><span class="lineno">  335</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  336</span>    }</div>
+<div class="line"><span class="lineno">  337</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  338</span>}</div>
 <div class="ttc" id="anamespacenexilis_html_a279ce2b95cb6cfebfb8a884fcf615072"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nexilis::nx_data</a></div><div class="ttdeci">std::vector&lt; uint8_t &gt; nx_data</div><div class="ttdef"><b>Definition</b> <a href="../../dc/dd2/nx__data_8hh_source.html#l00026">nx_data.hh:26</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -285,11 +285,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Is the user <a class="el" href="../../db/d65/namespacenexilis_1_1server_1_1af__inet.html">af_inet</a> UDP send function set? </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00369">369</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  370</span>    {</div>
-<div class="line"><span class="lineno">  371</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  372</span>        <span class="keywordflow">return</span> m_inetUDPSendToClient != <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  373</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00377">377</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  378</span>    {</div>
+<div class="line"><span class="lineno">  379</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  380</span>        <span class="keywordflow">return</span> m_inetUDPSendToClient != <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  381</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -318,11 +318,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Set the <a class="el" href="../../db/d65/namespacenexilis_1_1server_1_1af__inet.html">af_inet</a> UDP send function. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00377">377</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  378</span>    {</div>
-<div class="line"><span class="lineno">  379</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  380</span>        m_inetUDPSendToClient = sendFunction;</div>
-<div class="line"><span class="lineno">  381</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00385">385</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  386</span>    {</div>
+<div class="line"><span class="lineno">  387</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  388</span>        m_inetUDPSendToClient = sendFunction;</div>
+<div class="line"><span class="lineno">  389</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>

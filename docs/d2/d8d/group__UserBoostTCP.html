@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -108,20 +108,20 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Send data using boost TCP. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00244">244</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  245</span>{</div>
-<div class="line"><span class="lineno">  246</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
-<div class="line"><span class="lineno">  247</span>    {</div>
-<div class="line"><span class="lineno">  248</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  249</span>        send = m_boostTCPSendToClient;</div>
-<div class="line"><span class="lineno">  250</span>    }</div>
-<div class="line"><span class="lineno">  251</span>    <span class="keywordflow">if</span> (send)</div>
-<div class="line"><span class="lineno">  252</span>    {</div>
-<div class="line"><span class="lineno">  253</span>        send(data);</div>
-<div class="line"><span class="lineno">  254</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  255</span>    }</div>
-<div class="line"><span class="lineno">  256</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  257</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00250">250</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
+<div class="line"><span class="lineno">  252</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
+<div class="line"><span class="lineno">  253</span>    {</div>
+<div class="line"><span class="lineno">  254</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  255</span>        send = m_boostTCPSendToClient;</div>
+<div class="line"><span class="lineno">  256</span>    }</div>
+<div class="line"><span class="lineno">  257</span>    <span class="keywordflow">if</span> (send)</div>
+<div class="line"><span class="lineno">  258</span>    {</div>
+<div class="line"><span class="lineno">  259</span>        send(data);</div>
+<div class="line"><span class="lineno">  260</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="line"><span class="lineno">  262</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  263</span>}</div>
 <div class="ttc" id="anamespacenexilis_html_a279ce2b95cb6cfebfb8a884fcf615072"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nexilis::nx_data</a></div><div class="ttdeci">std::vector&lt; uint8_t &gt; nx_data</div><div class="ttdef"><b>Definition</b> <a href="../../dc/dd2/nx__data_8hh_source.html#l00026">nx_data.hh:26</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -289,11 +289,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Is boost TCP send function set? </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00261">261</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  262</span>    {</div>
-<div class="line"><span class="lineno">  263</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  264</span>        <span class="keywordflow">return</span> m_boostTCPSendToClient != <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  265</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00269">269</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  270</span>    {</div>
+<div class="line"><span class="lineno">  271</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  272</span>        <span class="keywordflow">return</span> m_boostTCPSendToClient != <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  273</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -322,11 +322,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Set the boost TCP send function. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00269">269</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  270</span>    {</div>
-<div class="line"><span class="lineno">  271</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  272</span>        m_boostTCPSendToClient = sendFunction;</div>
-<div class="line"><span class="lineno">  273</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00277">277</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  278</span>    {</div>
+<div class="line"><span class="lineno">  279</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  280</span>        m_boostTCPSendToClient = sendFunction;</div>
+<div class="line"><span class="lineno">  281</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>

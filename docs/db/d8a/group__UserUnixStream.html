@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -111,11 +111,11 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Is <a class="el" href="../../d4/d3a/classnexilis_1_1server_1_1User.html" title="Internal client abstraction for server.">User</a> unixstream send function set? </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00305">305</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  306</span>    {</div>
-<div class="line"><span class="lineno">  307</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  308</span>        <span class="keywordflow">return</span> m_unixStreamSendToClient != <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  309</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00313">313</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  314</span>    {</div>
+<div class="line"><span class="lineno">  315</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  316</span>        <span class="keywordflow">return</span> m_unixStreamSendToClient != <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  317</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -143,11 +143,11 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00312">312</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  313</span>    {</div>
-<div class="line"><span class="lineno">  314</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  315</span>        m_unixStreamSendToClient = sendFunction;</div>
-<div class="line"><span class="lineno">  316</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/ddf/user_8hh_source.html#l00320">320</a> of file <a class="el" href="../../d8/ddf/user_8hh_source.html">user.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  321</span>    {</div>
+<div class="line"><span class="lineno">  322</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  323</span>        m_unixStreamSendToClient = sendFunction;</div>
+<div class="line"><span class="lineno">  324</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -167,20 +167,20 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00274">274</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  275</span>{</div>
-<div class="line"><span class="lineno">  276</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
-<div class="line"><span class="lineno">  277</span>    {</div>
-<div class="line"><span class="lineno">  278</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
-<div class="line"><span class="lineno">  279</span>        send = m_unixStreamSendToClient;</div>
-<div class="line"><span class="lineno">  280</span>    }</div>
-<div class="line"><span class="lineno">  281</span>    <span class="keywordflow">if</span> (send)</div>
-<div class="line"><span class="lineno">  282</span>    {</div>
-<div class="line"><span class="lineno">  283</span>        send(data);</div>
-<div class="line"><span class="lineno">  284</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  285</span>    }</div>
-<div class="line"><span class="lineno">  286</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  287</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d3/df1/user_8cc_source.html#l00280">280</a> of file <a class="el" href="../../d3/df1/user_8cc_source.html">user.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  281</span>{</div>
+<div class="line"><span class="lineno">  282</span>    std::function&lt;void(<a class="code hl_typedef" href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nx_data</a>)&gt; send;</div>
+<div class="line"><span class="lineno">  283</span>    {</div>
+<div class="line"><span class="lineno">  284</span>        std::lock_guard&lt;std::mutex&gt; lock(m_sendMutex);</div>
+<div class="line"><span class="lineno">  285</span>        send = m_unixStreamSendToClient;</div>
+<div class="line"><span class="lineno">  286</span>    }</div>
+<div class="line"><span class="lineno">  287</span>    <span class="keywordflow">if</span> (send)</div>
+<div class="line"><span class="lineno">  288</span>    {</div>
+<div class="line"><span class="lineno">  289</span>        send(data);</div>
+<div class="line"><span class="lineno">  290</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  291</span>    }</div>
+<div class="line"><span class="lineno">  292</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  293</span>}</div>
 <div class="ttc" id="anamespacenexilis_html_a279ce2b95cb6cfebfb8a884fcf615072"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a279ce2b95cb6cfebfb8a884fcf615072">nexilis::nx_data</a></div><div class="ttdeci">std::vector&lt; uint8_t &gt; nx_data</div><div class="ttdef"><b>Definition</b> <a href="../../dc/dd2/nx__data_8hh_source.html#l00026">nx_data.hh:26</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>

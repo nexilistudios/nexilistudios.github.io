@@ -1,13 +1,31 @@
 <map id="include/nexilis/crypto.hh" name="include/nexilis/crypto.hh">
-<area shape="rect" id="Node000001" title=" " alt="" coords="339,5,521,31"/>
-<area shape="rect" id="Node000002" href="$d7/d41/communication_8hh.html" title=" " alt="" coords="5,79,260,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="374,37,205,81,203,76,373,31"/>
-<area shape="rect" id="Node000004" href="$d0/d7e/packet_8cc.html" title=" " alt="" coords="285,79,413,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="410,42,370,80,366,77,406,38"/>
-<area shape="rect" id="Node000005" href="$d4/d2e/crypto_8cc.html" title=" " alt="" coords="437,86,588,111"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="454,38,502,84,499,88,450,42"/>
-<area shape="rect" id="Node000006" href="$d6/d54/tls_8cc.html" title=" " alt="" coords="612,86,739,111"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="479,32,640,83,639,89,478,37"/>
-<area shape="rect" id="Node000003" href="$df/d48/command__parser_8cc.html" title=" " alt="" coords="55,167,211,207"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="135,133,135,166,130,166,130,133"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="675,5,857,31"/>
+<area shape="rect" id="Node000002" href="$d7/d41/communication_8hh.html" title=" " alt="" coords="105,79,360,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="675,35,361,81,360,76,675,30"/>
+<area shape="rect" id="Node000004" href="$d4/d3d/udp__auth_8hh.html" title=" " alt="" coords="534,79,678,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="732,39,646,81,644,76,730,34"/>
+<area shape="rect" id="Node000012" href="$d0/d7e/packet_8cc.html" title=" " alt="" coords="702,79,830,119"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="769,44,769,79,763,79,763,44"/>
+<area shape="rect" id="Node000013" href="$d4/d2e/crypto_8cc.html" title=" " alt="" coords="855,86,1005,111"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="803,34,907,84,905,88,801,39"/>
+<area shape="rect" id="Node000014" href="$d6/d54/tls_8cc.html" title=" " alt="" coords="1029,86,1156,111"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="829,31,1019,76,1048,83,1047,89,1017,81,828,36"/>
+<area shape="rect" id="Node000003" href="$df/d48/command__parser_8cc.html" title=" " alt="" coords="47,269,203,309"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,118,51,138,33,151,18,168,10,181,8,193,18,220,42,247,73,267,70,271,38,251,13,223,3,194,5,180,13,165,29,147,48,133,91,113"/>
+<area shape="rect" id="Node000005" href="$d0/d83/client__id_8hh.html" title=" " alt="" coords="27,174,222,214"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="521,117,235,169,202,177,200,171,234,164,520,111"/>
+<area shape="rect" id="Node000006" href="$d3/d4e/port_8hh.html" title=" " alt="" coords="246,174,411,214"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="538,126,386,176,384,171,536,121"/>
+<area shape="rect" id="Node000007" href="$df/de8/client_2protocol_2af__inet_2udp__client_8cc.html" title=" " alt="" coords="436,167,592,221"/>
+<area shape="poly" id="edge8_Node000004_Node000007" title=" " alt="" coords="580,130,542,168,538,165,576,127"/>
+<area shape="rect" id="Node000008" href="$dc/dbe/client_2protocol_2nxboost_2udp__client_8cc.html" title=" " alt="" coords="617,167,779,221"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="636,127,674,165,670,168,632,130"/>
+<area shape="rect" id="Node000009" href="$d7/de7/af__inet_2udp__server_8cc.html" title=" " alt="" coords="804,167,960,221"/>
+<area shape="poly" id="edge10_Node000004_Node000009" title=" " alt="" coords="676,121,805,164,803,169,674,126"/>
+<area shape="rect" id="Node000010" href="$d6/dd2/nxboost_2udp__server_8cc.html" title=" " alt="" coords="985,167,1147,221"/>
+<area shape="poly" id="edge11_Node000004_Node000010" title=" " alt="" coords="692,116,835,139,973,164,985,167,984,172,972,169,834,144,691,122"/>
+<area shape="rect" id="Node000011" href="$d3/df1/user_8cc.html" title=" " alt="" coords="1171,174,1305,214"/>
+<area shape="poly" id="edge12_Node000004_Node000011" title=" " alt="" coords="692,116,824,131,928,136,1031,143,1160,164,1188,171,1186,177,1159,169,1030,148,928,141,824,136,691,121"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="127,228,127,269,122,269,122,228"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="276,222,167,272,165,267,274,217"/>
 </map>

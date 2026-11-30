@@ -1,128 +1,129 @@
 <map id="nexilis_boost_tcp_client_start" name="nexilis_boost_tcp_client_start">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,811,184,851"/>
-<area shape="rect" id="Node000002" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#aa33257eb91ceaddd1289e83aa03d7ba6" title="NXProtocol::start() implementation." alt="" coords="232,811,401,851"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,828,218,828,218,833,185,833"/>
-<area shape="rect" id="Node000003" href="$dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982" title="All the overloaded printing functions." alt="" coords="987,635,1131,661"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="323,851,337,953,363,1100,380,1175,401,1242,425,1297,438,1318,451,1333,490,1356,545,1375,611,1390,682,1399,754,1401,820,1396,874,1383,895,1374,911,1362,929,1339,941,1308,948,1271,952,1228,949,1131,940,1024,930,916,926,816,927,772,933,732,943,698,959,672,973,660,976,664,963,675,948,701,938,733,933,772,931,816,935,916,945,1023,955,1130,957,1229,954,1272,946,1310,934,1342,915,1366,898,1378,876,1388,820,1401,754,1406,682,1404,610,1395,543,1380,487,1361,448,1337,433,1321,420,1300,396,1244,375,1176,357,1101,331,954,318,851"/>
-<area shape="rect" id="Node000005" href="$dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="742,13,877,38"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="316,810,321,719,339,580,355,500,378,419,408,340,447,265,501,187,527,158,555,133,619,91,704,47,728,37,730,42,706,52,621,96,558,138,531,162,505,190,452,268,413,342,383,421,361,502,344,581,326,720,321,811"/>
-<area shape="rect" id="Node000007" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a" title=" " alt="" coords="705,112,913,152"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="331,809,381,746,447,671,479,644,508,623,562,592,586,577,610,558,633,534,655,500,674,456,680,416,679,378,674,341,670,305,670,267,680,227,703,185,718,169,735,157,738,161,721,173,708,188,685,229,676,268,675,304,679,341,684,378,685,417,679,458,660,503,637,537,614,562,589,581,564,597,511,628,482,648,451,675,385,749,335,812"/>
-<area shape="rect" id="Node000008" href="$d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64" title="Get the mode of a type." alt="" coords="737,1184,882,1224"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="337,849,393,911,479,997,587,1089,646,1132,707,1170,725,1179,723,1183,704,1174,643,1136,584,1093,476,1001,389,914,333,853"/>
-<area shape="rect" id="Node000009" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0" title="Get the connection status of client protocol." alt="" coords="705,1248,913,1288"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="324,850,335,906,358,983,375,1025,396,1066,421,1104,451,1138,506,1180,567,1211,632,1234,693,1249,691,1254,630,1239,565,1216,503,1184,448,1142,417,1107,391,1068,370,1027,353,985,330,908,318,851"/>
-<area shape="rect" id="Node000010" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512" title="NXProtocol::getType() implementation." alt="" coords="469,1427,638,1467"/>
-<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="323,850,336,964,362,1131,380,1217,401,1296,425,1362,451,1406,464,1418,460,1421,447,1410,420,1364,396,1298,375,1218,357,1132,331,965,317,851"/>
-<area shape="rect" id="Node000011" href="$d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae" title="Get the classes name as header for log messages." alt="" coords="720,62,899,87"/>
-<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="320,810,335,745,362,651,399,543,447,436,502,328,549,244,576,207,610,171,651,135,704,98,717,90,720,95,707,102,654,139,613,175,580,210,554,246,507,330,452,438,404,545,367,653,340,747,325,811"/>
-<area shape="rect" id="Node000012" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="449,685,657,725"/>
-<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="354,808,501,729,504,734,357,813"/>
-<area shape="rect" id="Node000035" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992" title="Change the connection status of client protocol." alt="" coords="705,1312,913,1352"/>
-<area shape="poly" id="edge78_Node000002_Node000035" title=" " alt="" coords="320,851,324,925,331,976,341,1032,358,1090,381,1147,412,1200,451,1246,477,1267,505,1284,566,1309,630,1323,692,1331,691,1336,629,1329,565,1314,502,1288,474,1271,447,1250,407,1203,376,1150,353,1092,336,1034,325,977,319,926,315,851"/>
-<area shape="rect" id="Node000048" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351" title="NXProtocol::stop() implementation." alt="" coords="469,449,638,489"/>
-<area shape="poly" id="edge75_Node000002_Node000048" title=" " alt="" coords="323,810,369,702,405,633,447,566,480,529,514,497,518,501,484,532,451,570,409,636,373,704,328,812"/>
-<area shape="rect" id="Node000004" href="$db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="1227,699,1394,739"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1111,658,1158,671,1232,692,1230,697,1157,676,1110,663"/>
-<area shape="rect" id="Node000006" href="$db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="976,5,1143,45"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="877,23,962,23,962,28,877,28"/>
-<area shape="poly" id="edge14_Node000012_Node000003" title=" " alt="" coords="639,683,705,671,847,656,974,648,974,653,847,661,706,676,640,688"/>
-<area shape="poly" id="edge18_Node000012_Node000005" title=" " alt="" coords="566,684,611,605,635,554,655,501,662,457,665,400,664,267,666,200,671,138,683,86,692,65,703,47,728,31,731,35,707,51,696,67,688,87,676,139,671,200,670,267,670,401,667,457,660,502,640,556,616,608,570,686"/>
-<area shape="poly" id="edge23_Node000012_Node000007" title=" " alt="" coords="583,683,622,649,640,628,655,604,668,572,676,542,681,485,676,432,666,381,658,330,657,279,661,252,670,225,684,198,703,169,714,158,718,162,707,172,688,200,675,227,667,253,662,279,663,329,671,380,681,431,687,485,682,543,673,574,660,607,645,631,626,653,587,687"/>
-<area shape="poly" id="edge28_Node000012_Node000008" title=" " alt="" coords="563,725,631,967,674,1099,693,1146,707,1170,725,1183,722,1188,703,1174,688,1148,669,1101,626,969,557,726"/>
-<area shape="poly" id="edge29_Node000012_Node000009" title=" " alt="" coords="557,725,559,817,565,881,577,953,595,1028,622,1103,659,1173,682,1205,707,1234,711,1238,707,1242,703,1238,677,1208,654,1175,617,1105,590,1030,572,954,560,882,554,817,551,726"/>
-<area shape="poly" id="edge30_Node000012_Node000011" title=" " alt="" coords="566,684,611,605,635,554,655,501,662,462,665,412,666,294,668,234,674,179,685,132,703,98,708,94,712,97,707,102,690,134,679,179,673,234,671,294,670,412,667,462,660,502,640,556,615,608,570,686"/>
-<area shape="rect" id="Node000013" href="$d9/d3d/group__BytevectorConversions.html#ga38e516c60d98cb71153ded26ce2b67e5" title=" " alt="" coords="976,315,1143,355"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="582,683,621,649,640,628,655,604,670,563,674,523,670,486,664,449,660,414,662,380,675,347,704,314,737,292,774,279,814,273,855,273,933,286,1000,307,999,312,932,291,854,279,814,279,776,284,740,297,707,318,679,349,667,381,665,414,669,449,675,485,679,523,675,564,660,607,644,631,625,653,586,687"/>
-<area shape="rect" id="Node000014" href="$db/df7/classnexilis_1_1client_1_1__Packet.html#a5c1c9bd6e35fecaf62084e5fd9387f83" title=" " alt="" coords="726,328,893,368"/>
-<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="581,683,620,649,639,628,655,604,668,572,673,543,671,488,670,461,673,434,683,406,703,378,712,370,716,374,707,382,688,409,678,435,676,461,677,487,679,543,673,574,660,607,644,631,624,653,585,687"/>
-<area shape="rect" id="Node000016" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#ac9aa7a3e3594d8a15bf6e0efeed2c91c" title=" " alt="" coords="721,749,897,789"/>
-<area shape="poly" id="edge19_Node000012_Node000016" title=" " alt="" coords="635,723,717,743,715,749,633,728"/>
-<area shape="rect" id="Node000018" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0da5e76dbcd21ea949de27a071b133a1" title=" " alt="" coords="721,813,897,853"/>
-<area shape="poly" id="edge21_Node000012_Node000018" title=" " alt="" coords="583,724,639,761,707,799,723,806,721,811,704,804,636,766,580,728"/>
-<area shape="rect" id="Node000020" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="721,877,897,917"/>
-<area shape="poly" id="edge24_Node000012_Node000020" title=" " alt="" coords="570,724,625,792,664,830,707,863,718,869,715,874,704,868,660,834,621,796,566,727"/>
-<area shape="rect" id="Node000022" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="721,941,897,981"/>
-<area shape="poly" id="edge26_Node000012_Node000022" title=" " alt="" coords="565,724,585,767,615,821,656,878,680,904,707,927,715,932,712,937,704,931,677,908,652,882,611,824,580,769,560,727"/>
-<area shape="rect" id="Node000024" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aa05e1f34d3108b2c4c098a33d222d86c" title="If the client boost TCP connection is ready." alt="" coords="971,227,1147,267"/>
-<area shape="poly" id="edge31_Node000012_Node000024" title=" " alt="" coords="582,683,621,649,640,628,655,604,672,557,675,513,671,470,663,430,658,390,659,351,673,313,703,274,730,253,761,238,793,227,826,220,894,217,958,222,957,227,894,222,827,226,794,232,763,243,733,258,707,278,677,315,664,352,663,390,669,429,676,470,681,513,677,558,660,607,644,631,625,653,586,687"/>
-<area shape="rect" id="Node000029" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1a217bf8d2dfcc6a0f37b7fb0b1eb010" title="Is the server aware of the client, is the ClientAPI and Packet ready for use." alt="" coords="1223,507,1399,547"/>
-<area shape="poly" id="edge43_Node000012_Node000029" title=" " alt="" coords="561,725,574,781,600,856,620,895,644,932,672,965,707,991,747,1008,802,1022,867,1031,936,1035,1004,1034,1067,1026,1119,1012,1156,991,1167,977,1175,958,1184,908,1185,847,1183,780,1179,712,1179,649,1186,596,1193,574,1203,557,1210,550,1214,554,1207,560,1198,576,1191,597,1185,649,1185,712,1188,780,1191,847,1189,909,1180,960,1171,980,1159,995,1121,1017,1068,1032,1004,1039,935,1041,866,1037,801,1027,746,1014,704,996,669,969,639,935,615,898,595,858,569,783,555,726"/>
-<area shape="rect" id="Node000031" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7393249336e504ba53d1182b19022c9f" title="If the client boost UDP connection is ready." alt="" coords="971,163,1147,203"/>
-<area shape="poly" id="edge38_Node000012_Node000031" title=" " alt="" coords="583,683,622,649,640,628,655,604,665,569,670,523,670,411,671,354,675,301,685,257,693,240,703,226,721,214,746,204,810,190,884,183,957,180,958,185,884,188,810,196,747,209,724,219,707,230,698,243,690,259,681,302,677,354,676,411,675,523,670,570,660,606,644,631,625,653,586,687"/>
-<area shape="rect" id="Node000033" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a4f1a10ae05e2d672a42a12b956b0e3b5" title="Send nexilis message (nx_data) to server." alt="" coords="705,1056,913,1096"/>
-<area shape="poly" id="edge44_Node000012_Node000033" title=" " alt="" coords="561,725,575,785,602,868,622,913,645,957,674,999,707,1035,723,1047,720,1051,704,1039,670,1002,641,960,617,915,597,870,570,786,556,726"/>
-<area shape="rect" id="Node000034" href="$d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480" title="Returns a string value of the Type." alt="" coords="737,1120,882,1160"/>
-<area shape="poly" id="edge45_Node000012_Node000034" title=" " alt="" coords="559,725,568,797,592,899,611,955,636,1010,668,1061,707,1106,726,1119,722,1123,704,1110,664,1064,632,1012,606,957,587,901,563,798,553,726"/>
-<area shape="poly" id="edge46_Node000012_Node000035" title=" " alt="" coords="560,725,576,842,607,1015,628,1104,652,1186,678,1253,692,1279,707,1298,711,1302,707,1306,703,1302,688,1282,673,1255,647,1188,623,1105,602,1016,571,843,554,726"/>
-<area shape="rect" id="Node000036" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aef58620c267d5289d4bac61a45473e04" title="Steal the runtime until af_inet TCP connection is ready." alt="" coords="720,571,899,611"/>
-<area shape="poly" id="edge47_Node000012_Node000036" title=" " alt="" coords="591,683,704,627,738,613,740,618,706,632,593,688"/>
-<area shape="rect" id="Node000039" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0e2d5869a2928781d0403ecef064787b" title="Steal the runtime until af_inet UDP connection is ready." alt="" coords="718,392,901,432"/>
-<area shape="poly" id="edge54_Node000012_Node000039" title=" " alt="" coords="579,683,617,648,655,604,671,574,678,549,686,523,703,493,731,463,762,438,766,442,735,467,707,496,691,525,683,550,676,576,660,607,621,652,582,687"/>
-<area shape="rect" id="Node000042" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a528794b5d8aadca2cb1c196948e76b27" title="Steal the runtime until af_unix DGRAM connection is ready." alt="" coords="707,685,911,725"/>
-<area shape="poly" id="edge61_Node000012_Node000042" title=" " alt="" coords="657,703,694,703,694,708,657,708"/>
-<area shape="rect" id="Node000045" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7ed744f06b2070ebd3e0e69206cf9d55" title="Steal the runtime until af_unix STREAM connection is ready." alt="" coords="706,507,913,547"/>
-<area shape="poly" id="edge68_Node000012_Node000045" title=" " alt="" coords="574,683,704,557,716,550,718,555,707,561,577,687"/>
-<area shape="poly" id="edge13_Node000013_Node000013" title=" " alt="" coords="1013,315,1010,305,1018,296,1034,290,1059,288,1088,291,1104,298,1102,303,1087,296,1059,293,1035,295,1021,300,1016,306,1018,314"/>
-<area shape="poly" id="edge16_Node000014_Node000013" title=" " alt="" coords="893,341,962,337,963,342,893,346"/>
-<area shape="rect" id="Node000015" href="$db/df7/classnexilis_1_1client_1_1__Packet.html#afc8bff2cca98f67e7761cd59300be9a6" title=" " alt="" coords="976,379,1143,419"/>
-<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="893,362,963,376,962,382,892,367"/>
-<area shape="rect" id="Node000017" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#ab95ffc32ccb2385b27dcf463e15e9f0b" title=" " alt="" coords="961,749,1157,789"/>
-<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="898,767,948,767,948,772,898,772"/>
-<area shape="rect" id="Node000019" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a33bfbfc3337ed0decded7a9f4e86873d" title=" " alt="" coords="961,813,1157,853"/>
-<area shape="poly" id="edge22_Node000018_Node000019" title=" " alt="" coords="898,831,948,831,948,836,898,836"/>
-<area shape="rect" id="Node000021" href="$d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="987,877,1131,917"/>
-<area shape="poly" id="edge25_Node000020_Node000021" title=" " alt="" coords="898,895,974,895,974,900,898,900"/>
-<area shape="rect" id="Node000023" href="$d0/db6/classnexilis_1_1AuthConfig.html#a6b99a0a749fa94f3696e631d82c56d14" title=" " alt="" coords="987,941,1131,981"/>
-<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="898,959,974,959,974,964,898,964"/>
-<area shape="rect" id="Node000025" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a84b44eacc5901081c9d8083047569d86" title="boost TCP" alt="" coords="1207,227,1414,267"/>
-<area shape="poly" id="edge32_Node000024_Node000025" title=" " alt="" coords="1148,244,1194,244,1194,249,1148,249"/>
-<area shape="rect" id="Node000026" href="$d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#acf2fb4a90a19b3e6a393bcf9ffdca10c" title=" " alt="" coords="1221,443,1400,483"/>
-<area shape="poly" id="edge33_Node000024_Node000026" title=" " alt="" coords="1144,265,1159,277,1174,296,1181,316,1184,355,1186,392,1193,411,1207,429,1212,433,1208,437,1203,432,1189,413,1181,394,1178,355,1176,317,1169,299,1155,281,1141,269"/>
-<area shape="rect" id="Node000027" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a51524818393c2a2a704ee3b3db7b7729" title=" " alt="" coords="1223,379,1399,419"/>
-<area shape="poly" id="edge34_Node000024_Node000027" title=" " alt="" coords="1141,265,1159,277,1177,299,1184,322,1190,344,1207,365,1213,369,1210,374,1203,369,1186,346,1179,324,1172,302,1156,281,1138,269"/>
-<area shape="poly" id="edge36_Node000024_Node000029" title=" " alt="" coords="1145,265,1159,277,1178,305,1186,333,1187,360,1184,387,1181,414,1182,440,1189,466,1207,493,1213,498,1209,502,1203,496,1184,469,1176,441,1176,414,1178,387,1181,360,1181,333,1173,307,1155,280,1141,269"/>
-<area shape="rect" id="Node000028" href="$d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#a5b874da4915fb5a4bb056d88f21f294f" title=" " alt="" coords="1470,379,1661,419"/>
-<area shape="poly" id="edge35_Node000027_Node000028" title=" " alt="" coords="1399,396,1456,396,1456,401,1399,401"/>
-<area shape="rect" id="Node000030" href="$d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#acdfe3d44bf864dd3916866a369f42ad2" title=" " alt="" coords="1464,507,1667,547"/>
-<area shape="poly" id="edge37_Node000029_Node000030" title=" " alt="" coords="1399,524,1450,524,1450,529,1399,529"/>
-<area shape="poly" id="edge40_Node000031_Node000026" title=" " alt="" coords="1145,201,1159,213,1178,241,1186,269,1187,296,1184,323,1181,350,1182,376,1189,402,1207,429,1212,434,1208,437,1203,432,1184,405,1176,377,1176,350,1178,323,1181,296,1181,269,1173,243,1155,216,1141,205"/>
-<area shape="poly" id="edge41_Node000031_Node000027" title=" " alt="" coords="1144,201,1159,213,1174,232,1181,252,1184,291,1186,328,1193,347,1207,365,1213,370,1210,374,1203,368,1189,349,1181,330,1178,291,1176,253,1169,235,1155,217,1141,205"/>
-<area shape="poly" id="edge42_Node000031_Node000029" title=" " alt="" coords="1146,201,1159,213,1182,249,1191,285,1189,321,1184,355,1178,390,1177,424,1185,458,1207,493,1213,499,1209,502,1203,496,1180,460,1172,425,1173,389,1178,355,1184,320,1185,286,1177,251,1155,216,1142,205"/>
-<area shape="rect" id="Node000032" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0384170cf8cea4868f8edc1f54dd1a8b" title="boost UDP" alt="" coords="1205,163,1416,203"/>
-<area shape="poly" id="edge39_Node000031_Node000032" title=" " alt="" coords="1148,180,1192,180,1192,185,1148,185"/>
-<area shape="poly" id="edge48_Node000036_Node000003" title=" " alt="" coords="898,608,991,630,989,635,897,613"/>
-<area shape="rect" id="Node000037" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aed14aeef5e50d2815d6b7c93dcbcf289" title="If the client TCP af_inet connection is ready." alt="" coords="971,571,1147,611"/>
-<area shape="poly" id="edge49_Node000036_Node000037" title=" " alt="" coords="899,588,957,588,957,593,899,593"/>
-<area shape="poly" id="edge50_Node000037_Node000026" title=" " alt="" coords="1135,568,1156,557,1171,541,1179,525,1187,509,1204,493,1213,487,1216,491,1207,497,1192,512,1184,528,1175,544,1159,561,1138,573"/>
-<area shape="poly" id="edge52_Node000037_Node000027" title=" " alt="" coords="1140,568,1155,557,1168,541,1175,526,1179,494,1183,462,1190,445,1203,429,1209,424,1213,428,1207,433,1195,448,1188,463,1184,495,1180,527,1172,544,1159,561,1143,573"/>
-<area shape="poly" id="edge53_Node000037_Node000029" title=" " alt="" coords="1138,568,1218,547,1219,553,1139,573"/>
-<area shape="rect" id="Node000038" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a3be92a07de9c7a79109dcc16f0b40d05" title="af_inet TCP." alt="" coords="1213,635,1408,675"/>
-<area shape="poly" id="edge51_Node000037_Node000038" title=" " alt="" coords="1139,608,1219,629,1218,634,1138,613"/>
-<area shape="poly" id="edge55_Node000039_Node000003" title=" " alt="" coords="890,430,915,449,931,471,938,494,939,538,940,580,948,600,963,621,977,631,974,635,959,625,943,603,935,581,934,538,933,495,926,474,911,453,887,434"/>
-<area shape="rect" id="Node000040" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a90e4f340ab3adebf3635862bd9bfc62a" title="Stuff related to specific connnections." alt="" coords="971,443,1147,483"/>
-<area shape="poly" id="edge56_Node000039_Node000040" title=" " alt="" coords="902,428,958,440,957,445,900,433"/>
-<area shape="poly" id="edge57_Node000040_Node000026" title=" " alt="" coords="1148,460,1208,460,1208,465,1148,465"/>
-<area shape="poly" id="edge59_Node000040_Node000027" title=" " alt="" coords="1138,440,1218,419,1219,425,1139,445"/>
-<area shape="poly" id="edge60_Node000040_Node000029" title=" " alt="" coords="1139,480,1219,501,1218,506,1138,485"/>
-<area shape="rect" id="Node000041" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af38da76c91dabe16da1d8a0c7dc446a0" title="af_inet UDP." alt="" coords="1211,315,1410,355"/>
-<area shape="poly" id="edge58_Node000040_Node000041" title=" " alt="" coords="1135,440,1156,429,1171,413,1179,397,1187,381,1204,365,1213,359,1216,363,1207,369,1192,384,1184,400,1175,416,1159,433,1138,445"/>
-<area shape="poly" id="edge62_Node000042_Node000003" title=" " alt="" coords="897,683,989,661,991,666,898,688"/>
-<area shape="rect" id="Node000043" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0f9c82bb43198858b47dbbafefec1366" title="If the client af_unix DGRAM connection is ready." alt="" coords="971,685,1147,725"/>
-<area shape="poly" id="edge63_Node000042_Node000043" title=" " alt="" coords="912,703,957,703,957,708,912,708"/>
-<area shape="poly" id="edge64_Node000043_Node000026" title=" " alt="" coords="1141,683,1155,672,1171,650,1178,628,1178,584,1179,539,1187,516,1203,493,1208,488,1212,492,1207,496,1192,518,1184,540,1184,584,1183,629,1176,652,1159,675,1144,687"/>
-<area shape="poly" id="edge65_Node000043_Node000027" title=" " alt="" coords="1142,683,1155,672,1175,642,1183,612,1182,582,1178,552,1174,522,1174,491,1183,460,1203,429,1209,423,1213,427,1207,432,1188,462,1180,492,1180,521,1184,551,1188,582,1188,612,1180,644,1159,675,1145,687"/>
-<area shape="poly" id="edge67_Node000043_Node000029" title=" " alt="" coords="1139,683,1156,671,1167,658,1174,644,1179,615,1184,586,1191,571,1203,557,1209,552,1213,556,1207,561,1195,574,1189,588,1184,616,1179,646,1172,661,1159,675,1142,687"/>
-<area shape="rect" id="Node000044" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a5e7f408ec07dd8f294f3bedf1952da2d" title="af_unix DGRAM" alt="" coords="1213,763,1409,803"/>
-<area shape="poly" id="edge66_Node000043_Node000044" title=" " alt="" coords="1125,723,1206,748,1231,756,1230,761,1205,753,1124,728"/>
-<area shape="poly" id="edge69_Node000045_Node000003" title=" " alt="" coords="894,545,915,557,931,573,940,590,948,606,963,621,976,628,973,632,960,625,943,609,935,592,927,576,912,561,891,549"/>
-<area shape="rect" id="Node000046" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2cdac5ce3d3fb33495382137b06878a5" title="If the client af_unix STREAM connection is ready." alt="" coords="971,507,1147,547"/>
-<area shape="poly" id="edge70_Node000045_Node000046" title=" " alt="" coords="913,524,958,524,958,529,913,529"/>
-<area shape="poly" id="edge71_Node000046_Node000026" title=" " alt="" coords="1138,504,1218,483,1219,489,1139,509"/>
-<area shape="poly" id="edge72_Node000046_Node000027" title=" " alt="" coords="1135,504,1156,493,1171,477,1179,461,1187,445,1204,429,1213,423,1216,427,1207,433,1192,448,1184,464,1175,480,1159,497,1138,509"/>
-<area shape="poly" id="edge74_Node000046_Node000029" title=" " alt="" coords="1148,524,1209,524,1209,529,1148,529"/>
-<area shape="rect" id="Node000047" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af44554958311acac3fdbef1d97b5e108" title="af_unix STREAM." alt="" coords="1223,571,1399,611"/>
-<area shape="poly" id="edge73_Node000046_Node000047" title=" " alt="" coords="1139,544,1219,565,1218,570,1138,549"/>
-<area shape="poly" id="edge76_Node000048_Node000003" title=" " alt="" coords="638,449,703,442,776,444,813,449,849,459,883,473,915,493,930,507,938,524,941,557,944,590,951,606,963,621,976,630,973,634,960,625,946,608,939,591,936,557,932,525,925,510,912,497,881,478,847,464,812,455,776,449,703,448,638,454"/>
-<area shape="poly" id="edge77_Node000048_Node000011" title=" " alt="" coords="564,448,607,367,655,262,666,215,669,174,676,137,687,118,703,98,710,93,713,97,707,102,691,121,681,138,674,175,671,215,660,264,612,370,569,450"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,545,184,585"/>
+<area shape="rect" id="Node000002" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#aa33257eb91ceaddd1289e83aa03d7ba6" title="NXProtocol::start() implementation." alt="" coords="232,545,401,585"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,562,218,562,218,567,185,567"/>
+<area shape="rect" id="Node000003" href="$dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982" title="All the overloaded printing functions." alt="" coords="987,283,1131,308"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,543,372,459,406,408,447,362,510,303,564,261,624,230,705,204,762,189,809,185,856,189,914,204,949,217,982,235,1035,272,1032,276,979,239,947,222,913,209,855,195,809,190,763,195,706,209,626,235,566,266,513,307,451,365,411,412,376,462,330,546"/>
+<area shape="rect" id="Node000005" href="$dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="742,117,877,143"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="315,544,319,471,325,421,335,367,352,311,375,257,407,207,448,165,479,144,514,129,551,118,589,111,663,108,729,113,729,118,663,113,589,117,552,123,516,134,482,149,451,169,411,211,380,259,357,313,341,368,330,422,324,472,320,545"/>
+<area shape="rect" id="Node000007" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#ac9059afc8258f93d0190892d4e4a5b9a" title=" " alt="" coords="705,218,913,258"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="339,542,399,491,486,420,591,344,704,274,732,261,734,266,707,279,594,348,490,424,402,495,342,546"/>
+<area shape="rect" id="Node000008" href="$d5/da4/classnexilis_1_1NXProtocol.html#a3248202c59d7174876a5d268d6021d64" title="Get the mode of a type." alt="" coords="737,1253,882,1293"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="330,584,349,616,376,657,410,697,451,732,480,746,507,753,560,753,585,753,611,757,635,768,659,790,680,818,694,846,702,874,705,902,700,957,687,1011,673,1066,667,1120,670,1148,676,1176,689,1204,707,1232,726,1249,723,1253,703,1236,684,1206,671,1177,664,1148,662,1120,668,1065,681,1010,694,956,699,902,696,875,689,848,675,821,655,793,632,772,609,762,585,758,560,758,506,758,478,751,448,736,406,701,372,660,344,619,326,586"/>
+<area shape="rect" id="Node000009" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a6df72c444cd3a170bd1853e5b071afb0" title="Get the connection status of client protocol." alt="" coords="705,1317,913,1357"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="326,584,341,628,367,683,403,741,426,767,451,789,479,805,505,811,558,809,584,807,610,809,635,819,659,840,681,870,696,899,704,928,706,958,700,1015,686,1073,671,1130,664,1187,667,1216,674,1244,687,1274,707,1303,710,1306,706,1309,703,1306,682,1276,669,1246,661,1216,659,1187,666,1129,681,1071,695,1014,701,958,698,929,691,901,677,873,655,844,632,824,609,815,584,812,559,814,505,816,477,810,448,794,422,771,399,744,362,686,336,630,321,586"/>
+<area shape="rect" id="Node000010" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#a603d6e40cbf86e6754008c220c620512" title="NXProtocol::getType() implementation." alt="" coords="469,898,638,938"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="323,584,335,641,358,720,374,762,395,804,421,843,451,877,466,889,463,894,448,881,417,846,391,806,370,764,353,721,329,643,318,585"/>
+<area shape="rect" id="Node000011" href="$d2/d7e/classnexilis_1_1NxClass.html#aacbc1ef37e00748730aa9f6faa55e2ae" title="Get the classes name as header for log messages." alt="" coords="720,68,899,93"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="318,544,334,452,362,323,380,258,400,199,423,151,448,119,479,97,513,81,550,70,587,63,661,59,728,64,727,69,661,64,588,68,551,75,515,86,481,102,451,123,427,153,405,201,385,259,367,325,339,453,324,545"/>
+<area shape="rect" id="Node000012" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="449,682,657,722"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="354,583,508,673,505,678,351,587"/>
+<area shape="rect" id="Node000036" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#af9dbac70168c9aa488b0de801a962992" title="Change the connection status of client protocol." alt="" coords="705,1381,913,1421"/>
+<area shape="poly" id="edge78_Node000002_Node000036" title=" " alt="" coords="324,584,336,637,359,706,376,743,397,779,422,812,451,840,478,855,505,861,531,861,557,857,583,854,609,855,635,864,659,884,671,903,680,926,688,983,689,1052,685,1126,682,1201,682,1269,689,1327,697,1349,707,1367,710,1370,706,1373,703,1370,692,1352,684,1328,677,1270,677,1200,680,1126,684,1052,683,984,675,927,667,905,655,888,632,869,608,860,583,859,558,862,531,866,504,866,476,860,448,844,418,815,392,782,371,746,354,708,331,638,319,586"/>
+<area shape="rect" id="Node000049" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#ae43cce69993969249f40e476764d8351" title="NXProtocol::stop() implementation." alt="" coords="469,7,638,47"/>
+<area shape="poly" id="edge75_Node000002_Node000049" title=" " alt="" coords="315,545,316,459,321,399,331,332,347,261,371,191,404,124,447,64,460,53,464,57,451,68,408,127,376,193,352,262,336,332,326,399,321,459,320,545"/>
+<area shape="rect" id="Node000004" href="$db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="1227,217,1394,257"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1114,280,1213,257,1214,262,1115,285"/>
+<area shape="rect" id="Node000006" href="$db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="976,110,1143,150"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="877,127,962,127,962,133,877,133"/>
+<area shape="poly" id="edge12_Node000012_Node000003" title=" " alt="" coords="561,681,655,457,665,416,668,381,677,349,687,334,704,319,737,298,773,284,811,274,850,269,926,269,992,278,991,283,925,275,850,275,812,279,775,289,739,303,707,323,692,337,682,351,673,382,670,417,660,459,566,683"/>
+<area shape="poly" id="edge17_Node000012_Node000005" title=" " alt="" coords="554,681,564,599,589,476,608,407,633,336,665,268,703,204,734,172,769,147,772,152,738,176,707,208,669,271,638,339,613,408,594,477,569,600,559,682"/>
+<area shape="poly" id="edge22_Node000012_Node000007" title=" " alt="" coords="563,680,606,591,655,471,663,441,666,415,667,367,674,323,685,299,703,275,716,263,720,267,707,279,690,302,679,324,673,368,671,415,668,442,660,472,611,593,568,683"/>
+<area shape="poly" id="edge27_Node000012_Node000008" title=" " alt="" coords="638,720,659,739,681,772,695,804,703,836,705,867,699,928,684,988,669,1048,663,1108,665,1138,673,1169,687,1200,707,1232,726,1249,723,1253,703,1236,682,1203,668,1171,660,1139,657,1108,664,1047,679,987,693,927,700,867,697,837,690,806,676,774,655,743,634,724"/>
+<area shape="poly" id="edge28_Node000012_Node000009" title=" " alt="" coords="591,720,628,750,646,769,660,790,674,839,679,902,677,1053,675,1130,677,1201,687,1261,696,1284,707,1303,710,1306,706,1309,703,1306,691,1287,682,1262,672,1202,670,1130,671,1053,674,902,669,840,655,793,642,772,625,754,588,724"/>
+<area shape="poly" id="edge30_Node000012_Node000011" title=" " alt="" coords="554,681,570,563,601,389,621,299,645,216,672,149,687,123,703,103,708,99,711,103,707,107,692,126,677,151,650,218,626,300,606,390,575,564,560,682"/>
+<area shape="rect" id="Node000013" href="$db/df7/classnexilis_1_1client_1_1__Packet.html#a5c1c9bd6e35fecaf62084e5fd9387f83" title=" " alt="" coords="726,653,893,693"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="657,688,712,681,713,687,658,693"/>
+<area shape="rect" id="Node000016" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#ac9aa7a3e3594d8a15bf6e0efeed2c91c" title=" " alt="" coords="721,818,897,858"/>
+<area shape="poly" id="edge18_Node000012_Node000016" title=" " alt="" coords="625,720,659,739,675,754,684,769,692,783,707,797,728,810,726,815,704,802,688,786,679,771,670,757,656,743,622,725"/>
+<area shape="rect" id="Node000018" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0da5e76dbcd21ea949de27a071b133a1" title=" " alt="" coords="721,882,897,922"/>
+<area shape="poly" id="edge20_Node000012_Node000018" title=" " alt="" coords="633,720,659,739,672,756,679,773,684,806,688,837,695,853,707,868,712,873,709,877,703,872,690,856,683,839,678,806,674,774,668,758,655,743,629,724"/>
+<area shape="rect" id="Node000020" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="721,946,897,986"/>
+<area shape="poly" id="edge23_Node000012_Node000020" title=" " alt="" coords="635,720,659,739,676,764,684,789,685,814,683,838,682,862,683,886,691,909,707,932,712,937,708,940,703,936,686,911,678,887,676,862,678,838,680,814,678,790,671,767,655,743,632,724"/>
+<area shape="rect" id="Node000022" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="721,1010,897,1050"/>
+<area shape="poly" id="edge25_Node000012_Node000022" title=" " alt="" coords="636,720,659,739,680,773,688,806,688,839,683,871,679,902,678,933,687,965,707,996,712,1001,708,1005,703,1000,682,967,673,934,673,902,678,870,682,838,683,807,675,775,655,743,633,724"/>
+<area shape="rect" id="Node000024" href="$df/d06/group__RandFunctions.html#gacb4f385a6c9480e76c639947e185ff07" title=" " alt="" coords="720,1074,899,1114"/>
+<area shape="poly" id="edge29_Node000012_Node000024" title=" " alt="" coords="637,720,659,739,674,760,684,781,693,823,690,863,683,903,675,942,674,981,683,1021,693,1040,707,1060,711,1064,707,1068,703,1064,688,1043,678,1022,668,982,670,942,678,902,685,863,687,823,679,783,669,763,655,743,633,724"/>
+<area shape="rect" id="Node000025" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aa05e1f34d3108b2c4c098a33d222d86c" title="If the client boost TCP connection is ready." alt="" coords="971,741,1147,781"/>
+<area shape="poly" id="edge31_Node000012_Node000025" title=" " alt="" coords="658,711,958,746,957,752,657,717"/>
+<area shape="rect" id="Node000030" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1a217bf8d2dfcc6a0f37b7fb0b1eb010" title="Is the server aware of the client, is the ClientAPI and Packet ready for use." alt="" coords="1223,601,1399,641"/>
+<area shape="poly" id="edge43_Node000012_Node000030" title=" " alt="" coords="632,720,647,730,659,743,669,761,676,784,682,839,679,972,676,1041,678,1103,687,1154,696,1174,707,1188,732,1206,755,1216,777,1218,800,1216,851,1202,913,1187,989,1180,1050,1175,1077,1169,1103,1157,1129,1139,1155,1111,1176,1082,1189,1053,1196,1024,1199,996,1193,940,1178,883,1164,827,1158,769,1161,740,1169,711,1182,681,1203,651,1210,644,1214,648,1207,654,1187,684,1174,712,1166,741,1164,769,1170,826,1184,882,1198,939,1204,996,1201,1025,1194,1055,1180,1084,1159,1114,1133,1143,1106,1162,1079,1174,1051,1181,989,1186,914,1193,853,1207,801,1221,777,1224,753,1221,729,1211,703,1192,691,1176,682,1156,672,1104,671,1041,673,972,677,839,671,785,664,763,655,746,643,734,629,724"/>
+<area shape="rect" id="Node000032" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7393249336e504ba53d1182b19022c9f" title="If the client boost UDP connection is ready." alt="" coords="971,805,1147,845"/>
+<area shape="poly" id="edge38_Node000012_Node000032" title=" " alt="" coords="616,720,706,746,837,778,958,803,957,808,836,783,705,751,614,725"/>
+<area shape="rect" id="Node000034" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a4f1a10ae05e2d672a42a12b956b0e3b5" title="Send nexilis message (nx_data) to server." alt="" coords="705,1138,913,1178"/>
+<area shape="poly" id="edge44_Node000012_Node000034" title=" " alt="" coords="637,720,659,739,677,765,688,790,695,815,697,840,693,888,682,935,672,982,669,1029,672,1052,678,1076,690,1100,707,1124,710,1128,706,1131,703,1128,685,1103,673,1078,666,1054,663,1029,667,981,677,934,688,887,692,840,689,816,683,792,672,767,655,743,634,724"/>
+<area shape="rect" id="Node000035" href="$d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480" title="Returns a string value of the Type." alt="" coords="737,525,882,565"/>
+<area shape="poly" id="edge45_Node000012_Node000035" title=" " alt="" coords="572,680,628,628,665,599,704,574,723,566,725,570,707,579,668,604,632,632,576,684"/>
+<area shape="poly" id="edge46_Node000012_Node000036" title=" " alt="" coords="577,720,621,772,643,805,660,841,671,892,675,958,672,1112,671,1191,675,1263,686,1324,695,1348,707,1367,710,1370,706,1373,703,1370,691,1350,681,1325,670,1264,666,1191,667,1112,669,958,666,893,655,843,638,808,616,775,573,724"/>
+<area shape="rect" id="Node000037" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aef58620c267d5289d4bac61a45473e04" title="Steal the runtime until af_inet TCP connection is ready." alt="" coords="720,461,899,501"/>
+<area shape="poly" id="edge47_Node000012_Node000037" title=" " alt="" coords="563,680,585,644,616,598,656,551,704,511,713,505,716,509,707,515,660,555,620,601,589,647,568,683"/>
+<area shape="rect" id="Node000040" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0e2d5869a2928781d0403ecef064787b" title="Steal the runtime until af_inet UDP connection is ready." alt="" coords="718,333,901,373"/>
+<area shape="poly" id="edge54_Node000012_Node000040" title=" " alt="" coords="561,681,639,511,680,425,703,383,709,378,713,382,707,386,685,427,644,513,566,683"/>
+<area shape="rect" id="Node000043" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a528794b5d8aadca2cb1c196948e76b27" title="Steal the runtime until af_unix DGRAM connection is ready." alt="" coords="707,589,911,629"/>
+<area shape="poly" id="edge61_Node000012_Node000043" title=" " alt="" coords="600,680,704,638,727,630,729,636,706,643,602,684"/>
+<area shape="rect" id="Node000046" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a7ed744f06b2070ebd3e0e69206cf9d55" title="Steal the runtime until af_unix STREAM connection is ready." alt="" coords="706,397,913,437"/>
+<area shape="poly" id="edge68_Node000012_Node000046" title=" " alt="" coords="559,681,576,633,606,570,649,504,675,473,704,447,711,441,714,446,707,451,678,477,653,507,611,573,581,635,563,683"/>
+<area shape="rect" id="Node000014" href="$d9/d3d/group__BytevectorConversions.html#ga38e516c60d98cb71153ded26ce2b67e5" title=" " alt="" coords="976,677,1143,717"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="893,678,963,685,962,690,892,683"/>
+<area shape="rect" id="Node000015" href="$db/df7/classnexilis_1_1client_1_1__Packet.html#afc8bff2cca98f67e7761cd59300be9a6" title=" " alt="" coords="976,589,1143,629"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="888,650,967,630,968,635,889,655"/>
+<area shape="poly" id="edge15_Node000014_Node000014" title=" " alt="" coords="1013,677,1010,667,1018,658,1034,652,1059,650,1088,653,1104,660,1102,665,1087,658,1059,655,1035,657,1021,662,1016,668,1018,676"/>
+<area shape="rect" id="Node000017" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#ab95ffc32ccb2385b27dcf463e15e9f0b" title=" " alt="" coords="961,869,1157,909"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="898,853,948,864,947,869,897,859"/>
+<area shape="rect" id="Node000019" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a33bfbfc3337ed0decded7a9f4e86873d" title=" " alt="" coords="961,933,1157,973"/>
+<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="898,917,948,928,947,933,897,923"/>
+<area shape="rect" id="Node000021" href="$d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="987,997,1131,1037"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="898,981,975,997,974,1002,897,987"/>
+<area shape="rect" id="Node000023" href="$d0/db6/classnexilis_1_1AuthConfig.html#a6b99a0a749fa94f3696e631d82c56d14" title=" " alt="" coords="987,1061,1131,1101"/>
+<area shape="poly" id="edge26_Node000022_Node000023" title=" " alt="" coords="898,1045,975,1061,974,1066,897,1051"/>
+<area shape="rect" id="Node000026" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a84b44eacc5901081c9d8083047569d86" title="boost TCP" alt="" coords="1207,741,1414,781"/>
+<area shape="poly" id="edge32_Node000025_Node000026" title=" " alt="" coords="1148,758,1194,758,1194,763,1148,763"/>
+<area shape="rect" id="Node000027" href="$d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#acf2fb4a90a19b3e6a393bcf9ffdca10c" title=" " alt="" coords="1221,537,1400,577"/>
+<area shape="poly" id="edge33_Node000025_Node000027" title=" " alt="" coords="1140,739,1155,727,1169,710,1175,693,1178,658,1182,623,1189,605,1203,587,1208,583,1212,587,1207,591,1194,607,1187,624,1184,659,1181,694,1173,713,1159,731,1143,743"/>
+<area shape="rect" id="Node000028" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a51524818393c2a2a704ee3b3db7b7729" title=" " alt="" coords="1223,473,1399,513"/>
+<area shape="poly" id="edge34_Node000025_Node000028" title=" " alt="" coords="1141,739,1155,727,1172,702,1180,677,1181,652,1178,627,1176,601,1177,575,1185,549,1203,523,1209,517,1213,521,1207,527,1190,551,1182,576,1181,601,1184,626,1186,652,1185,678,1177,704,1159,731,1145,743"/>
+<area shape="poly" id="edge36_Node000025_Node000030" title=" " alt="" coords="1137,738,1156,727,1171,709,1179,690,1187,670,1204,651,1211,645,1214,650,1207,655,1191,673,1184,692,1176,711,1159,731,1140,743"/>
+<area shape="rect" id="Node000029" href="$d6/d0d/classnexilis_1_1client_1_1ClientAPI_1_1ClientData.html#a5b874da4915fb5a4bb056d88f21f294f" title=" " alt="" coords="1470,473,1661,513"/>
+<area shape="poly" id="edge35_Node000028_Node000029" title=" " alt="" coords="1399,490,1456,490,1456,495,1399,495"/>
+<area shape="rect" id="Node000031" href="$d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#acdfe3d44bf864dd3916866a369f42ad2" title=" " alt="" coords="1464,601,1667,641"/>
+<area shape="poly" id="edge37_Node000030_Node000031" title=" " alt="" coords="1399,618,1450,618,1450,623,1399,623"/>
+<area shape="poly" id="edge40_Node000032_Node000027" title=" " alt="" coords="1141,803,1155,791,1172,766,1180,741,1181,716,1178,691,1176,665,1177,639,1185,613,1203,587,1209,582,1212,586,1207,590,1190,615,1182,640,1181,665,1184,690,1186,716,1185,742,1177,768,1159,795,1145,807"/>
+<area shape="poly" id="edge41_Node000032_Node000028" title=" " alt="" coords="1142,803,1155,791,1176,758,1184,725,1184,692,1178,659,1173,625,1172,592,1181,557,1203,523,1209,517,1213,521,1207,526,1186,560,1178,592,1178,625,1184,658,1189,691,1190,725,1181,760,1159,795,1146,807"/>
+<area shape="poly" id="edge42_Node000032_Node000030" title=" " alt="" coords="1140,803,1155,791,1169,774,1175,757,1178,722,1182,687,1189,669,1203,651,1209,646,1213,650,1207,655,1194,671,1187,688,1184,723,1181,758,1173,777,1159,795,1143,807"/>
+<area shape="rect" id="Node000033" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0384170cf8cea4868f8edc1f54dd1a8b" title="boost UDP" alt="" coords="1205,805,1416,845"/>
+<area shape="poly" id="edge39_Node000032_Node000033" title=" " alt="" coords="1148,822,1192,822,1192,827,1148,827"/>
+<area shape="poly" id="edge48_Node000037_Node000003" title=" " alt="" coords="895,459,911,447,924,432,931,416,934,384,938,351,946,335,960,319,973,309,976,314,963,323,950,338,944,353,940,385,936,418,929,434,915,451,899,463"/>
+<area shape="rect" id="Node000038" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aed14aeef5e50d2815d6b7c93dcbcf289" title="If the client TCP af_inet connection is ready." alt="" coords="971,461,1147,501"/>
+<area shape="poly" id="edge49_Node000037_Node000038" title=" " alt="" coords="899,478,957,478,957,483,899,483"/>
+<area shape="poly" id="edge50_Node000038_Node000027" title=" " alt="" coords="1127,498,1231,530,1230,535,1126,503"/>
+<area shape="poly" id="edge52_Node000038_Node000028" title=" " alt="" coords="1148,482,1209,485,1208,491,1148,488"/>
+<area shape="poly" id="edge53_Node000038_Node000030" title=" " alt="" coords="1140,499,1159,511,1176,530,1184,550,1191,569,1207,587,1214,592,1211,596,1204,591,1187,572,1179,552,1171,533,1156,515,1137,503"/>
+<area shape="rect" id="Node000039" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a3be92a07de9c7a79109dcc16f0b40d05" title="af_inet TCP." alt="" coords="1213,409,1408,449"/>
+<area shape="poly" id="edge51_Node000038_Node000039" title=" " alt="" coords="1147,460,1200,449,1201,454,1148,465"/>
+<area shape="poly" id="edge55_Node000040_Node000003" title=" " alt="" coords="897,330,989,309,991,314,898,335"/>
+<area shape="rect" id="Node000041" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a90e4f340ab3adebf3635862bd9bfc62a" title="Stuff related to specific connnections." alt="" coords="971,333,1147,373"/>
+<area shape="poly" id="edge56_Node000040_Node000041" title=" " alt="" coords="901,350,958,350,958,355,901,355"/>
+<area shape="poly" id="edge57_Node000041_Node000027" title=" " alt="" coords="1143,371,1159,383,1173,401,1181,419,1184,455,1187,489,1194,506,1207,523,1212,527,1208,531,1203,527,1189,509,1182,491,1178,455,1175,420,1169,404,1155,387,1140,375"/>
+<area shape="poly" id="edge59_Node000041_Node000028" title=" " alt="" coords="1140,371,1159,383,1176,402,1184,422,1191,441,1207,459,1214,464,1211,468,1204,463,1187,444,1179,424,1171,405,1156,387,1137,375"/>
+<area shape="poly" id="edge60_Node000041_Node000030" title=" " alt="" coords="1145,371,1159,383,1177,409,1185,436,1186,462,1184,487,1181,512,1182,537,1190,562,1207,587,1213,592,1209,596,1203,591,1185,564,1177,538,1176,512,1178,487,1181,461,1180,436,1172,412,1155,387,1141,375"/>
+<area shape="rect" id="Node000042" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af38da76c91dabe16da1d8a0c7dc446a0" title="af_inet UDP." alt="" coords="1211,281,1410,321"/>
+<area shape="poly" id="edge58_Node000041_Node000042" title=" " alt="" coords="1147,332,1200,321,1201,326,1148,337"/>
+<area shape="poly" id="edge62_Node000043_Node000003" title=" " alt="" coords="898,587,911,575,932,543,940,512,939,480,934,448,929,416,929,384,937,351,959,319,973,308,977,312,963,323,942,354,934,385,934,416,939,448,944,480,945,512,937,545,915,579,901,591"/>
+<area shape="rect" id="Node000044" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a0f9c82bb43198858b47dbbafefec1366" title="If the client af_unix DGRAM connection is ready." alt="" coords="971,525,1147,565"/>
+<area shape="poly" id="edge63_Node000043_Node000044" title=" " alt="" coords="888,586,967,566,968,571,889,591"/>
+<area shape="poly" id="edge64_Node000044_Node000027" title=" " alt="" coords="1148,546,1208,549,1207,555,1148,552"/>
+<area shape="poly" id="edge65_Node000044_Node000028" title=" " alt="" coords="1147,524,1209,511,1210,516,1148,529"/>
+<area shape="poly" id="edge67_Node000044_Node000030" title=" " alt="" coords="1127,562,1231,594,1230,599,1126,567"/>
+<area shape="rect" id="Node000045" href="$d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a5e7f408ec07dd8f294f3bedf1952da2d" title="af_unix DGRAM" alt="" coords="1213,665,1409,705"/>
+<area shape="poly" id="edge66_Node000044_Node000045" title=" " alt="" coords="1140,563,1159,575,1176,594,1184,614,1191,633,1207,651,1214,656,1211,660,1204,655,1187,636,1179,616,1171,597,1156,579,1137,567"/>
+<area shape="poly" id="edge69_Node000046_Node000003" title=" " alt="" coords="891,394,912,383,927,367,935,351,943,335,960,319,973,311,976,316,963,323,948,338,940,354,931,370,915,387,894,399"/>
+<area shape="rect" id="Node000047" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2cdac5ce3d3fb33495382137b06878a5" title="If the client af_unix STREAM connection is ready." alt="" coords="971,397,1147,437"/>
+<area shape="poly" id="edge70_Node000046_Node000047" title=" " alt="" coords="913,414,958,414,958,419,913,419"/>
+<area shape="poly" id="edge71_Node000047_Node000027" title=" " alt="" coords="1140,435,1159,447,1176,466,1184,486,1191,505,1207,523,1214,528,1211,532,1204,527,1187,508,1179,488,1171,469,1156,451,1137,439"/>
+<area shape="poly" id="edge72_Node000047_Node000028" title=" " alt="" coords="1127,434,1231,466,1230,471,1126,439"/>
+<area shape="poly" id="edge74_Node000047_Node000030" title=" " alt="" coords="1143,435,1159,447,1173,465,1181,483,1184,519,1187,553,1194,570,1207,587,1213,592,1209,596,1203,591,1189,573,1182,555,1178,519,1175,484,1169,468,1155,451,1140,439"/>
+<area shape="rect" id="Node000048" href="$d5/da0/classnexilis_1_1client_1_1ClientAPI.html#af44554958311acac3fdbef1d97b5e108" title="af_unix STREAM." alt="" coords="1223,345,1399,385"/>
+<area shape="poly" id="edge73_Node000047_Node000048" title=" " alt="" coords="1147,396,1209,383,1210,388,1148,401"/>
+<area shape="poly" id="edge76_Node000049_Node000003" title=" " alt="" coords="638,9,703,3,775,6,812,11,848,21,883,35,915,53,937,77,946,102,951,130,964,161,1003,221,1041,270,1036,273,999,224,959,163,946,131,941,104,933,80,912,58,881,39,847,26,811,17,775,11,703,9,638,14"/>
+<area shape="poly" id="edge77_Node000049_Node000011" title=" " alt="" coords="639,42,735,63,734,68,638,48"/>
 </map>

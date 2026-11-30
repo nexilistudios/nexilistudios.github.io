@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -194,8 +194,8 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aa217a0068a974a924b97b50195ceca4a" id="r_aa217a0068a974a924b97b50195ceca4a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html">ClientConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#aa217a0068a974a924b97b50195ceca4a">createClientConfig</a> (const std::string &amp;ip_address, const std::string &amp;password)</td></tr>
-<tr class="separator:aa217a0068a974a924b97b50195ceca4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5adcc8ac75e0d1c14cc0fac6a0b6f0cc" id="r_a5adcc8ac75e0d1c14cc0fac6a0b6f0cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html">ClientConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#a5adcc8ac75e0d1c14cc0fac6a0b6f0cc">createClientConfig</a> (const std::string &amp;ip_address, const std::string &amp;password, const std::string &amp;accountId, const std::string &amp;credential)</td></tr>
+<tr class="separator:a5adcc8ac75e0d1c14cc0fac6a0b6f0cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afcef9b06001332186c0f0a3735ba1bc0" id="r_afcef9b06001332186c0f0a3735ba1bc0"><td class="memItemLeft" align="right" valign="top">constexpr std::optional&lt; <a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865">ReadResult</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#afcef9b06001332186c0f0a3735ba1bc0">readResultFromString</a> (std::string_view name) noexcept</td></tr>
 <tr class="separator:afcef9b06001332186c0f0a3735ba1bc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aef1665317068f2a80f13083a89cff5f5" id="r_aef1665317068f2a80f13083a89cff5f5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#aef1665317068f2a80f13083a89cff5f5">operator==</a> (const <a class="el" href="../../d8/d6a/classnexilis_1_1client_1_1ClientSession.html">ClientSession</a> &amp;lhs, const <a class="el" href="../../d8/d6a/classnexilis_1_1client_1_1ClientSession.html">ClientSession</a> &amp;rhs)</td></tr>
@@ -364,8 +364,8 @@ Variables</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
-<a id="aa217a0068a974a924b97b50195ceca4a" name="aa217a0068a974a924b97b50195ceca4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa217a0068a974a924b97b50195ceca4a">&#9670;&#160;</a></span>createClientConfig()</h2>
+<a id="a5adcc8ac75e0d1c14cc0fac6a0b6f0cc" name="a5adcc8ac75e0d1c14cc0fac6a0b6f0cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5adcc8ac75e0d1c14cc0fac6a0b6f0cc">&#9670;&#160;</a></span>createClientConfig()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -380,7 +380,19 @@ Variables</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>password</em>&#160;</td>
+          <td class="paramname"><em>password</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>accountId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>credential</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -391,39 +403,47 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="../../d6/dde/create__client__config_8cc_source.html#l00022">22</a> of file <a class="el" href="../../d6/dde/create__client__config_8cc_source.html">create_client_config.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>{</div>
-<div class="line"><span class="lineno">   24</span>    <a class="code hl_class" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html">ClientConfig</a> config;</div>
-<div class="line"><span class="lineno">   25</span> </div>
-<div class="line"><span class="lineno">   26</span>    <span class="comment">// We use these protocols by default.</span></div>
-<div class="line"><span class="lineno">   27</span>    config.<a class="code hl_function" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a663e467dce897ba98fd30018fe740daa">setBoostTCPAddress</a>(ip_address);</div>
-<div class="line"><span class="lineno">   28</span>    config.<a class="code hl_function" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a637d21bf4fb8163c822a357d5fa1885e">setBoostUDPAddress</a>(ip_address);</div>
-<div class="line"><span class="lineno">   29</span> </div>
-<div class="line"><span class="lineno">   30</span>    <span class="comment">// We use password protection by default.</span></div>
-<div class="line"><span class="lineno">   31</span>    config.<a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">setMode</a>(<a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d">nexilis::server::AuthenticationMode::password_protected</a>);</div>
-<div class="line"><span class="lineno">   32</span>    config.<a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a>(password);</div>
-<div class="line"><span class="lineno">   33</span> </div>
-<div class="line"><span class="lineno">   34</span>    <span class="keywordflow">return</span> config;</div>
-<div class="line"><span class="lineno">   35</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a123805478eff7e0d09e095922be178de"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">nexilis::AuthConfig::setMode</a></div><div class="ttdeci">void setMode(AuthenticationMode mode)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00050">auth_config.hh:50</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a8163d62db05ab246309990462de8e896"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">nexilis::AuthConfig::setPassword</a></div><div class="ttdeci">void setPassword(const std::string &amp;password)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00060">auth_config.hh:60</a></div></div>
+<div class="fragment"><div class="line"><span class="lineno">   24</span>{</div>
+<div class="line"><span class="lineno">   25</span>    <a class="code hl_class" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html">ClientConfig</a> config;</div>
+<div class="line"><span class="lineno">   26</span> </div>
+<div class="line"><span class="lineno">   27</span>    <span class="comment">// We use these protocols by default.</span></div>
+<div class="line"><span class="lineno">   28</span>    config.<a class="code hl_function" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a663e467dce897ba98fd30018fe740daa">setBoostTCPAddress</a>(ip_address);</div>
+<div class="line"><span class="lineno">   29</span>    config.<a class="code hl_function" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a637d21bf4fb8163c822a357d5fa1885e">setBoostUDPAddress</a>(ip_address);</div>
+<div class="line"><span class="lineno">   30</span> </div>
+<div class="line"><span class="lineno">   31</span>    <span class="comment">// We use password protection by default.</span></div>
+<div class="line"><span class="lineno">   32</span>    config.<a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">setMode</a>(<a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d">nexilis::server::AuthenticationMode::password_protected</a>);</div>
+<div class="line"><span class="lineno">   33</span>    config.<a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a>(password);</div>
+<div class="line"><span class="lineno">   34</span>    config.<a class="code hl_function" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a50ee65725850e93d9f415e16cf776093">setAccountCredentials</a>(accountId, credential);</div>
+<div class="line"><span class="lineno">   35</span> </div>
+<div class="line"><span class="lineno">   36</span>    <span class="keywordflow">return</span> config;</div>
+<div class="line"><span class="lineno">   37</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a123805478eff7e0d09e095922be178de"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">nexilis::AuthConfig::setMode</a></div><div class="ttdeci">void setMode(AuthenticationMode mode)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00051">auth_config.hh:51</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a8163d62db05ab246309990462de8e896"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">nexilis::AuthConfig::setPassword</a></div><div class="ttdeci">void setPassword(const std::string &amp;password)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00077">auth_config.hh:77</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1ClientConfig_html"><div class="ttname"><a href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html">nexilis::client::ClientConfig</a></div><div class="ttdef"><b>Definition</b> <a href="../../d3/d9a/client__config_8hh_source.html#l00028">client_config.hh:29</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1ClientConfig_html_a50ee65725850e93d9f415e16cf776093"><div class="ttname"><a href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a50ee65725850e93d9f415e16cf776093">nexilis::client::ClientConfig::setAccountCredentials</a></div><div class="ttdeci">void setAccountCredentials(std::string accountId, std::string credential)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d9a/client__config_8hh_source.html#l00037">client_config.hh:37</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1ClientConfig_html_a637d21bf4fb8163c822a357d5fa1885e"><div class="ttname"><a href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a637d21bf4fb8163c822a357d5fa1885e">nexilis::client::ClientConfig::setBoostUDPAddress</a></div><div class="ttdeci">void setBoostUDPAddress(const std::string &amp;serverAddress)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d9a/client__config_8hh_source.html#l00120">client_config.hh:120</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1ClientConfig_html_a663e467dce897ba98fd30018fe740daa"><div class="ttname"><a href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a663e467dce897ba98fd30018fe740daa">nexilis::client::ClientConfig::setBoostTCPAddress</a></div><div class="ttdeci">void setBoostTCPAddress(const std::string &amp;serverAddress)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d9a/client__config_8hh_source.html#l00099">client_config.hh:99</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_html_acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7a50e5526edd0d52c30e1f7e839786623d">nexilis::server::AuthenticationMode::password_protected</a></div><div class="ttdeci">@ password_protected</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d2/dbe/namespacenexilis_1_1client_aa217a0068a974a924b97b50195ceca4a_cgraph.png" border="0" usemap="#ad2/dbe/namespacenexilis_1_1client_aa217a0068a974a924b97b50195ceca4a_cgraph" alt=""/></div>
-<map name="ad2/dbe/namespacenexilis_1_1client_aa217a0068a974a924b97b50195ceca4a_cgraph" id="ad2/dbe/namespacenexilis_1_1client_aa217a0068a974a924b97b50195ceca4a_cgraph">
-<area shape="rect" title=" " alt="" coords="5,101,201,141"/>
-<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a663e467dce897ba98fd30018fe740daa" title=" " alt="" coords="249,5,445,45"/>
-<area shape="poly" title=" " alt="" coords="146,99,248,55,268,47,270,52,250,60,148,104"/>
-<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a637d21bf4fb8163c822a357d5fa1885e" title=" " alt="" coords="249,69,445,109"/>
-<area shape="poly" title=" " alt="" coords="201,106,235,101,236,107,202,111"/>
-<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de" title=" " alt="" coords="275,133,419,173"/>
-<area shape="poly" title=" " alt="" coords="202,132,262,140,262,145,201,137"/>
-<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896" title=" " alt="" coords="275,197,419,237"/>
-<area shape="poly" title=" " alt="" coords="148,139,250,183,270,190,268,195,248,188,146,144"/>
+<div class="center"><img src="../../d2/dbe/namespacenexilis_1_1client_a5adcc8ac75e0d1c14cc0fac6a0b6f0cc_cgraph.png" border="0" usemap="#ad2/dbe/namespacenexilis_1_1client_a5adcc8ac75e0d1c14cc0fac6a0b6f0cc_cgraph" alt=""/></div>
+<map name="ad2/dbe/namespacenexilis_1_1client_a5adcc8ac75e0d1c14cc0fac6a0b6f0cc_cgraph" id="ad2/dbe/namespacenexilis_1_1client_a5adcc8ac75e0d1c14cc0fac6a0b6f0cc_cgraph">
+<area shape="rect" title=" " alt="" coords="5,133,201,173"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a50ee65725850e93d9f415e16cf776093" title=" " alt="" coords="249,5,445,45"/>
+<area shape="poly" title=" " alt="" coords="129,131,182,93,248,55,264,48,266,53,251,60,185,98,132,135"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a663e467dce897ba98fd30018fe740daa" title=" " alt="" coords="249,69,445,109"/>
+<area shape="poly" title=" " alt="" coords="180,131,257,110,258,115,181,136"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a637d21bf4fb8163c822a357d5fa1885e" title=" " alt="" coords="249,133,445,173"/>
+<area shape="poly" title=" " alt="" coords="201,151,236,151,236,156,201,156"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de" title=" " alt="" coords="275,197,419,237"/>
+<area shape="poly" title=" " alt="" coords="181,171,263,192,261,198,180,176"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896" title=" " alt="" coords="275,261,419,301"/>
+<area shape="poly" title=" " alt="" coords="132,171,185,209,251,247,266,254,264,259,248,252,182,214,129,176"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1" title=" " alt="" coords="493,205,649,230"/>
+<area shape="poly" title=" " alt="" coords="420,215,480,215,480,220,420,220"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#a68409cb1a072641188aa5b1053c81fbc" title="Send warning message." alt="" coords="697,197,864,237"/>
+<area shape="poly" title=" " alt="" coords="650,215,684,215,684,220,650,220"/>
 </map>
 </div>
 
@@ -648,13 +668,13 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00109">109</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  110</span>{</div>
-<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">return</span> lhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">getClients</a>() == rhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">getClients</a>() &amp;&amp;</div>
-<div class="line"><span class="lineno">  112</span>           lhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">getMessages</a>() == rhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">getMessages</a>();</div>
-<div class="line"><span class="lineno">  113</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1client_1_1Room_html_a42474b41292801b79a3af58caeb1cfb8"><div class="ttname"><a href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">nexilis::client::Room::getClients</a></div><div class="ttdeci">std::vector&lt; ClientSession &gt; &amp; getClients()</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00139">room.hh:139</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1client_1_1Room_html_ae62814ff9b342b60aac18e17af09f9cf"><div class="ttname"><a href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">nexilis::client::Room::getMessages</a></div><div class="ttdeci">const std::vector&lt; Room::Communication &gt; &amp; getMessages() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00154">room.hh:154</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00118">118</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  119</span>{</div>
+<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">return</span> lhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">getClients</a>() == rhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">getClients</a>() &amp;&amp;</div>
+<div class="line"><span class="lineno">  121</span>           lhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">getMessages</a>() == rhs.<a class="code hl_function" href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">getMessages</a>();</div>
+<div class="line"><span class="lineno">  122</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_html_a42474b41292801b79a3af58caeb1cfb8"><div class="ttname"><a href="../../db/dbd/classnexilis_1_1client_1_1Room.html#a42474b41292801b79a3af58caeb1cfb8">nexilis::client::Room::getClients</a></div><div class="ttdeci">std::vector&lt; ClientSession &gt; &amp; getClients()</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00146">room.hh:146</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_html_ae62814ff9b342b60aac18e17af09f9cf"><div class="ttname"><a href="../../db/dbd/classnexilis_1_1client_1_1Room.html#ae62814ff9b342b60aac18e17af09f9cf">nexilis::client::Room::getMessages</a></div><div class="ttdeci">const std::vector&lt; Room::Communication &gt; &amp; getMessages() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00173">room.hh:173</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -684,15 +704,17 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00071">71</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   72</span>{</div>
-<div class="line"><span class="lineno">   73</span>    <span class="keywordflow">return</span> lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a666a58e7e24ca60fa3232f832d678e40">getPayload</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a666a58e7e24ca60fa3232f832d678e40">getPayload</a>() &amp;&amp;</div>
-<div class="line"><span class="lineno">   74</span>           lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a4a602ca3027ba3815a243497e48ba482">getClient</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a4a602ca3027ba3815a243497e48ba482">getClient</a>() &amp;&amp;</div>
-<div class="line"><span class="lineno">   75</span>           lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">getId</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">getId</a>();</div>
-<div class="line"><span class="lineno">   76</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dd8/client_2room_8cc_source.html#l00076">76</a> of file <a class="el" href="../../d8/dd8/client_2room_8cc_source.html">room.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
+<div class="line"><span class="lineno">   78</span>    <span class="keywordflow">return</span> lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a666a58e7e24ca60fa3232f832d678e40">getPayload</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a666a58e7e24ca60fa3232f832d678e40">getPayload</a>() &amp;&amp;</div>
+<div class="line"><span class="lineno">   79</span>           lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a4a602ca3027ba3815a243497e48ba482">getClient</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a4a602ca3027ba3815a243497e48ba482">getClient</a>() &amp;&amp;</div>
+<div class="line"><span class="lineno">   80</span>           lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245">wasReplayed</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245">wasReplayed</a>() &amp;&amp;</div>
+<div class="line"><span class="lineno">   81</span>           lhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">getId</a>() == rhs.<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">getId</a>();</div>
+<div class="line"><span class="lineno">   82</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a4a602ca3027ba3815a243497e48ba482"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a4a602ca3027ba3815a243497e48ba482">nexilis::client::Room::Communication::getClient</a></div><div class="ttdeci">const ClientSession * getClient() const</div><div class="ttdoc">Get client identification.</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00068">room.hh:68</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a64901692a18b26e2bdb03f0bf49e94fc"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">nexilis::client::Room::Communication::getId</a></div><div class="ttdeci">uint64_t getId() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00078">room.hh:78</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a64901692a18b26e2bdb03f0bf49e94fc"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">nexilis::client::Room::Communication::getId</a></div><div class="ttdeci">uint64_t getId() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00084">room.hh:84</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a666a58e7e24ca60fa3232f832d678e40"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a666a58e7e24ca60fa3232f832d678e40">nexilis::client::Room::Communication::getPayload</a></div><div class="ttdeci">const std::string &amp; getPayload() const</div><div class="ttdoc">Get the payload data as a string.</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00062">room.hh:62</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_ac0cb3605ee52d8756dbc48d20bbd8245"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245">nexilis::client::Room::Communication::wasReplayed</a></div><div class="ttdeci">bool wasReplayed() const</div><div class="ttdoc">True when the server sent this stored message on room join.</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00079">room.hh:79</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>

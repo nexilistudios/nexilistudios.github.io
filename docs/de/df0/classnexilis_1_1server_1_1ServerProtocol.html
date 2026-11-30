@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -115,7 +115,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aec6ad7663eb0189bbc1a9093e5f621aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted copy assignment operator.  <br /></td></tr>
 <tr class="separator:aec6ad7663eb0189bbc1a9093e5f621aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc28f386e1e3efc2dbc709181047eefa" id="r_afc28f386e1e3efc2dbc709181047eefa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html">ServerConfig</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">getSettings</a> ()</td></tr>
-<tr class="memdesc:afc28f386e1e3efc2dbc709181047eefa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the settings for given server protocol.  <br /></td></tr>
 <tr class="separator:afc28f386e1e3efc2dbc709181047eefa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86ef0444531ff4b2a72a36aa2dfccb26" id="r_a86ef0444531ff4b2a72a36aa2dfccb26"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a86ef0444531ff4b2a72a36aa2dfccb26">hasActiveConnections</a> () const</td></tr>
 <tr class="memdesc:a86ef0444531ff4b2a72a36aa2dfccb26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if there are active connections.  <br /></td></tr>
@@ -209,8 +208,28 @@ Protected Member Functions</h2></td></tr>
 <p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00040">40</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   41</span>    : m_command(settings)</div>
 <div class="line"><span class="lineno">   42</span>{</div>
-<div class="line"><span class="lineno">   43</span>}</div>
-</div><!-- fragment -->
+<div class="line"><span class="lineno">   43</span>    <span class="keywordflow">if</span> (settings.getMode() == <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34">AuthenticationMode::tls</a>)</div>
+<div class="line"><span class="lineno">   44</span>    {</div>
+<div class="line"><span class="lineno">   45</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">Log::info</a>(<span class="stringliteral">&quot;AuthenticationMode::tls accepts clients without application credentials&quot;</span>);</div>
+<div class="line"><span class="lineno">   46</span>    }</div>
+<div class="line"><span class="lineno">   47</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1Log_html_a66755adfac1917c8b8791a018f31c643"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">nexilis::Log::info</a></div><div class="ttdeci">static void info(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00111">log.hh:111</a></div></div>
+<div class="ttc" id="anamespacenexilis_1_1server_html_acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#acc371b1360f86610e42c4eb65bce21b7aa60aeea3d4cdbb5049fc37164644bb34">nexilis::server::AuthenticationMode::tls</a></div><div class="ttdeci">@ tls</div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../de/df0/classnexilis_1_1server_1_1ServerProtocol_af3c78251fef035465c2b71962bad2c57_cgraph.png" border="0" usemap="#ade/df0/classnexilis_1_1server_1_1ServerProtocol_af3c78251fef035465c2b71962bad2c57_cgraph" alt=""/></div>
+<map name="ade/df0/classnexilis_1_1server_1_1ServerProtocol_af3c78251fef035465c2b71962bad2c57_cgraph" id="ade/df0/classnexilis_1_1server_1_1ServerProtocol_af3c78251fef035465c2b71962bad2c57_cgraph">
+<area shape="rect" title=" " alt="" coords="5,35,223,75"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a6b99a0a749fa94f3696e631d82c56d14" title=" " alt="" coords="271,5,415,45"/>
+<area shape="poly" title=" " alt="" coords="223,38,257,34,258,39,223,43"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643" title=" " alt="" coords="278,70,407,95"/>
+<area shape="poly" title=" " alt="" coords="223,65,264,70,264,76,223,71"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#abbfff214c9149463f4d7a15990b9361a" title="Send info message." alt="" coords="463,63,629,103"/>
+<area shape="poly" title=" " alt="" coords="407,80,449,80,449,85,407,85"/>
+</map>
+</div>
+
 </div>
 </div>
 <a id="ac118dbe6cdbdf4db84b48dfdb76be29c" name="ac118dbe6cdbdf4db84b48dfdb76be29c"></a>
@@ -231,13 +250,13 @@ Protected Member Functions</h2></td></tr>
 
 <p>Move constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00045">45</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>    : m_messageHandler(std::move(other.m_messageHandler)),</div>
-<div class="line"><span class="lineno">   47</span>      m_command(std::move(other.m_command)),</div>
-<div class="line"><span class="lineno">   48</span>      m_activeConnections(other.m_activeConnections.load()),</div>
-<div class="line"><span class="lineno">   49</span>      m_lastDatagramSweep(other.m_lastDatagramSweep)</div>
-<div class="line"><span class="lineno">   50</span>{</div>
-<div class="line"><span class="lineno">   51</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00049">49</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   50</span>    : m_messageHandler(std::move(other.m_messageHandler)),</div>
+<div class="line"><span class="lineno">   51</span>      m_command(std::move(other.m_command)),</div>
+<div class="line"><span class="lineno">   52</span>      m_activeConnections(other.m_activeConnections.load()),</div>
+<div class="line"><span class="lineno">   53</span>      m_lastDatagramSweep(other.m_lastDatagramSweep)</div>
+<div class="line"><span class="lineno">   54</span>{</div>
+<div class="line"><span class="lineno">   55</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -306,18 +325,18 @@ Protected Member Functions</h2></td></tr>
 
 <p>Finish a handshake that did not open a session. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00111">111</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  112</span>{</div>
-<div class="line"><span class="lineno">  113</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endPendingHandshake();</div>
-<div class="line"><span class="lineno">  114</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
-<div class="line"><span class="lineno">  115</span>    {</div>
-<div class="line"><span class="lineno">  116</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
-<div class="line"><span class="lineno">  117</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  118</span>    }</div>
-<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
-<div class="line"><span class="lineno">  120</span>        user.clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
-<div class="line"><span class="lineno">  121</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_ab254c9ce12f43951410492942d854d7b"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">nexilis::server::ServerProtocol::leaveAndRemoveUser</a></div><div class="ttdeci">void leaveAndRemoveUser(User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Broadcast leave and remove a disconnected user from the registry.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00206">server_protocol.cc:206</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00115">115</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
+<div class="line"><span class="lineno">  117</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endPendingHandshake();</div>
+<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
+<div class="line"><span class="lineno">  119</span>    {</div>
+<div class="line"><span class="lineno">  120</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
+<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  122</span>    }</div>
+<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
+<div class="line"><span class="lineno">  124</span>        user.clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
+<div class="line"><span class="lineno">  125</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_ab254c9ce12f43951410492942d854d7b"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">nexilis::server::ServerProtocol::leaveAndRemoveUser</a></div><div class="ttdeci">void leaveAndRemoveUser(User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Broadcast leave and remove a disconnected user from the registry.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00210">server_protocol.cc:210</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1User_html_a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119"><div class="ttname"><a href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">nexilis::server::User::Transport::boostTcp</a></div><div class="ttdeci">@ boostTcp</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -442,10 +461,10 @@ Here is the call graph for this function:</div>
 
 <p>Get the count of active connections. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00062">62</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   63</span>    {</div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span> m_activeConnections;</div>
-<div class="line"><span class="lineno">   65</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00063">63</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   64</span>    {</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">return</span> m_activeConnections;</div>
+<div class="line"><span class="lineno">   66</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -475,10 +494,10 @@ Here is the call graph for this function:</div>
 
 <p>Track a successful authentication that has not opened its session yet. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00101">101</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  102</span>{</div>
-<div class="line"><span class="lineno">  103</span>    user.beginPendingHandshake(std::chrono::steady_clock::now());</div>
-<div class="line"><span class="lineno">  104</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00105">105</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>{</div>
+<div class="line"><span class="lineno">  107</span>    user.beginPendingHandshake(std::chrono::steady_clock::now());</div>
+<div class="line"><span class="lineno">  108</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -528,18 +547,18 @@ Here is the call graph for this function:</div>
 
 <p>Drop every active datagram transport of the given kind on stop. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00194">194</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  196</span>{</div>
-<div class="line"><span class="lineno">  197</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
-<div class="line"><span class="lineno">  198</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
-<div class="line"><span class="lineno">  199</span>    {</div>
-<div class="line"><span class="lineno">  200</span>        <span class="keywordflow">if</span> (!user || !user-&gt;hasTransport(transport))</div>
-<div class="line"><span class="lineno">  201</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  202</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a8fbd4d6d8a95879846c9afe499df098b">datagramTransportEnded</a>(*user, transport, protocol);</div>
-<div class="line"><span class="lineno">  203</span>    }</div>
-<div class="line"><span class="lineno">  204</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_aaea84dd6f0296109d1c006d421650dc2"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">nexilis::server::ClientStorage::getAllClients</a></div><div class="ttdeci">static std::vector&lt; std::shared_ptr&lt; User &gt; &gt; getAllClients()</div><div class="ttdoc">Snapshot of owning handles. This does not lock mutable user fields.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00082">client_storage.cc:82</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_a8fbd4d6d8a95879846c9afe499df098b"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a8fbd4d6d8a95879846c9afe499df098b">nexilis::server::ServerProtocol::datagramTransportEnded</a></div><div class="ttdeci">void datagramTransportEnded(User &amp;user, User::Transport transport, NXProtocol &amp;protocol)</div><div class="ttdoc">Finish an active datagram transport, removing the user when nothing remains.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00088">server_protocol.cc:88</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00198">198</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
+<div class="line"><span class="lineno">  201</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
+<div class="line"><span class="lineno">  202</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
+<div class="line"><span class="lineno">  203</span>    {</div>
+<div class="line"><span class="lineno">  204</span>        <span class="keywordflow">if</span> (!user || !user-&gt;hasTransport(transport))</div>
+<div class="line"><span class="lineno">  205</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  206</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a8fbd4d6d8a95879846c9afe499df098b">datagramTransportEnded</a>(*user, transport, protocol);</div>
+<div class="line"><span class="lineno">  207</span>    }</div>
+<div class="line"><span class="lineno">  208</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_aaea84dd6f0296109d1c006d421650dc2"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">nexilis::server::ClientStorage::getAllClients</a></div><div class="ttdeci">static std::vector&lt; std::shared_ptr&lt; User &gt; &gt; getAllClients()</div><div class="ttdoc">Snapshot of owning handles. This does not lock mutable user fields.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00092">client_storage.cc:92</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_a8fbd4d6d8a95879846c9afe499df098b"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a8fbd4d6d8a95879846c9afe499df098b">nexilis::server::ServerProtocol::datagramTransportEnded</a></div><div class="ttdeci">void datagramTransportEnded(User &amp;user, User::Transport transport, NXProtocol &amp;protocol)</div><div class="ttdoc">Finish an active datagram transport, removing the user when nothing remains.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00092">server_protocol.cc:92</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -688,24 +707,24 @@ Here is the caller graph for this function:</div>
 
 <p>Cancel remaining handshakes when the protocol stops. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00143">143</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  144</span>{</div>
-<div class="line"><span class="lineno">  145</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
-<div class="line"><span class="lineno">  146</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
-<div class="line"><span class="lineno">  147</span>    {</div>
-<div class="line"><span class="lineno">  148</span>        <span class="keywordflow">if</span> (!user)</div>
-<div class="line"><span class="lineno">  149</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;cancelPendingHandshakes();</div>
-<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">if</span> (!status)</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00147">147</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  148</span>{</div>
+<div class="line"><span class="lineno">  149</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
+<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
+<div class="line"><span class="lineno">  151</span>    {</div>
+<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">if</span> (!user)</div>
 <div class="line"><span class="lineno">  153</span>            <span class="keywordflow">continue</span>;</div>
 <div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
-<div class="line"><span class="lineno">  156</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
-<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!status-&gt;transportActive)</div>
-<div class="line"><span class="lineno">  158</span>            user-&gt;clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
-<div class="line"><span class="lineno">  159</span>    }</div>
-<div class="line"><span class="lineno">  160</span>}</div>
+<div class="line"><span class="lineno">  155</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;cancelPendingHandshakes();</div>
+<div class="line"><span class="lineno">  156</span>        <span class="keywordflow">if</span> (!status)</div>
+<div class="line"><span class="lineno">  157</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
+<div class="line"><span class="lineno">  160</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
+<div class="line"><span class="lineno">  161</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!status-&gt;transportActive)</div>
+<div class="line"><span class="lineno">  162</span>            user-&gt;clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
+<div class="line"><span class="lineno">  163</span>    }</div>
+<div class="line"><span class="lineno">  164</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -842,10 +861,10 @@ Here is the caller graph for this function:</div>
 
 <p>Consume pending presence when the session connection identifies the user. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00106">106</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  107</span>{</div>
-<div class="line"><span class="lineno">  108</span>    user.endPendingHandshake();</div>
-<div class="line"><span class="lineno">  109</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00110">110</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  111</span>{</div>
+<div class="line"><span class="lineno">  112</span>    user.endPendingHandshake();</div>
+<div class="line"><span class="lineno">  113</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -884,10 +903,10 @@ Here is the call graph for this function:</div>
 
 <p>Derived class calls when a connection is closed. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00096">96</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   97</span>    {</div>
-<div class="line"><span class="lineno">   98</span>        --m_activeConnections;</div>
-<div class="line"><span class="lineno">   99</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00097">97</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   98</span>    {</div>
+<div class="line"><span class="lineno">   99</span>        --m_activeConnections;</div>
+<div class="line"><span class="lineno">  100</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -916,10 +935,10 @@ Here is the call graph for this function:</div>
 
 <p>Derived class calls when a new connection is established. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00090">90</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   91</span>    {</div>
-<div class="line"><span class="lineno">   92</span>        ++m_activeConnections;</div>
-<div class="line"><span class="lineno">   93</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00091">91</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>    {</div>
+<div class="line"><span class="lineno">   93</span>        ++m_activeConnections;</div>
+<div class="line"><span class="lineno">   94</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -965,17 +984,17 @@ Here is the call graph for this function:</div>
 
 <p>Finish an active datagram transport, removing the user when nothing remains. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00088">88</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
-<div class="line"><span class="lineno">   91</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endDatagramTransport(transport);</div>
-<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
-<div class="line"><span class="lineno">   93</span>    {</div>
-<div class="line"><span class="lineno">   94</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
-<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   96</span>    }</div>
-<div class="line"><span class="lineno">   97</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
-<div class="line"><span class="lineno">   98</span>        user.clearSendCallback(transport);</div>
-<div class="line"><span class="lineno">   99</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00092">92</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   94</span>{</div>
+<div class="line"><span class="lineno">   95</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endDatagramTransport(transport);</div>
+<div class="line"><span class="lineno">   96</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
+<div class="line"><span class="lineno">   97</span>    {</div>
+<div class="line"><span class="lineno">   98</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  100</span>    }</div>
+<div class="line"><span class="lineno">  101</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
+<div class="line"><span class="lineno">  102</span>        user.clearSendCallback(transport);</div>
+<div class="line"><span class="lineno">  103</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1132,38 +1151,38 @@ Here is the caller graph for this function:</div>
 
 <p>Expire datagram transports that have been idle for too long. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00162">162</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
-<div class="line"><span class="lineno">  165</span>    <span class="keyword">const</span> <span class="keyword">auto</span> timeout = <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">getSettings</a>().<a class="code hl_function" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0f16d9bcffd20d331b32ade9e75611da">getDatagramIdleTimeout</a>();</div>
-<div class="line"><span class="lineno">  166</span>    <span class="keywordflow">if</span> (timeout &lt;= std::chrono::milliseconds::zero())</div>
-<div class="line"><span class="lineno">  167</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::chrono::steady_clock::now();</div>
-<div class="line"><span class="lineno">  170</span>    <span class="keyword">const</span> <span class="keyword">auto</span> interval = std::min(std::chrono::milliseconds(1000),</div>
-<div class="line"><span class="lineno">  171</span>                                   std::max(std::chrono::milliseconds(10), timeout / 2));</div>
-<div class="line"><span class="lineno">  172</span>    <span class="keywordflow">if</span> (m_lastDatagramSweep != std::chrono::steady_clock::time_point{} &amp;&amp;</div>
-<div class="line"><span class="lineno">  173</span>        now - m_lastDatagramSweep &lt; interval)</div>
-<div class="line"><span class="lineno">  174</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  175</span>    m_lastDatagramSweep = now;</div>
-<div class="line"><span class="lineno">  176</span> </div>
-<div class="line"><span class="lineno">  177</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
-<div class="line"><span class="lineno">  178</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
-<div class="line"><span class="lineno">  179</span>    {</div>
-<div class="line"><span class="lineno">  180</span>        <span class="keywordflow">if</span> (!user)</div>
-<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;expireDatagramTransport(transport, now, timeout);</div>
-<div class="line"><span class="lineno">  184</span>        <span class="keywordflow">if</span> (!status)</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00166">166</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  168</span>{</div>
+<div class="line"><span class="lineno">  169</span>    <span class="keyword">const</span> <span class="keyword">auto</span> timeout = <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">getSettings</a>().<a class="code hl_function" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0f16d9bcffd20d331b32ade9e75611da">getDatagramIdleTimeout</a>();</div>
+<div class="line"><span class="lineno">  170</span>    <span class="keywordflow">if</span> (timeout &lt;= std::chrono::milliseconds::zero())</div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  172</span> </div>
+<div class="line"><span class="lineno">  173</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::chrono::steady_clock::now();</div>
+<div class="line"><span class="lineno">  174</span>    <span class="keyword">const</span> <span class="keyword">auto</span> interval = std::min(std::chrono::milliseconds(1000),</div>
+<div class="line"><span class="lineno">  175</span>                                   std::max(std::chrono::milliseconds(10), timeout / 2));</div>
+<div class="line"><span class="lineno">  176</span>    <span class="keywordflow">if</span> (m_lastDatagramSweep != std::chrono::steady_clock::time_point{} &amp;&amp;</div>
+<div class="line"><span class="lineno">  177</span>        now - m_lastDatagramSweep &lt; interval)</div>
+<div class="line"><span class="lineno">  178</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  179</span>    m_lastDatagramSweep = now;</div>
+<div class="line"><span class="lineno">  180</span> </div>
+<div class="line"><span class="lineno">  181</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
+<div class="line"><span class="lineno">  182</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
+<div class="line"><span class="lineno">  183</span>    {</div>
+<div class="line"><span class="lineno">  184</span>        <span class="keywordflow">if</span> (!user)</div>
 <div class="line"><span class="lineno">  185</span>            <span class="keywordflow">continue</span>;</div>
 <div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
-<div class="line"><span class="lineno">  188</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
-<div class="line"><span class="lineno">  189</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  190</span>            user-&gt;clearSendCallback(transport);</div>
-<div class="line"><span class="lineno">  191</span>    }</div>
-<div class="line"><span class="lineno">  192</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ServerConfig_html_a0f16d9bcffd20d331b32ade9e75611da"><div class="ttname"><a href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0f16d9bcffd20d331b32ade9e75611da">nexilis::server::ServerConfig::getDatagramIdleTimeout</a></div><div class="ttdeci">std::chrono::milliseconds getDatagramIdleTimeout() const</div><div class="ttdef"><b>Definition</b> <a href="../../df/d27/server__config_8hh_source.html#l00161">server_config.hh:161</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_afc28f386e1e3efc2dbc709181047eefa"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">nexilis::server::ServerProtocol::getSettings</a></div><div class="ttdeci">ServerConfig &amp; getSettings()</div><div class="ttdoc">Get the settings for given server protocol.</div><div class="ttdef"><b>Definition</b> <a href="../../da/dc6/server__protocol_8hh_source.html#l00050">server_protocol.hh:50</a></div></div>
+<div class="line"><span class="lineno">  187</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;expireDatagramTransport(transport, now, timeout);</div>
+<div class="line"><span class="lineno">  188</span>        <span class="keywordflow">if</span> (!status)</div>
+<div class="line"><span class="lineno">  189</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
+<div class="line"><span class="lineno">  192</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  194</span>            user-&gt;clearSendCallback(transport);</div>
+<div class="line"><span class="lineno">  195</span>    }</div>
+<div class="line"><span class="lineno">  196</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ServerConfig_html_a0f16d9bcffd20d331b32ade9e75611da"><div class="ttname"><a href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0f16d9bcffd20d331b32ade9e75611da">nexilis::server::ServerConfig::getDatagramIdleTimeout</a></div><div class="ttdeci">std::chrono::milliseconds getDatagramIdleTimeout() const</div><div class="ttdef"><b>Definition</b> <a href="../../df/d27/server__config_8hh_source.html#l00191">server_config.hh:191</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_afc28f386e1e3efc2dbc709181047eefa"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">nexilis::server::ServerProtocol::getSettings</a></div><div class="ttdeci">ServerConfig &amp; getSettings()</div><div class="ttdef"><b>Definition</b> <a href="../../da/dc6/server__protocol_8hh_source.html#l00051">server_protocol.hh:51</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1174,7 +1193,7 @@ Here is the call graph for this function:</div>
 <area shape="poly" title=" " alt="" coords="166,99,279,55,302,47,304,52,281,60,168,104"/>
 <area shape="rect" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0f16d9bcffd20d331b32ade9e75611da" title=" " alt="" coords="286,69,491,109"/>
 <area shape="poly" title=" " alt="" coords="232,105,272,100,272,106,233,111"/>
-<area shape="rect" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa" title="Get the settings for given server protocol." alt="" coords="280,133,497,173"/>
+<area shape="rect" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa" title=" " alt="" coords="280,133,497,173"/>
 <area shape="poly" title=" " alt="" coords="233,132,267,136,266,142,232,137"/>
 <area shape="rect" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b" title="Broadcast leave and remove a disconnected user from the registry." alt="" coords="280,269,497,309"/>
 <area shape="poly" title=" " alt="" coords="154,139,345,260,342,264,151,144"/>
@@ -1292,25 +1311,25 @@ Here is the call graph for this function:</div>
 
 <p>Expire handshakes that never opened a session. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00123">123</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  124</span>{</div>
-<div class="line"><span class="lineno">  125</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::chrono::steady_clock::now();</div>
-<div class="line"><span class="lineno">  126</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
-<div class="line"><span class="lineno">  127</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
-<div class="line"><span class="lineno">  128</span>    {</div>
-<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">if</span> (!user)</div>
-<div class="line"><span class="lineno">  130</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;expirePendingHandshakes(now, pendingHandshakeTimeout);</div>
-<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">if</span> (!status)</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00127">127</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  128</span>{</div>
+<div class="line"><span class="lineno">  129</span>    <span class="keyword">const</span> <span class="keyword">auto</span> now = std::chrono::steady_clock::now();</div>
+<div class="line"><span class="lineno">  130</span>    <span class="keyword">const</span> <span class="keyword">auto</span> users = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2">ClientStorage::getAllClients</a>();</div>
+<div class="line"><span class="lineno">  131</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; user : users)</div>
+<div class="line"><span class="lineno">  132</span>    {</div>
+<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">if</span> (!user)</div>
 <div class="line"><span class="lineno">  134</span>            <span class="keywordflow">continue</span>;</div>
 <div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
-<div class="line"><span class="lineno">  137</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
-<div class="line"><span class="lineno">  138</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!status-&gt;transportActive)</div>
-<div class="line"><span class="lineno">  139</span>            user-&gt;clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
-<div class="line"><span class="lineno">  140</span>    }</div>
-<div class="line"><span class="lineno">  141</span>}</div>
+<div class="line"><span class="lineno">  136</span>        <span class="keyword">const</span> <span class="keyword">auto</span> status = user-&gt;expirePendingHandshakes(now, pendingHandshakeTimeout);</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">if</span> (!status)</div>
+<div class="line"><span class="lineno">  138</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">if</span> (!status-&gt;anyActive)</div>
+<div class="line"><span class="lineno">  141</span>            <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(*user, protocol);</div>
+<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!status-&gt;transportActive)</div>
+<div class="line"><span class="lineno">  143</span>            user-&gt;clearSendCallback(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa035f1c9c5b40ee5319893599395dd119">User::Transport::boostTcp</a>);</div>
+<div class="line"><span class="lineno">  144</span>    }</div>
+<div class="line"><span class="lineno">  145</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1430,10 +1449,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00079">79</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">return</span> m_command;</div>
-<div class="line"><span class="lineno">   82</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00080">80</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   81</span>    {</div>
+<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">return</span> m_command;</div>
+<div class="line"><span class="lineno">   83</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1460,10 +1479,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00084">84</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>    {</div>
-<div class="line"><span class="lineno">   86</span>        <span class="keywordflow">return</span> m_command;</div>
-<div class="line"><span class="lineno">   87</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00085">85</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>    {</div>
+<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> m_command;</div>
+<div class="line"><span class="lineno">   88</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1492,10 +1511,10 @@ Here is the call graph for this function:</div>
 
 <p>Use this to parse the message before sending to <a class="el" href="../../da/d15/classnexilis_1_1server_1_1Command.html">Command</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00069">69</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   70</span>    {</div>
-<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">return</span> m_messageHandler;</div>
-<div class="line"><span class="lineno">   72</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00070">70</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   71</span>    {</div>
+<div class="line"><span class="lineno">   72</span>        <span class="keywordflow">return</span> m_messageHandler;</div>
+<div class="line"><span class="lineno">   73</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1522,10 +1541,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00074">74</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   75</span>    {</div>
-<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">return</span> m_messageHandler;</div>
-<div class="line"><span class="lineno">   77</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00075">75</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   76</span>    {</div>
+<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">return</span> m_messageHandler;</div>
+<div class="line"><span class="lineno">   78</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1551,20 +1570,19 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Get the live settings for this server. The authentication mode is latched at construction and cannot be changed while the server runs. </p>
 
-<p>Get the settings for given server protocol. </p>
-
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00050">50</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   51</span>    {</div>
-<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span> m_command.<a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ab4e38ea74ae3fe4af2764548704f51ae">getServerConfig</a>();</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00051">51</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>    {</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">return</span> m_command.<a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ab4e38ea74ae3fe4af2764548704f51ae">getServerConfig</a>();</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_ab4e38ea74ae3fe4af2764548704f51ae"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#ab4e38ea74ae3fe4af2764548704f51ae">nexilis::server::Command::getServerConfig</a></div><div class="ttdeci">ServerConfig &amp; getServerConfig()</div><div class="ttdef"><b>Definition</b> <a href="../../dc/d3b/command_8hh_source.html#l00083">command.hh:83</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../de/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_cgraph.png" border="0" usemap="#ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_cgraph" alt=""/></div>
 <map name="ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_cgraph" id="ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_cgraph">
-<area shape="rect" title="Get the settings for given server protocol." alt="" coords="5,5,223,45"/>
+<area shape="rect" title=" " alt="" coords="5,5,223,45"/>
 <area shape="rect" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ab4e38ea74ae3fe4af2764548704f51ae" title=" " alt="" coords="271,5,460,45"/>
 <area shape="poly" title=" " alt="" coords="223,23,257,23,257,28,223,28"/>
 </map>
@@ -1574,7 +1592,7 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../de/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_icgraph.png" border="0" usemap="#ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_icgraph" alt=""/></div>
 <map name="ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_icgraph" id="ade/df0/classnexilis_1_1server_1_1ServerProtocol_afc28f386e1e3efc2dbc709181047eefa_icgraph">
-<area shape="rect" title="Get the settings for given server protocol." alt="" coords="280,69,497,109"/>
+<area shape="rect" title=" " alt="" coords="280,69,497,109"/>
 <area shape="rect" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a1b0ce5181d4092e523452f050874c1d7" title="Expire datagram transports that have been idle for too long." alt="" coords="5,5,232,45"/>
 <area shape="poly" title=" " alt="" coords="290,69,203,48,204,43,291,63"/>
 <area shape="rect" href="../../df/ddc/classnexilis_1_1server_1_1af__inet_1_1UDPServer.html#a7286f8712e5f49cb762d7e3736a25c14" title="NXProtocol::start() implementation." alt="" coords="33,69,204,109"/>
@@ -1611,10 +1629,10 @@ Here is the caller graph for this function:</div>
 
 <p>Check if there are active connections. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00056">56</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   57</span>    {</div>
-<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">return</span> m_activeConnections &gt; 0;</div>
-<div class="line"><span class="lineno">   59</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../da/dc6/server__protocol_8hh_source.html#l00057">57</a> of file <a class="el" href="../../da/dc6/server__protocol_8hh_source.html">server_protocol.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>    {</div>
+<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">return</span> m_activeConnections &gt; 0;</div>
+<div class="line"><span class="lineno">   60</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1654,40 +1672,40 @@ Here is the caller graph for this function:</div>
 
 <p>Broadcast leave and remove a disconnected user from the registry. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00206">206</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  207</span>{</div>
-<div class="line"><span class="lineno">  208</span>    <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  209</span>    {</div>
-<div class="line"><span class="lineno">  210</span>        <span class="keywordflow">if</span> (user.getRoomId() != 0 &amp;&amp; <a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">RoomStorage::getRoomById</a>(user.getRoomId()))</div>
-<div class="line"><span class="lineno">  211</span>        {</div>
-<div class="line"><span class="lineno">  212</span>            <span class="keyword">const</span> <span class="keyword">auto</span> leaveData = leaveRoomData();</div>
-<div class="line"><span class="lineno">  213</span>            DefaultArgs args(user, protocol, leaveData, 0);</div>
-<div class="line"><span class="lineno">  214</span>            <a class="code hl_function" href="../../dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a72dfb4f3c457e4d857a91d0587daea58">ServerImpl::room_management_leave</a>(args);</div>
-<div class="line"><span class="lineno">  215</span>        }</div>
-<div class="line"><span class="lineno">  216</span>    }</div>
-<div class="line"><span class="lineno">  217</span>    <span class="keywordflow">catch</span> (...)</div>
-<div class="line"><span class="lineno">  218</span>    {</div>
-<div class="line"><span class="lineno">  219</span>        <span class="comment">// A closed transport must not prevent the user from being removed.</span></div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00210">210</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  211</span>{</div>
+<div class="line"><span class="lineno">  212</span>    <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  213</span>    {</div>
+<div class="line"><span class="lineno">  214</span>        <span class="keywordflow">if</span> (user.getRoomId() != 0 &amp;&amp; <a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">RoomStorage::getRoomById</a>(user.getRoomId()))</div>
+<div class="line"><span class="lineno">  215</span>        {</div>
+<div class="line"><span class="lineno">  216</span>            <span class="keyword">const</span> <span class="keyword">auto</span> leaveData = leaveRoomData();</div>
+<div class="line"><span class="lineno">  217</span>            DefaultArgs args(user, protocol, leaveData, 0);</div>
+<div class="line"><span class="lineno">  218</span>            <a class="code hl_function" href="../../dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a72dfb4f3c457e4d857a91d0587daea58">ServerImpl::room_management_leave</a>(args);</div>
+<div class="line"><span class="lineno">  219</span>        }</div>
 <div class="line"><span class="lineno">  220</span>    }</div>
-<div class="line"><span class="lineno">  221</span> </div>
-<div class="line"><span class="lineno">  222</span>    <span class="comment">// Remove memberships left by earlier inconsistent state as well as the</span></div>
-<div class="line"><span class="lineno">  223</span>    <span class="comment">// room recorded on the user. Never leave a dead member occupying capacity.</span></div>
-<div class="line"><span class="lineno">  224</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> : RoomStorage::getAllRooms())</div>
-<div class="line"><span class="lineno">  225</span>    {</div>
-<div class="line"><span class="lineno">  226</span>        <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;contains(user.getId()))</div>
-<div class="line"><span class="lineno">  227</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;leaveRoom(user.getId());</div>
-<div class="line"><span class="lineno">  228</span>    }</div>
-<div class="line"><span class="lineno">  229</span>    user.setRoomId(0);</div>
-<div class="line"><span class="lineno">  230</span> </div>
-<div class="line"><span class="lineno">  231</span>    <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  232</span>    {</div>
-<div class="line"><span class="lineno">  233</span>        <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aabd05a96502a6e23a5edcac8da44a430">ClientStorage::remove</a>(user.getId());</div>
-<div class="line"><span class="lineno">  234</span>    }</div>
-<div class="line"><span class="lineno">  235</span>    <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  221</span>    <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  222</span>    {</div>
+<div class="line"><span class="lineno">  223</span>        <span class="comment">// A closed transport must not prevent the user from being removed.</span></div>
+<div class="line"><span class="lineno">  224</span>    }</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="comment">// Remove memberships left by earlier inconsistent state as well as the</span></div>
+<div class="line"><span class="lineno">  227</span>    <span class="comment">// room recorded on the user. Never leave a dead member occupying capacity.</span></div>
+<div class="line"><span class="lineno">  228</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> : RoomStorage::getAllRooms())</div>
+<div class="line"><span class="lineno">  229</span>    {</div>
+<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;contains(user.getId()))</div>
+<div class="line"><span class="lineno">  231</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;leaveRoom(user.getId());</div>
+<div class="line"><span class="lineno">  232</span>    }</div>
+<div class="line"><span class="lineno">  233</span>    user.setRoomId(0);</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>    <span class="keywordflow">try</span></div>
 <div class="line"><span class="lineno">  236</span>    {</div>
-<div class="line"><span class="lineno">  237</span>    }</div>
-<div class="line"><span class="lineno">  238</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_aabd05a96502a6e23a5edcac8da44a430"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aabd05a96502a6e23a5edcac8da44a430">nexilis::server::ClientStorage::remove</a></div><div class="ttdeci">static bool remove(uint64_t id)</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00138">client_storage.cc:138</a></div></div>
+<div class="line"><span class="lineno">  237</span>        <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aabd05a96502a6e23a5edcac8da44a430">ClientStorage::remove</a>(user.getId());</div>
+<div class="line"><span class="lineno">  238</span>    }</div>
+<div class="line"><span class="lineno">  239</span>    <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  240</span>    {</div>
+<div class="line"><span class="lineno">  241</span>    }</div>
+<div class="line"><span class="lineno">  242</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_aabd05a96502a6e23a5edcac8da44a430"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aabd05a96502a6e23a5edcac8da44a430">nexilis::server::ClientStorage::remove</a></div><div class="ttdeci">static bool remove(uint64_t id)</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00148">client_storage.cc:148</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_ab485886b13f88d861cf50ad148391fb5"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">nexilis::server::RoomStorage::getRoomById</a></div><div class="ttdeci">static std::shared_ptr&lt; Room &gt; getRoomById(uint64_t id)</div><div class="ttdef"><b>Definition</b> <a href="../../df/d00/room__storage_8cc_source.html#l00116">room_storage.cc:116</a></div></div>
 <div class="ttc" id="anamespacenexilis_html_a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">nexilis::CommandType::room</a></div><div class="ttdeci">@ room</div></div>
 <div class="ttc" id="astructnexilis_1_1server_1_1ServerImpl_html_a72dfb4f3c457e4d857a91d0587daea58"><div class="ttname"><a href="../../dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a72dfb4f3c457e4d857a91d0587daea58">nexilis::server::ServerImpl::room_management_leave</a></div><div class="ttdeci">static CommandResult room_management_leave(const DefaultArgs &amp;args)</div><div class="ttdef"><b>Definition</b> <a href="../../d5/d48/leave_8cc_source.html#l00025">leave.cc:25</a></div></div>
@@ -1869,17 +1887,17 @@ Here is the caller graph for this function:</div>
 
 <p>Move assignment operator. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00053">53</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   54</span>{</div>
-<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
-<div class="line"><span class="lineno">   56</span>    {</div>
-<div class="line"><span class="lineno">   57</span>        m_messageHandler = std::move(other.m_messageHandler);</div>
-<div class="line"><span class="lineno">   58</span>        m_command = std::move(other.m_command);</div>
-<div class="line"><span class="lineno">   59</span>        m_activeConnections = std::move(other.m_activeConnections.load());</div>
-<div class="line"><span class="lineno">   60</span>        m_lastDatagramSweep = other.m_lastDatagramSweep;</div>
-<div class="line"><span class="lineno">   61</span>    }</div>
-<div class="line"><span class="lineno">   62</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><span class="lineno">   63</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00057">57</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>{</div>
+<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
+<div class="line"><span class="lineno">   60</span>    {</div>
+<div class="line"><span class="lineno">   61</span>        m_messageHandler = std::move(other.m_messageHandler);</div>
+<div class="line"><span class="lineno">   62</span>        m_command = std::move(other.m_command);</div>
+<div class="line"><span class="lineno">   63</span>        m_activeConnections = std::move(other.m_activeConnections.load());</div>
+<div class="line"><span class="lineno">   64</span>        m_lastDatagramSweep = other.m_lastDatagramSweep;</div>
+<div class="line"><span class="lineno">   65</span>    }</div>
+<div class="line"><span class="lineno">   66</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">   67</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1919,10 +1937,10 @@ Here is the caller graph for this function:</div>
 
 <p>Register a stream connection after a message identifies its user. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00065">65</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>{</div>
-<div class="line"><span class="lineno">   67</span>    user.registerStreamTransport(transport);</div>
-<div class="line"><span class="lineno">   68</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00069">69</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   70</span>{</div>
+<div class="line"><span class="lineno">   71</span>    user.registerStreamTransport(transport);</div>
+<div class="line"><span class="lineno">   72</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1978,17 +1996,17 @@ Here is the call graph for this function:</div>
 
 <p>Finish one stream connection, removing the user when nothing remains. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00075">75</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
-<div class="line"><span class="lineno">   78</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endStreamTransport(transport);</div>
-<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
-<div class="line"><span class="lineno">   80</span>    {</div>
-<div class="line"><span class="lineno">   81</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
-<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   83</span>    }</div>
-<div class="line"><span class="lineno">   84</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
-<div class="line"><span class="lineno">   85</span>        user.clearSendCallback(transport);</div>
-<div class="line"><span class="lineno">   86</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00079">79</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   81</span>{</div>
+<div class="line"><span class="lineno">   82</span>    <span class="keyword">const</span> <span class="keyword">auto</span> status = user.endStreamTransport(transport);</div>
+<div class="line"><span class="lineno">   83</span>    <span class="keywordflow">if</span> (!status.anyActive)</div>
+<div class="line"><span class="lineno">   84</span>    {</div>
+<div class="line"><span class="lineno">   85</span>        <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ab254c9ce12f43951410492942d854d7b">leaveAndRemoveUser</a>(user, protocol);</div>
+<div class="line"><span class="lineno">   86</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   87</span>    }</div>
+<div class="line"><span class="lineno">   88</span>    <span class="keywordflow">if</span> (!status.transportActive)</div>
+<div class="line"><span class="lineno">   89</span>        user.clearSendCallback(transport);</div>
+<div class="line"><span class="lineno">   90</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2123,10 +2141,10 @@ Here is the call graph for this function:</div>
 
 <p>Record datagram activity and activate that transport for the user. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00070">70</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   71</span>{</div>
-<div class="line"><span class="lineno">   72</span>    user.touchDatagramTransport(transport, std::chrono::steady_clock::now());</div>
-<div class="line"><span class="lineno">   73</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html#l00074">74</a> of file <a class="el" href="../../dd/dfa/server__protocol_8cc_source.html">server_protocol.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   75</span>{</div>
+<div class="line"><span class="lineno">   76</span>    user.touchDatagramTransport(transport, std::chrono::steady_clock::now());</div>
+<div class="line"><span class="lineno">   77</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">

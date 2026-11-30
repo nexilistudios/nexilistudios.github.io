@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -113,6 +113,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a6b99a0a749fa94f3696e631d82c56d14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a123805478eff7e0d09e095922be178de" id="r_a123805478eff7e0d09e095922be178de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">setMode</a> (AuthenticationMode mode)</td></tr>
 <tr class="separator:a123805478eff7e0d09e095922be178de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a250046a8b1645fe4a2b1703dd18cf519" id="r_a250046a8b1645fe4a2b1703dd18cf519"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a250046a8b1645fe4a2b1703dd18cf519">lockMode</a> ()</td></tr>
+<tr class="separator:a250046a8b1645fe4a2b1703dd18cf519"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a0a24bf9234cd3424016bd8ea9fd40e" id="r_a8a0a24bf9234cd3424016bd8ea9fd40e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8a0a24bf9234cd3424016bd8ea9fd40e">isModeLocked</a> () const</td></tr>
+<tr class="separator:a8a0a24bf9234cd3424016bd8ea9fd40e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a224803f2acfd5f3b94cba96ec7de4aef" id="r_a224803f2acfd5f3b94cba96ec7de4aef"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">getPassword</a> () const</td></tr>
 <tr class="separator:a224803f2acfd5f3b94cba96ec7de4aef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8163d62db05ab246309990462de8e896" id="r_a8163d62db05ab246309990462de8e896"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a> (const std::string &amp;password)</td></tr>
@@ -124,7 +128,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00030">30</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00031">31</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a96de7c9925ac9342059942ba7190ecd7" name="a96de7c9925ac9342059942ba7190ecd7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a96de7c9925ac9342059942ba7190ecd7">&#9670;&#160;</a></span>AuthConfig() <span class="overload">[1/4]</span></h2>
@@ -169,9 +173,10 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00022">22</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   23</span>    : m_mode(std::move(other.m_mode)),</div>
-<div class="line"><span class="lineno">   24</span>      m_password(std::move(other.m_password))</div>
-<div class="line"><span class="lineno">   25</span>{</div>
-<div class="line"><span class="lineno">   26</span>}</div>
+<div class="line"><span class="lineno">   24</span>      m_modeLocked(other.m_modeLocked),</div>
+<div class="line"><span class="lineno">   25</span>      m_password(std::move(other.m_password))</div>
+<div class="line"><span class="lineno">   26</span>{</div>
+<div class="line"><span class="lineno">   27</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -191,11 +196,12 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00038">38</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   39</span>    : m_mode(other.m_mode),</div>
-<div class="line"><span class="lineno">   40</span>      m_password(other.m_password)</div>
-<div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00040">40</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>    : m_mode(other.m_mode),</div>
+<div class="line"><span class="lineno">   42</span>      m_modeLocked(other.m_modeLocked),</div>
+<div class="line"><span class="lineno">   43</span>      m_password(other.m_password)</div>
+<div class="line"><span class="lineno">   44</span>{</div>
+<div class="line"><span class="lineno">   45</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -233,11 +239,11 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00039">39</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   40</span>        : m_mode(mode),</div>
-<div class="line"><span class="lineno">   41</span>          m_password(std::move(password))</div>
-<div class="line"><span class="lineno">   42</span>    {</div>
-<div class="line"><span class="lineno">   43</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00040">40</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>        : m_mode(mode),</div>
+<div class="line"><span class="lineno">   42</span>          m_password(std::move(password))</div>
+<div class="line"><span class="lineno">   43</span>    {</div>
+<div class="line"><span class="lineno">   44</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -265,20 +271,22 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00045">45</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   46</span>    {</div>
-<div class="line"><span class="lineno">   47</span>        <span class="keywordflow">return</span> m_mode;</div>
-<div class="line"><span class="lineno">   48</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00046">46</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>    {</div>
+<div class="line"><span class="lineno">   48</span>        <span class="keywordflow">return</span> m_mode;</div>
+<div class="line"><span class="lineno">   49</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d0/db6/classnexilis_1_1AuthConfig_a6b99a0a749fa94f3696e631d82c56d14_icgraph.png" border="0" usemap="#ad0/db6/classnexilis_1_1AuthConfig_a6b99a0a749fa94f3696e631d82c56d14_icgraph" alt=""/></div>
 <map name="ad0/db6/classnexilis_1_1AuthConfig_a6b99a0a749fa94f3696e631d82c56d14_icgraph" id="ad0/db6/classnexilis_1_1AuthConfig_a6b99a0a749fa94f3696e631d82c56d14_icgraph">
-<area shape="rect" title=" " alt="" coords="1123,101,1267,141"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="899,101,1075,141"/>
-<area shape="poly" title=" " alt="" coords="1109,124,1075,124,1075,119,1109,119"/>
+<area shape="rect" title=" " alt="" coords="1164,133,1308,173"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a2a87723072c74d97c65302ddbed6d478" title=" " alt="" coords="919,101,1095,141"/>
+<area shape="poly" title=" " alt="" coords="1150,144,1095,136,1096,131,1151,139"/>
+<area shape="rect" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#af3c78251fef035465c2b71962bad2c57" title=" " alt="" coords="899,165,1116,205"/>
+<area shape="poly" title=" " alt="" coords="1151,168,1117,173,1116,167,1150,163"/>
 <area shape="rect" href="../../da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="643,101,851,141"/>
-<area shape="poly" title=" " alt="" coords="885,124,851,124,851,119,885,119"/>
+<area shape="poly" title=" " alt="" coords="905,124,851,124,851,119,905,119"/>
 <area shape="rect" href="../../d8/d6b/classnexilis_1_1client_1_1af__inet_1_1TCPClient.html#a3344f385a6c0a606ef330f39b7a44fbf" title="NXProtocol::start() implementation." alt="" coords="429,5,591,45"/>
 <area shape="poly" title=" " alt="" coords="686,98,594,60,563,48,565,43,596,55,688,94"/>
 <area shape="rect" href="../../dd/d79/classnexilis_1_1client_1_1af__inet_1_1UDPClient.html#aaf3c724b4e74a0ddb26ede0c8453632c" title="NXProtocol::start() implementation." alt="" coords="427,69,593,109"/>
@@ -327,10 +335,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00055">55</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   56</span>    {</div>
-<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">return</span> m_password;</div>
-<div class="line"><span class="lineno">   58</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00072">72</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>    {</div>
+<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">return</span> m_password;</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -397,10 +405,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00070">70</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   71</span>    {</div>
-<div class="line"><span class="lineno">   72</span>        <span class="keywordflow">return</span> !m_password.empty();</div>
-<div class="line"><span class="lineno">   73</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00087">87</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   88</span>    {</div>
+<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">return</span> !m_password.empty();</div>
+<div class="line"><span class="lineno">   90</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -412,6 +420,36 @@ Here is the caller graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a8a0a24bf9234cd3424016bd8ea9fd40e" name="a8a0a24bf9234cd3424016bd8ea9fd40e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a0a24bf9234cd3424016bd8ea9fd40e">&#9670;&#160;</a></span>isModeLocked()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool nexilis::AuthConfig::isModeLocked </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00067">67</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>    {</div>
+<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span> m_modeLocked;</div>
+<div class="line"><span class="lineno">   70</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="aeb0f227d0880bc62191e943869a80358" name="aeb0f227d0880bc62191e943869a80358"></a>
@@ -438,10 +476,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00065">65</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>    {</div>
-<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a64405d1c0bd549b08621f4c4787e2482">Util::constantTimeEquals</a>(m_password, password);</div>
-<div class="line"><span class="lineno">   68</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00082">82</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>    {</div>
+<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a64405d1c0bd549b08621f4c4787e2482">Util::constantTimeEquals</a>(m_password, password);</div>
+<div class="line"><span class="lineno">   85</span>    }</div>
 <div class="ttc" id="aclassnexilis_1_1Util_html_a64405d1c0bd549b08621f4c4787e2482"><div class="ttname"><a href="../../dd/de4/classnexilis_1_1Util.html#a64405d1c0bd549b08621f4c4787e2482">nexilis::Util::constantTimeEquals</a></div><div class="ttdeci">static bool constantTimeEquals(const std::string &amp;expected, const std::string &amp;given)</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00073">util.cc:73</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -466,6 +504,47 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a250046a8b1645fe4a2b1703dd18cf519" name="a250046a8b1645fe4a2b1703dd18cf519"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a250046a8b1645fe4a2b1703dd18cf519">&#9670;&#160;</a></span>lockMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::AuthConfig::lockMode </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Freeze the authentication mode. A live server latches its copied configuration so the mode cannot change while it is running. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00063">63</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   64</span>    {</div>
+<div class="line"><span class="lineno">   65</span>        m_modeLocked = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   66</span>    }</div>
+</div><!-- fragment --><div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d0/db6/classnexilis_1_1AuthConfig_a250046a8b1645fe4a2b1703dd18cf519_icgraph.png" border="0" usemap="#ad0/db6/classnexilis_1_1AuthConfig_a250046a8b1645fe4a2b1703dd18cf519_icgraph" alt=""/></div>
+<map name="ad0/db6/classnexilis_1_1AuthConfig_a250046a8b1645fe4a2b1703dd18cf519_icgraph" id="ad0/db6/classnexilis_1_1AuthConfig_a250046a8b1645fe4a2b1703dd18cf519_icgraph">
+<area shape="rect" title=" " alt="" coords="243,5,387,45"/>
+<area shape="rect" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a37259e4a54b89cffee4978da72daf612" title=" " alt="" coords="5,5,195,45"/>
+<area shape="poly" title=" " alt="" coords="229,28,195,28,195,23,229,23"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="ada5216f9c70b6a729fc7d884c88f58b3" name="ada5216f9c70b6a729fc7d884c88f58b3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ada5216f9c70b6a729fc7d884c88f58b3">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
 
@@ -482,15 +561,16 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00028">28</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   29</span>{</div>
-<div class="line"><span class="lineno">   30</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
-<div class="line"><span class="lineno">   31</span>    {</div>
-<div class="line"><span class="lineno">   32</span>        m_mode = std::move(other.m_mode);</div>
-<div class="line"><span class="lineno">   33</span>        m_password = std::move(other.m_password);</div>
-<div class="line"><span class="lineno">   34</span>    }</div>
-<div class="line"><span class="lineno">   35</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><span class="lineno">   36</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00029">29</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   30</span>{</div>
+<div class="line"><span class="lineno">   31</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
+<div class="line"><span class="lineno">   32</span>    {</div>
+<div class="line"><span class="lineno">   33</span>        m_mode = std::move(other.m_mode);</div>
+<div class="line"><span class="lineno">   34</span>        m_modeLocked = other.m_modeLocked;</div>
+<div class="line"><span class="lineno">   35</span>        m_password = std::move(other.m_password);</div>
+<div class="line"><span class="lineno">   36</span>    }</div>
+<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">   38</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -510,15 +590,16 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00044">44</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
-<div class="line"><span class="lineno">   46</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
-<div class="line"><span class="lineno">   47</span>    {</div>
-<div class="line"><span class="lineno">   48</span>        m_mode = other.m_mode;</div>
-<div class="line"><span class="lineno">   49</span>        m_password = other.m_password;</div>
-<div class="line"><span class="lineno">   50</span>    }</div>
-<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
-<div class="line"><span class="lineno">   52</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00047">47</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>{</div>
+<div class="line"><span class="lineno">   49</span>    <span class="keywordflow">if</span> (<span class="keyword">this</span> != &amp;other)</div>
+<div class="line"><span class="lineno">   50</span>    {</div>
+<div class="line"><span class="lineno">   51</span>        m_mode = other.m_mode;</div>
+<div class="line"><span class="lineno">   52</span>        m_modeLocked = other.m_modeLocked;</div>
+<div class="line"><span class="lineno">   53</span>        m_password = other.m_password;</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
+<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">   56</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -546,17 +627,35 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00050">50</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   51</span>    {</div>
-<div class="line"><span class="lineno">   52</span>        m_mode = mode;</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00051">51</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>    {</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (m_modeLocked)</div>
+<div class="line"><span class="lineno">   54</span>        {</div>
+<div class="line"><span class="lineno">   55</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Authentication mode is locked; refusing to change it after server startup&quot;</span>);</div>
+<div class="line"><span class="lineno">   56</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   57</span>        }</div>
+<div class="line"><span class="lineno">   58</span>        m_mode = mode;</div>
+<div class="line"><span class="lineno">   59</span>    }</div>
+<div class="ttc" id="aclassnexilis_1_1Log_html_a191e4c013bad219e746e8e56682d65e1"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">nexilis::Log::warning</a></div><div class="ttdeci">static void warning(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00117">log.hh:117</a></div></div>
 </div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_cgraph.png" border="0" usemap="#ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_cgraph" alt=""/></div>
+<map name="ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_cgraph" id="ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,149,45"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1" title=" " alt="" coords="197,13,353,38"/>
+<area shape="poly" title=" " alt="" coords="150,23,183,23,183,28,150,28"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#a68409cb1a072641188aa5b1053c81fbc" title="Send warning message." alt="" coords="401,5,568,45"/>
+<area shape="poly" title=" " alt="" coords="354,23,388,23,388,28,354,28"/>
+</map>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_icgraph.png" border="0" usemap="#ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_icgraph" alt=""/></div>
 <map name="ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_icgraph" id="ad0/db6/classnexilis_1_1AuthConfig_a123805478eff7e0d09e095922be178de_icgraph">
 <area shape="rect" title=" " alt="" coords="249,5,393,45"/>
-<area shape="rect" href="../../d2/dbe/namespacenexilis_1_1client.html#aa217a0068a974a924b97b50195ceca4a" title=" " alt="" coords="5,5,201,45"/>
+<area shape="rect" href="../../d2/dbe/namespacenexilis_1_1client.html#a5adcc8ac75e0d1c14cc0fac6a0b6f0cc" title=" " alt="" coords="5,5,201,45"/>
 <area shape="poly" title=" " alt="" coords="235,28,201,28,201,23,235,23"/>
 </map>
 </div>
@@ -587,17 +686,17 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00060">60</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   61</span>    {</div>
-<div class="line"><span class="lineno">   62</span>        m_password = password;</div>
-<div class="line"><span class="lineno">   63</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00077">77</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
+<div class="line"><span class="lineno">   79</span>        m_password = password;</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d0/db6/classnexilis_1_1AuthConfig_a8163d62db05ab246309990462de8e896_icgraph.png" border="0" usemap="#ad0/db6/classnexilis_1_1AuthConfig_a8163d62db05ab246309990462de8e896_icgraph" alt=""/></div>
 <map name="ad0/db6/classnexilis_1_1AuthConfig_a8163d62db05ab246309990462de8e896_icgraph" id="ad0/db6/classnexilis_1_1AuthConfig_a8163d62db05ab246309990462de8e896_icgraph">
 <area shape="rect" title=" " alt="" coords="259,37,403,77"/>
-<area shape="rect" href="../../d2/dbe/namespacenexilis_1_1client.html#aa217a0068a974a924b97b50195ceca4a" title=" " alt="" coords="10,5,206,45"/>
+<area shape="rect" href="../../d2/dbe/namespacenexilis_1_1client.html#a5adcc8ac75e0d1c14cc0fac6a0b6f0cc" title=" " alt="" coords="10,5,206,45"/>
 <area shape="poly" title=" " alt="" coords="245,48,206,42,206,37,245,42"/>
 <area shape="rect" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a4640118997b2c36190b915e7e1aa0aa4" title=" " alt="" coords="5,69,211,109"/>
 <area shape="poly" title=" " alt="" coords="245,72,211,77,210,72,245,67"/>

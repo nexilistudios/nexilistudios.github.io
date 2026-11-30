@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -531,23 +531,24 @@ $(document).ready(function() { init_codefold(1); });
 <div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span>    <span class="keyword">auto</span> messages = client_api-&gt;api-&gt;getChatSnapshot(client_api-&gt;api-&gt;clientRoomId());</div>
 <div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = chat_since; i &lt; messages.size(); ++i)</div>
 <div class="line"><a id="l00388" name="l00388"></a><span class="lineno">  388</span>        chat.emplace_back(boost::json::object{{<span class="stringliteral">&quot;sender&quot;</span>, std::to_string(messages[i].sender_id)},</div>
-<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span>                                              {<span class="stringliteral">&quot;message&quot;</span>, messages[i].message}});</div>
-<div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>    root[<span class="stringliteral">&quot;chat&quot;</span>] = std::move(chat);</div>
-<div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span>    root[<span class="stringliteral">&quot;chatTotal&quot;</span>] = messages.size();</div>
-<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>    <span class="keyword">auto</span> serialized = boost::json::serialize(root);</div>
-<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>    <span class="keywordtype">char</span>* result = <span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(std::malloc(serialized.size() + 1));</div>
-<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>    std::memcpy(result, serialized.c_str(), serialized.size() + 1);</div>
-<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    <span class="keywordflow">return</span> result;</div>
-<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>}</div>
+<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span>                                              {<span class="stringliteral">&quot;message&quot;</span>, messages[i].message},</div>
+<div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>                                              {<span class="stringliteral">&quot;replayed&quot;</span>, messages[i].replayed}});</div>
+<div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span>    root[<span class="stringliteral">&quot;chat&quot;</span>] = std::move(chat);</div>
+<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>    root[<span class="stringliteral">&quot;chatTotal&quot;</span>] = messages.size();</div>
+<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>    <span class="keyword">auto</span> serialized = boost::json::serialize(root);</div>
+<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordtype">char</span>* result = <span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span>*<span class="keyword">&gt;</span>(std::malloc(serialized.size() + 1));</div>
+<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    std::memcpy(result, serialized.c_str(), serialized.size() + 1);</div>
+<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>}</div>
 </div>
-<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span> </div>
-<div class="foldopen" id="foldopen00400" data-start="{" data-end="}">
-<div class="line"><a id="l00400" name="l00400"></a><span class="lineno"><a class="line" href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">  400</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">nexilis_client_api_free_events</a>(<span class="keywordtype">char</span>* events)</div>
-<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>{</div>
-<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>    std::free(events);</div>
-<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>}</div>
+<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span> </div>
+<div class="foldopen" id="foldopen00401" data-start="{" data-end="}">
+<div class="line"><a id="l00401" name="l00401"></a><span class="lineno"><a class="line" href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">  401</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">nexilis_client_api_free_events</a>(<span class="keywordtype">char</span>* events)</div>
+<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>{</div>
+<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>    std::free(events);</div>
+<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>}</div>
 </div>
 <div class="ttc" id="aclient__api__c_8cc_html_a024eedbaa32a70e1ec74f6fa7f2c057d"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a024eedbaa32a70e1ec74f6fa7f2c057d">nexilis_client_api_get_unix_stream_path</a></div><div class="ttdeci">const char * nexilis_client_api_get_unix_stream_path(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00261">client_api_c.cc:261</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a0c429809f22898c880c677212d3fef5a"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a0c429809f22898c880c677212d3fef5a">getCString</a></div><div class="ttdeci">const char * getCString(const std::string &amp;str)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00188">client_api_c.cc:188</a></div></div>
@@ -560,7 +561,7 @@ $(document).ready(function() { init_codefold(1); });
 <div class="ttc" id="aclient__api__c_8cc_html_a464ec907b339ea93ad89e707df5dae69"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a464ec907b339ea93ad89e707df5dae69">nexilis_client_api_is_unix_dgram_ready</a></div><div class="ttdeci">bool nexilis_client_api_is_unix_dgram_ready(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00089">client_api_c.cc:89</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a544cf829c14b5e3a12318709302bd8e6"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a544cf829c14b5e3a12318709302bd8e6">nexilis_client_api_get_unix_dgram_path</a></div><div class="ttdeci">const char * nexilis_client_api_get_unix_dgram_path(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00252">client_api_c.cc:252</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a54c9f2a1f9ad7b39dfc475a5f2549316"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a54c9f2a1f9ad7b39dfc475a5f2549316">nexilis_client_api_get_boost_udp_server_address</a></div><div class="ttdeci">const char * nexilis_client_api_get_boost_udp_server_address(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00243">client_api_c.cc:243</a></div></div>
-<div class="ttc" id="aclient__api__c_8cc_html_a5c50c931b8f0e7911ea07bc3e9c190a1"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">nexilis_client_api_free_events</a></div><div class="ttdeci">void nexilis_client_api_free_events(char *events)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00400">client_api_c.cc:400</a></div></div>
+<div class="ttc" id="aclient__api__c_8cc_html_a5c50c931b8f0e7911ea07bc3e9c190a1"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a5c50c931b8f0e7911ea07bc3e9c190a1">nexilis_client_api_free_events</a></div><div class="ttdeci">void nexilis_client_api_free_events(char *events)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00401">client_api_c.cc:401</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a6dbe227e78d0b81ae7f6cf40b3a79dc9"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a6dbe227e78d0b81ae7f6cf40b3a79dc9">nexilis_client_api_is_initialized</a></div><div class="ttdeci">bool nexilis_client_api_is_initialized(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00109">client_api_c.cc:109</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a7d7aebdb0e40f745ce4fd081056eaee2"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a7d7aebdb0e40f745ce4fd081056eaee2">nexilis_client_api_get_inet_udp_server_address</a></div><div class="ttdeci">const char * nexilis_client_api_get_inet_udp_server_address(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00216">client_api_c.cc:216</a></div></div>
 <div class="ttc" id="aclient__api__c_8cc_html_a819dc3e86a50cbefc7a736253342a3b5"><div class="ttname"><a href="../../d0/d6e/client__api__c_8cc.html#a819dc3e86a50cbefc7a736253342a3b5">nexilis_client_api_is_unix_stream_ready</a></div><div class="ttdeci">bool nexilis_client_api_is_unix_stream_ready(const nexilis_ClientAPI *client_api)</div><div class="ttdef"><b>Definition</b> <a href="../../d0/d6e/client__api__c_8cc_source.html#l00099">client_api_c.cc:99</a></div></div>

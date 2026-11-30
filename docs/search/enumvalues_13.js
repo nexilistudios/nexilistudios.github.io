@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['warning_0',['Warning',['../db/d61/namespacenexilis_1_1logger.html#a33a82661cf21f69c5b2aa5b1dee51615a0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'nexilis::logger']]]
+  ['vector2_0',['vector2',['../d8/d34/namespacenexilis.html#ad9c368e8f7dbb58bcb1bd92d334a462daeb3f1a1a9759a47fe2f7da2986ec9a4e',1,'nexilis']]],
+  ['vector3_1',['vector3',['../d8/d34/namespacenexilis.html#ad9c368e8f7dbb58bcb1bd92d334a462dad03a4f8dc20d9980b6603045c5bfe516',1,'nexilis']]]
 ];

@@ -1,7 +1,7 @@
-<map id="nexilis::server::RoomLimits::getMaxUsernameLength" name="nexilis::server::RoomLimits::getMaxUsernameLength">
-<area shape="rect" id="Node000001" title=" " alt="" coords="721,37,921,77"/>
+<map id="nexilis::server::User::getAccountId" name="nexilis::server::User::getAccountId">
+<area shape="rect" id="Node000001" title="Stable application&#45;validated account identity; empty for legacy users." alt="" coords="721,37,873,77"/>
 <area shape="rect" id="Node000002" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a2b966ab982b96ce50f2cabb471bd7b56" title=" " alt="" coords="480,37,673,77"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="708,60,673,60,673,55,708,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="708,60,674,60,674,55,708,55"/>
 <area shape="rect" id="Node000003" href="$da/d15/classnexilis_1_1server_1_1Command.html#a205831cf4657d0a80391beba1cfd953d" title=" " alt="" coords="243,37,432,77"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="466,60,432,60,432,55,466,55"/>
 <area shape="rect" id="Node000004" href="$da/d15/classnexilis_1_1server_1_1Command.html#a523ea35f6efde10413e9718e50a96e70" title=" " alt="" coords="5,5,195,45"/>

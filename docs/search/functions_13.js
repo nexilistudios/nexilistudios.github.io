@@ -15,5 +15,6 @@ var searchData=
   ['tryaddobject_12',['tryaddobject',['../d1/d01/classnexilis_1_1server_1_1Room.html#a1adeb97790b3426f0328058055ae1309',1,'nexilis::server::Room::tryAddObject(Object2D &amp;&amp;object, std::size_t maximum)'],['../d1/d01/classnexilis_1_1server_1_1Room.html#a26663a68c0d3345f979ca390d8a7984a',1,'nexilis::server::Room::tryAddObject(Object3D &amp;&amp;object, std::size_t maximum)']]],
   ['tryjoinroom_13',['tryJoinRoom',['../d1/d01/classnexilis_1_1server_1_1Room.html#aae8532fc62283072d2ea4afb3b4bf6ae',1,'nexilis::server::Room']]],
   ['tryparse_14',['tryParse',['../d8/d34/namespacenexilis.html#a9cd7a09e432875fce7e663c03dd25248',1,'nexilis']]],
-  ['typetostring_15',['typeToString',['../d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480',1,'nexilis::NXProtocol']]]
+  ['tryselectteam_15',['trySelectTeam',['../d1/d01/classnexilis_1_1server_1_1Room.html#a239fc24268d7f9391308a81c5bb8df4f',1,'nexilis::server::Room']]],
+  ['typetostring_16',['typeToString',['../d5/da4/classnexilis_1_1NXProtocol.html#a0359edd948a8adfcf565c6e57da29480',1,'nexilis::NXProtocol']]]
 ];

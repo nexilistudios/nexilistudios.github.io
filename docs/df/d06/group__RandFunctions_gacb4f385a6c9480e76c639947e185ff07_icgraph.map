@@ -1,30 +1,52 @@
 <map id="nexilis::Util::getRandomUint64" name="nexilis::Util::getRandomUint64">
-<area shape="rect" id="Node000001" title=" " alt="" coords="751,215,929,255"/>
-<area shape="rect" id="Node000002" href="$df/d29/room__data__c_8cc.html#ac2b2122fe09dc0e28ec3c0a04ec1d7ed" title=" " alt="" coords="496,5,687,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="822,204,803,166,776,123,742,81,701,46,676,33,679,28,704,41,746,77,781,120,808,164,827,201"/>
-<area shape="rect" id="Node000003" href="$d6/db8/classnexilis_1_1server_1_1MessageHandler.html#a5f33dc0df903c132243ed14c13cf8826" title=" " alt="" coords="501,55,681,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="812,206,764,156,734,131,701,110,676,98,678,93,704,105,737,127,767,153,816,203"/>
-<area shape="rect" id="Node000004" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a6815bcee9409ea91a5ec13a9b5481688" title=" " alt="" coords="495,119,688,159"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="787,212,702,174,667,162,669,157,704,169,789,207"/>
-<area shape="rect" id="Node000008" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a5407146c6b1fa7b968f9e1963fa37f7c" title=" " alt="" coords="488,183,695,223"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="737,225,694,219,695,214,738,219"/>
-<area shape="rect" id="Node000009" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a7702a108e1318abd0fb19b32529b4bb8" title=" " alt="" coords="495,247,688,287"/>
-<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="737,251,688,258,688,252,737,246"/>
-<area shape="rect" id="Node000010" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a97175caef23eb9fad365629c3d78e107" title=" " alt="" coords="480,311,703,351"/>
-<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="789,264,704,302,669,314,667,309,702,297,787,259"/>
-<area shape="rect" id="Node000011" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a179b17009debe269a88815c62704617d" title=" " alt="" coords="495,375,688,415"/>
-<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="816,268,767,318,737,344,704,366,678,378,676,373,701,361,734,339,764,314,812,264"/>
-<area shape="rect" id="Node000012" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#abb949f0528da98933c7ed71b1b7c8913" title=" " alt="" coords="480,439,703,479"/>
-<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="827,269,807,306,780,350,745,393,704,429,683,442,680,437,701,425,741,389,775,346,802,304,822,267"/>
-<area shape="rect" id="Node000005" href="$da/d15/classnexilis_1_1server_1_1Command.html#a205831cf4657d0a80391beba1cfd953d" title=" " alt="" coords="243,279,432,319"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="495,167,481,174,444,198,410,227,358,281,354,277,406,223,441,194,479,169,492,162"/>
-<area shape="rect" id="Node000006" href="$da/d15/classnexilis_1_1server_1_1Command.html#a523ea35f6efde10413e9718e50a96e70" title=" " alt="" coords="5,247,195,287"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="229,287,194,283,195,277,230,282"/>
-<area shape="rect" id="Node000007" href="$d2/ddb/classnexilis_1_1CommandSpec.html#aef29f82a5d0156d94bc168e0ee7fdeb0" title="Shorthand for server&#45;side command dispatch." alt="" coords="15,311,185,351"/>
-<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="230,317,186,322,185,317,229,311"/>
-<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="503,230,481,238,380,282,378,277,479,233,502,225"/>
-<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="481,284,433,290,432,285,481,279"/>
-<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="466,318,432,314,433,309,467,313"/>
-<area shape="poly" id="edge14_Node000011_Node000005" title=" " alt="" coords="502,374,479,366,378,322,380,317,481,361,503,369"/>
-<area shape="poly" id="edge16_Node000012_Node000005" title=" " alt="" coords="492,436,479,430,441,404,406,375,354,322,358,318,410,371,444,400,481,425,495,432"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="940,247,1119,287"/>
+<area shape="rect" id="Node000002" href="$df/d29/room__data__c_8cc.html#ac2b2122fe09dc0e28ec3c0a04ec1d7ed" title=" " alt="" coords="685,5,876,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1015,235,997,192,971,140,935,88,914,65,891,46,867,33,870,28,893,41,918,62,940,85,976,137,1002,189,1020,233"/>
+<area shape="rect" id="Node000003" href="$d6/db8/classnexilis_1_1server_1_1MessageHandler.html#a5f33dc0df903c132243ed14c13cf8826" title=" " alt="" coords="691,55,871,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1007,237,959,172,927,138,891,110,868,98,871,93,893,105,931,134,963,169,1011,234"/>
+<area shape="rect" id="Node000004" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a6815bcee9409ea91a5ec13a9b5481688" title=" " alt="" coords="684,119,877,159"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="992,241,946,206,891,174,861,162,863,157,893,169,949,201,996,236"/>
+<area shape="rect" id="Node000008" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a5407146c6b1fa7b968f9e1963fa37f7c" title=" " alt="" coords="677,183,884,223"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="937,246,858,226,860,221,939,241"/>
+<area shape="rect" id="Node000009" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a7702a108e1318abd0fb19b32529b4bb8" title=" " alt="" coords="684,247,877,287"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="926,270,877,270,877,265,926,265"/>
+<area shape="rect" id="Node000010" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a97175caef23eb9fad365629c3d78e107" title=" " alt="" coords="669,311,892,351"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="939,293,860,314,858,309,937,288"/>
+<area shape="rect" id="Node000011" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a179b17009debe269a88815c62704617d" title=" " alt="" coords="684,375,877,415"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="996,298,949,333,893,366,863,378,861,373,891,361,946,329,992,294"/>
+<area shape="rect" id="Node000012" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#abb949f0528da98933c7ed71b1b7c8913" title=" " alt="" coords="669,439,892,479"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="1011,301,963,366,931,400,893,430,871,442,868,437,891,425,927,396,959,363,1007,298"/>
+<area shape="rect" id="Node000013" href="$da/d2e/classnexilis_1_1client_1_1ClientProtocol.html#a179d25c69c4a8ece4a2b75c81b3fb6d8" title=" " alt="" coords="677,503,885,543"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="1019,301,1001,345,975,397,939,449,894,493,874,506,871,501,890,489,935,445,970,394,997,342,1014,299"/>
+<area shape="rect" id="Node000005" href="$da/d15/classnexilis_1_1server_1_1Command.html#a205831cf4657d0a80391beba1cfd953d" title=" " alt="" coords="432,279,621,319"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="684,167,671,174,633,198,599,227,547,281,543,277,595,223,630,194,668,169,682,162"/>
+<area shape="rect" id="Node000006" href="$da/d15/classnexilis_1_1server_1_1Command.html#a523ea35f6efde10413e9718e50a96e70" title=" " alt="" coords="195,247,384,287"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="418,287,384,283,385,277,419,282"/>
+<area shape="rect" id="Node000007" href="$d2/ddb/classnexilis_1_1CommandSpec.html#aef29f82a5d0156d94bc168e0ee7fdeb0" title="Shorthand for server&#45;side command dispatch." alt="" coords="204,311,375,351"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="419,317,375,322,375,317,418,311"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="693,230,670,238,569,282,567,277,668,233,691,225"/>
+<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="671,284,622,290,621,285,670,279"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="655,318,621,314,622,309,656,313"/>
+<area shape="poly" id="edge14_Node000011_Node000005" title=" " alt="" coords="691,374,668,366,567,322,569,317,670,361,693,369"/>
+<area shape="poly" id="edge16_Node000012_Node000005" title=" " alt="" coords="682,436,668,430,630,404,595,375,543,322,547,318,599,371,633,400,671,425,684,432"/>
+<area shape="rect" id="Node000014" href="$d8/d6b/classnexilis_1_1client_1_1af__inet_1_1TCPClient.html#a3344f385a6c0a606ef330f39b7a44fbf" title="NXProtocol::start() implementation." alt="" coords="445,407,608,447"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="686,501,668,494,644,478,620,462,593,450,595,445,623,457,647,473,671,489,688,496"/>
+<area shape="rect" id="Node000015" href="$dd/d79/classnexilis_1_1client_1_1af__inet_1_1UDPClient.html#aaf3c724b4e74a0ddb26ede0c8453632c" title="NXProtocol::start() implementation." alt="" coords="443,471,610,511"/>
+<area shape="poly" id="edge19_Node000013_Node000015" title=" " alt="" coords="662,511,610,504,610,499,663,506"/>
+<area shape="rect" id="Node000016" href="$d1/d21/classnexilis_1_1client_1_1nxboost_1_1TCPClient.html#aa33257eb91ceaddd1289e83aa03d7ba6" title="NXProtocol::start() implementation." alt="" coords="442,535,611,575"/>
+<area shape="poly" id="edge20_Node000013_Node000016" title=" " alt="" coords="663,541,612,547,611,542,663,535"/>
+<area shape="rect" id="Node000021" href="$db/dfd/classnexilis_1_1client_1_1nxboost_1_1UDPClient.html#a49787569066c0c36fc7ca9cf7a566640" title="NXProtocol::start() implementation." alt="" coords="442,627,611,667"/>
+<area shape="poly" id="edge25_Node000013_Node000021" title=" " alt="" coords="728,552,570,630,568,625,725,547"/>
+<area shape="rect" id="Node000017" href="$d8/df0/boost__tcp__client__c_8cc.html#aa7de3448ecaaf164b22a7fc66cbe7356" title=" " alt="" coords="200,449,379,489"/>
+<area shape="poly" id="edge21_Node000016_Node000017" title=" " alt="" coords="450,533,431,526,383,503,351,491,353,486,385,498,433,521,452,528"/>
+<area shape="rect" id="Node000018" href="$d8/df0/boost__tcp__client__c_8cc.html#a8d93315129da1c1ad300a6e4cef6cc88" title=" " alt="" coords="217,513,362,539"/>
+<area shape="poly" id="edge22_Node000016_Node000018" title=" " alt="" coords="428,546,362,538,362,532,429,541"/>
+<area shape="rect" id="Node000019" href="$dc/d34/classnexilis_1_1TCPClient.html#a7ef0f30ee01fc275ba8cdc2d1f402784" title="Start running nexilis tcp client." alt="" coords="222,563,357,603"/>
+<area shape="poly" id="edge23_Node000016_Node000019" title=" " alt="" coords="429,570,357,578,357,573,428,564"/>
+<area shape="rect" id="Node000020" href="$d8/d34/namespacenexilis.html#a96f5c6cfdccac25888b5a40ef9d32592" title=" " alt="" coords="5,571,147,596"/>
+<area shape="poly" id="edge24_Node000019_Node000020" title=" " alt="" coords="208,586,147,586,147,581,208,581"/>
+<area shape="rect" id="Node000022" href="$df/d70/boost__udp__client__c_8cc.html#a3e7df0ca76ddd0517837122790254ca9" title=" " alt="" coords="198,627,381,667"/>
+<area shape="poly" id="edge26_Node000021_Node000022" title=" " alt="" coords="428,650,381,650,381,645,428,645"/>
+<area shape="rect" id="Node000023" href="$de/d39/classnexilis_1_1UDPClient.html#abeaa8f43e6fb3249514e81a1e88b47b0" title="Start running the UDP client." alt="" coords="220,691,359,731"/>
+<area shape="poly" id="edge27_Node000021_Node000023" title=" " alt="" coords="439,674,360,695,358,690,438,668"/>
 </map>

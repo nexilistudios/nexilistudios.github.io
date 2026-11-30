@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -108,6 +108,9 @@ Collaboration diagram for nexilis::server::ServerConfig:</div>
 Public Types</h2></td></tr>
 <tr class="memitem:aa4ddb69eb93bebadc9f8e2c6e8e62193" id="r_aa4ddb69eb93bebadc9f8e2c6e8e62193"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#aa4ddb69eb93bebadc9f8e2c6e8e62193">AccountAuthenticator</a> = std::function&lt; bool(std::string_view, std::string_view)&gt;</td></tr>
 <tr class="separator:aa4ddb69eb93bebadc9f8e2c6e8e62193"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a097757ab1f248859e3bb457014db3898" id="r_a097757ab1f248859e3bb457014db3898"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">PriorityAccountPredicate</a> = std::function&lt; bool(std::string_view)&gt;</td></tr>
+<tr class="memdesc:a097757ab1f248859e3bb457014db3898"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classify an already authenticated account for reserved-slot admission.  <br /></td></tr>
+<tr class="separator:a097757ab1f248859e3bb457014db3898"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -134,6 +137,14 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a2006d9f99d271c11cee7e9ce402208ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a031e40863d738effb7adee20ab0bc5be" id="r_a031e40863d738effb7adee20ab0bc5be"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a031e40863d738effb7adee20ab0bc5be">getMaxClients</a> () const</td></tr>
 <tr class="separator:a031e40863d738effb7adee20ab0bc5be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2e8d13259f122f3da7917ef65ab56ea" id="r_ab2e8d13259f122f3da7917ef65ab56ea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#ab2e8d13259f122f3da7917ef65ab56ea">setReservedClientSlots</a> (std::size_t count)</td></tr>
+<tr class="separator:ab2e8d13259f122f3da7917ef65ab56ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdf06f8f2a3f6df82a74142c34f46eef" id="r_abdf06f8f2a3f6df82a74142c34f46eef"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#abdf06f8f2a3f6df82a74142c34f46eef">getReservedClientSlots</a> () const</td></tr>
+<tr class="separator:abdf06f8f2a3f6df82a74142c34f46eef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a7b821dc783c1ab285ead02e717558c" id="r_a0a7b821dc783c1ab285ead02e717558c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a0a7b821dc783c1ab285ead02e717558c">setPriorityAccountPredicate</a> (<a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">PriorityAccountPredicate</a> predicate)</td></tr>
+<tr class="separator:a0a7b821dc783c1ab285ead02e717558c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5df64abbbcff20f8a858f0a92a6a778b" id="r_a5df64abbbcff20f8a858f0a92a6a778b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">PriorityAccountPredicate</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a5df64abbbcff20f8a858f0a92a6a778b">getPriorityAccountPredicate</a> () const</td></tr>
+<tr class="separator:a5df64abbbcff20f8a858f0a92a6a778b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adbd5d2deb3ff19f5e7238932728a05c0" id="r_adbd5d2deb3ff19f5e7238932728a05c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#adbd5d2deb3ff19f5e7238932728a05c0">setMaxSessionsPerAddress</a> (std::size_t maximum)</td></tr>
 <tr class="separator:adbd5d2deb3ff19f5e7238932728a05c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9a357906e20c3489be68aec47a2fc4f8" id="r_a9a357906e20c3489be68aec47a2fc4f8"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a9a357906e20c3489be68aec47a2fc4f8">getMaxSessionsPerAddress</a> () const</td></tr>
@@ -212,6 +223,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a6b99a0a749fa94f3696e631d82c56d14 inherit pub_methods_classnexilis_1_1AuthConfig"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a123805478eff7e0d09e095922be178de inherit pub_methods_classnexilis_1_1AuthConfig" id="r_a123805478eff7e0d09e095922be178de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a123805478eff7e0d09e095922be178de">setMode</a> (AuthenticationMode mode)</td></tr>
 <tr class="separator:a123805478eff7e0d09e095922be178de inherit pub_methods_classnexilis_1_1AuthConfig"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a250046a8b1645fe4a2b1703dd18cf519 inherit pub_methods_classnexilis_1_1AuthConfig" id="r_a250046a8b1645fe4a2b1703dd18cf519"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a250046a8b1645fe4a2b1703dd18cf519">lockMode</a> ()</td></tr>
+<tr class="separator:a250046a8b1645fe4a2b1703dd18cf519 inherit pub_methods_classnexilis_1_1AuthConfig"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a0a24bf9234cd3424016bd8ea9fd40e inherit pub_methods_classnexilis_1_1AuthConfig" id="r_a8a0a24bf9234cd3424016bd8ea9fd40e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8a0a24bf9234cd3424016bd8ea9fd40e">isModeLocked</a> () const</td></tr>
+<tr class="separator:a8a0a24bf9234cd3424016bd8ea9fd40e inherit pub_methods_classnexilis_1_1AuthConfig"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a224803f2acfd5f3b94cba96ec7de4aef inherit pub_methods_classnexilis_1_1AuthConfig" id="r_a224803f2acfd5f3b94cba96ec7de4aef"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">getPassword</a> () const</td></tr>
 <tr class="separator:a224803f2acfd5f3b94cba96ec7de4aef inherit pub_methods_classnexilis_1_1AuthConfig"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8163d62db05ab246309990462de8e896 inherit pub_methods_classnexilis_1_1AuthConfig" id="r_a8163d62db05ab246309990462de8e896"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a> (const std::string &amp;password)</td></tr>
@@ -223,7 +238,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00034">34</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00035">35</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="aa4ddb69eb93bebadc9f8e2c6e8e62193" name="aa4ddb69eb93bebadc9f8e2c6e8e62193"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa4ddb69eb93bebadc9f8e2c6e8e62193">&#9670;&#160;</a></span>AccountAuthenticator</h2>
@@ -236,9 +251,27 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Validate a stable account ID and private credential after the shared passphrase. Configure before starting the server. When set, legacy password-only handshakes are refused. </p>
+<p>Validate a stable account ID and private credential after the shared passphrase. Required for password-protected Boost TCP and configured before starting the server. Password-only handshakes are refused. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00062">62</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00063">63</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+
+</div>
+</div>
+<a id="a097757ab1f248859e3bb457014db3898" name="a097757ab1f248859e3bb457014db3898"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a097757ab1f248859e3bb457014db3898">&#9670;&#160;</a></span>PriorityAccountPredicate</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">nexilis::server::ServerConfig::PriorityAccountPredicate</a> =  std::function&lt;bool(std::string_view)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Classify an already authenticated account for reserved-slot admission. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00106">106</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
 
 </div>
 </div>
@@ -310,11 +343,12 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00034">34</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00035">35</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   23</span>    : m_mode(std::move(other.m_mode)),</div>
-<div class="line"><span class="lineno">   24</span>      m_password(std::move(other.m_password))</div>
-<div class="line"><span class="lineno">   25</span>{</div>
-<div class="line"><span class="lineno">   26</span>}</div>
+<div class="line"><span class="lineno">   24</span>      m_modeLocked(other.m_modeLocked),</div>
+<div class="line"><span class="lineno">   25</span>      m_password(std::move(other.m_password))</div>
+<div class="line"><span class="lineno">   26</span>{</div>
+<div class="line"><span class="lineno">   27</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -352,11 +386,11 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00039">39</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   40</span>        : m_mode(mode),</div>
-<div class="line"><span class="lineno">   41</span>          m_password(std::move(password))</div>
-<div class="line"><span class="lineno">   42</span>    {</div>
-<div class="line"><span class="lineno">   43</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d2/d62/auth__config_8hh_source.html#l00040">40</a> of file <a class="el" href="../../d2/d62/auth__config_8hh_source.html">auth_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>        : m_mode(mode),</div>
+<div class="line"><span class="lineno">   42</span>          m_password(std::move(password))</div>
+<div class="line"><span class="lineno">   43</span>    {</div>
+<div class="line"><span class="lineno">   44</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -376,11 +410,12 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00036">36</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   39</span>    : m_mode(other.m_mode),</div>
-<div class="line"><span class="lineno">   40</span>      m_password(other.m_password)</div>
-<div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>}</div>
+<p class="definition">Definition at line <a class="el" href="../../d8/dda/auth__config_8cc_source.html#l00037">37</a> of file <a class="el" href="../../d8/dda/auth__config_8cc_source.html">auth_config.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>    : m_mode(other.m_mode),</div>
+<div class="line"><span class="lineno">   42</span>      m_modeLocked(other.m_modeLocked),</div>
+<div class="line"><span class="lineno">   43</span>      m_password(other.m_password)</div>
+<div class="line"><span class="lineno">   44</span>{</div>
+<div class="line"><span class="lineno">   45</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -407,10 +442,10 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00067">67</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   68</span>    {</div>
-<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span> m_accountAuthenticator;</div>
-<div class="line"><span class="lineno">   70</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00068">68</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>    {</div>
+<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">return</span> m_accountAuthenticator;</div>
+<div class="line"><span class="lineno">   71</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -437,10 +472,10 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00161">161</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  162</span>    {</div>
-<div class="line"><span class="lineno">  163</span>        <span class="keywordflow">return</span> m_datagramIdleTimeout;</div>
-<div class="line"><span class="lineno">  164</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00191">191</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  192</span>    {</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">return</span> m_datagramIdleTimeout;</div>
+<div class="line"><span class="lineno">  194</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -479,10 +514,10 @@ Here is the caller graph for this function:</div>
 
 <p>Gameplay limits enforced on player actions. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00167">167</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  168</span>    {</div>
-<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">return</span> m_gameplayLimits;</div>
-<div class="line"><span class="lineno">  170</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00197">197</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  198</span>    {</div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">return</span> m_gameplayLimits;</div>
+<div class="line"><span class="lineno">  200</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -509,10 +544,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00171">171</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  172</span>    {</div>
-<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">return</span> m_gameplayLimits;</div>
-<div class="line"><span class="lineno">  174</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00201">201</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  202</span>    {</div>
+<div class="line"><span class="lineno">  203</span>        <span class="keywordflow">return</span> m_gameplayLimits;</div>
+<div class="line"><span class="lineno">  204</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -539,10 +574,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00150">150</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  151</span>    {</div>
-<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">return</span> m_maxBoostTcpConnections;</div>
-<div class="line"><span class="lineno">  153</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00180">180</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>    {</div>
+<div class="line"><span class="lineno">  182</span>        <span class="keywordflow">return</span> m_maxBoostTcpConnections;</div>
+<div class="line"><span class="lineno">  183</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -569,10 +604,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00087">87</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   88</span>    {</div>
-<div class="line"><span class="lineno">   89</span>        <span class="keywordflow">return</span> m_maxClients;</div>
-<div class="line"><span class="lineno">   90</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00088">88</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   89</span>    {</div>
+<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">return</span> m_maxClients;</div>
+<div class="line"><span class="lineno">   91</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -599,10 +634,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00127">127</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  128</span>    {</div>
-<div class="line"><span class="lineno">  129</span>        <span class="keywordflow">return</span> m_maxCommandRate;</div>
-<div class="line"><span class="lineno">  130</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00157">157</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  158</span>    {</div>
+<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">return</span> m_maxCommandRate;</div>
+<div class="line"><span class="lineno">  160</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -629,10 +664,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00139">139</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  140</span>    {</div>
-<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">return</span> m_maxPendingBoostTcpConnections;</div>
-<div class="line"><span class="lineno">  142</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00169">169</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  170</span>    {</div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">return</span> m_maxPendingBoostTcpConnections;</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -659,10 +694,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00076">76</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   77</span>    {</div>
-<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">return</span> m_maxSessionsPerAccount;</div>
-<div class="line"><span class="lineno">   79</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00077">77</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span> m_maxSessionsPerAccount;</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -689,10 +724,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00098">98</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   99</span>    {</div>
-<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">return</span> m_maxSessionsPerAddress;</div>
-<div class="line"><span class="lineno">  101</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00122">122</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  123</span>    {</div>
+<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span> m_maxSessionsPerAddress;</div>
+<div class="line"><span class="lineno">  125</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -719,11 +754,11 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00054">54</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   55</span>    {</div>
-<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">getPassword</a>();</div>
-<div class="line"><span class="lineno">   57</span>    }</div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a224803f2acfd5f3b94cba96ec7de4aef"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">nexilis::AuthConfig::getPassword</a></div><div class="ttdeci">const std::string &amp; getPassword() const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00055">auth_config.hh:55</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00055">55</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   56</span>    {</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">getPassword</a>();</div>
+<div class="line"><span class="lineno">   58</span>    }</div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a224803f2acfd5f3b94cba96ec7de4aef"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef">nexilis::AuthConfig::getPassword</a></div><div class="ttdeci">const std::string &amp; getPassword() const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00072">auth_config.hh:72</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -735,6 +770,66 @@ Here is the call graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a5df64abbbcff20f8a858f0a92a6a778b" name="a5df64abbbcff20f8a858f0a92a6a778b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5df64abbbcff20f8a858f0a92a6a778b">&#9670;&#160;</a></span>getPriorityAccountPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">PriorityAccountPredicate</a> &amp; nexilis::server::ServerConfig::getPriorityAccountPredicate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00111">111</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  112</span>    {</div>
+<div class="line"><span class="lineno">  113</span>        <span class="keywordflow">return</span> m_priorityAccountPredicate;</div>
+<div class="line"><span class="lineno">  114</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="abdf06f8f2a3f6df82a74142c34f46eef" name="abdf06f8f2a3f6df82a74142c34f46eef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdf06f8f2a3f6df82a74142c34f46eef">&#9670;&#160;</a></span>getReservedClientSlots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t nexilis::server::ServerConfig::getReservedClientSlots </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00100">100</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  101</span>    {</div>
+<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span> m_reservedClientSlots;</div>
+<div class="line"><span class="lineno">  103</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ab4f903cebf5b66fec756965fdecfe26e" name="ab4f903cebf5b66fec756965fdecfe26e"></a>
@@ -762,10 +857,10 @@ Here is the call graph for this function:</div>
 
 <p>Limits enforced on client-requested room creation. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00177">177</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  178</span>    {</div>
-<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">return</span> m_roomLimits;</div>
-<div class="line"><span class="lineno">  180</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00207">207</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  208</span>    {</div>
+<div class="line"><span class="lineno">  209</span>        <span class="keywordflow">return</span> m_roomLimits;</div>
+<div class="line"><span class="lineno">  210</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -792,10 +887,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00181">181</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  182</span>    {</div>
-<div class="line"><span class="lineno">  183</span>        <span class="keywordflow">return</span> m_roomLimits;</div>
-<div class="line"><span class="lineno">  184</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00211">211</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  212</span>    {</div>
+<div class="line"><span class="lineno">  213</span>        <span class="keywordflow">return</span> m_roomLimits;</div>
+<div class="line"><span class="lineno">  214</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -822,10 +917,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00107">107</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  108</span>    {</div>
-<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">return</span> m_rootPassword;</div>
-<div class="line"><span class="lineno">  110</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00131">131</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  132</span>    {</div>
+<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">return</span> m_rootPassword;</div>
+<div class="line"><span class="lineno">  134</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -852,10 +947,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00114">114</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  115</span>    {</div>
-<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">return</span> m_tickrate;</div>
-<div class="line"><span class="lineno">  117</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00138">138</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  139</span>    {</div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">return</span> m_tickrate;</div>
+<div class="line"><span class="lineno">  141</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -882,10 +977,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00204">204</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  205</span>    {</div>
-<div class="line"><span class="lineno">  206</span>        <span class="keywordflow">return</span> m_tlsCertificatePem;</div>
-<div class="line"><span class="lineno">  207</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00234">234</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  235</span>    {</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">return</span> m_tlsCertificatePem;</div>
+<div class="line"><span class="lineno">  237</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -912,10 +1007,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00208">208</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  209</span>    {</div>
-<div class="line"><span class="lineno">  210</span>        <span class="keywordflow">return</span> m_tlsPrivateKeyPem;</div>
-<div class="line"><span class="lineno">  211</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00238">238</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  239</span>    {</div>
+<div class="line"><span class="lineno">  240</span>        <span class="keywordflow">return</span> m_tlsPrivateKeyPem;</div>
+<div class="line"><span class="lineno">  241</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -942,11 +1037,11 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00050">50</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   51</span>    {</div>
-<div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a1b954b37f4b8245dc07acff69ebfe5f2">AuthConfig::hasPassword</a>();</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a1b954b37f4b8245dc07acff69ebfe5f2"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a1b954b37f4b8245dc07acff69ebfe5f2">nexilis::AuthConfig::hasPassword</a></div><div class="ttdeci">bool hasPassword() const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00070">auth_config.hh:70</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00051">51</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   52</span>    {</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a1b954b37f4b8245dc07acff69ebfe5f2">AuthConfig::hasPassword</a>();</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a1b954b37f4b8245dc07acff69ebfe5f2"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a1b954b37f4b8245dc07acff69ebfe5f2">nexilis::AuthConfig::hasPassword</a></div><div class="ttdeci">bool hasPassword() const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00087">auth_config.hh:87</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1006,11 +1101,11 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00046">46</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>    {</div>
-<div class="line"><span class="lineno">   48</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#aeb0f227d0880bc62191e943869a80358">AuthConfig::isPassword</a>(password);</div>
-<div class="line"><span class="lineno">   49</span>    }</div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_aeb0f227d0880bc62191e943869a80358"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#aeb0f227d0880bc62191e943869a80358">nexilis::AuthConfig::isPassword</a></div><div class="ttdeci">bool isPassword(const std::string &amp;password) const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00065">auth_config.hh:65</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00047">47</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>    {</div>
+<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#aeb0f227d0880bc62191e943869a80358">AuthConfig::isPassword</a>(password);</div>
+<div class="line"><span class="lineno">   50</span>    }</div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_aeb0f227d0880bc62191e943869a80358"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#aeb0f227d0880bc62191e943869a80358">nexilis::AuthConfig::isPassword</a></div><div class="ttdeci">bool isPassword(const std::string &amp;password) const</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00082">auth_config.hh:82</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1085,10 +1180,10 @@ Here is the call graph for this function:</div>
 
 <p>Whether Boost TCP uses certificate-based TLS. On by default. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00187">187</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  188</span>    {</div>
-<div class="line"><span class="lineno">  189</span>        <span class="keywordflow">return</span> m_tls;</div>
-<div class="line"><span class="lineno">  190</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00217">217</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  218</span>    {</div>
+<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">return</span> m_tls;</div>
+<div class="line"><span class="lineno">  220</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1116,10 +1211,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00063">63</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>    {</div>
-<div class="line"><span class="lineno">   65</span>        m_accountAuthenticator = std::move(authenticator);</div>
-<div class="line"><span class="lineno">   66</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00064">64</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   65</span>    {</div>
+<div class="line"><span class="lineno">   66</span>        m_accountAuthenticator = std::move(authenticator);</div>
+<div class="line"><span class="lineno">   67</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1148,10 +1243,10 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>How long a datagram transport may stay idle before the user is considered disconnected. A non-positive value disables idle expiry. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00157">157</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  158</span>    {</div>
-<div class="line"><span class="lineno">  159</span>        m_datagramIdleTimeout = timeout;</div>
-<div class="line"><span class="lineno">  160</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00187">187</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>    {</div>
+<div class="line"><span class="lineno">  189</span>        m_datagramIdleTimeout = timeout;</div>
+<div class="line"><span class="lineno">  190</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1180,10 +1275,10 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>Maximum total Boost TCP connection workers, including active sessions. Zero refuses all new connections. Configure before starting the server. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00146">146</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  147</span>    {</div>
-<div class="line"><span class="lineno">  148</span>        m_maxBoostTcpConnections = maximum;</div>
-<div class="line"><span class="lineno">  149</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00176">176</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>    {</div>
+<div class="line"><span class="lineno">  178</span>        m_maxBoostTcpConnections = maximum;</div>
+<div class="line"><span class="lineno">  179</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1212,10 +1307,10 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>Maximum live clients admitted by this server. The registry's compile-time maximum remains an upper bound. Zero refuses new clients. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00083">83</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   84</span>    {</div>
-<div class="line"><span class="lineno">   85</span>        m_maxClients = maximum;</div>
-<div class="line"><span class="lineno">   86</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00084">84</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   85</span>    {</div>
+<div class="line"><span class="lineno">   86</span>        m_maxClients = maximum;</div>
+<div class="line"><span class="lineno">   87</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1242,12 +1337,17 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Maximum sustained commands per second accepted from one client. Commands over the limit are dropped before dispatch. The limiter allows a burst of up to one second's worth of commands. A non-positive value disables the limit. </p>
+<p>Maximum sustained commands per second accepted from one client. Commands over the limit are dropped before dispatch. The limiter allows a burst of up to one second's worth of commands. Values below <code>NEXILIS_MIN_MAX_COMMAND_RATE</code>, including zero, negative, and non-finite values, are clamped to the minimum so the limit cannot be disabled. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00123">123</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  124</span>    {</div>
-<div class="line"><span class="lineno">  125</span>        m_maxCommandRate = maxCommandRate;</div>
-<div class="line"><span class="lineno">  126</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00149">149</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  150</span>    {</div>
+<div class="line"><span class="lineno">  151</span>        <span class="keywordflow">if</span> (!std::isfinite(maxCommandRate) ||</div>
+<div class="line"><span class="lineno">  152</span>            maxCommandRate &lt; <a class="code hl_variable" href="../../d8/d34/namespacenexilis.html#a410a52ef4e57d7b62925632af237269d">NEXILIS_MIN_MAX_COMMAND_RATE</a>)</div>
+<div class="line"><span class="lineno">  153</span>            m_maxCommandRate = <a class="code hl_variable" href="../../d8/d34/namespacenexilis.html#a410a52ef4e57d7b62925632af237269d">NEXILIS_MIN_MAX_COMMAND_RATE</a>;</div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  155</span>            m_maxCommandRate = maxCommandRate;</div>
+<div class="line"><span class="lineno">  156</span>    }</div>
+<div class="ttc" id="anamespacenexilis_html_a410a52ef4e57d7b62925632af237269d"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a410a52ef4e57d7b62925632af237269d">nexilis::NEXILIS_MIN_MAX_COMMAND_RATE</a></div><div class="ttdeci">constexpr float NEXILIS_MIN_MAX_COMMAND_RATE</div><div class="ttdef"><b>Definition</b> <a href="../../dd/da5/nexilis__constants_8hh_source.html#l00039">nexilis_constants.hh:39</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1276,10 +1376,10 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>Maximum simultaneous Boost TCP workers waiting for initial authentication or a session switch proof. Zero refuses new pending connections. Configure before starting the server. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00135">135</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  136</span>    {</div>
-<div class="line"><span class="lineno">  137</span>        m_maxPendingBoostTcpConnections = maximum;</div>
-<div class="line"><span class="lineno">  138</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00165">165</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  166</span>    {</div>
+<div class="line"><span class="lineno">  167</span>        m_maxPendingBoostTcpConnections = maximum;</div>
+<div class="line"><span class="lineno">  168</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1309,10 +1409,10 @@ Here is the call graph for this function:</div>
 
 <p>Maximum concurrent sessions for one authenticated account. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00072">72</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   73</span>    {</div>
-<div class="line"><span class="lineno">   74</span>        m_maxSessionsPerAccount = maximum;</div>
-<div class="line"><span class="lineno">   75</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00073">73</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
+<div class="line"><span class="lineno">   75</span>        m_maxSessionsPerAccount = maximum;</div>
+<div class="line"><span class="lineno">   76</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1341,10 +1441,10 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>Maximum live sessions from one source address. Zero refuses new clients. Address limits also apply when account authentication is configured. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00094">94</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   95</span>    {</div>
-<div class="line"><span class="lineno">   96</span>        m_maxSessionsPerAddress = maximum;</div>
-<div class="line"><span class="lineno">   97</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00118">118</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  119</span>    {</div>
+<div class="line"><span class="lineno">  120</span>        m_maxSessionsPerAddress = maximum;</div>
+<div class="line"><span class="lineno">  121</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1372,11 +1472,11 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00042">42</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   43</span>    {</div>
-<div class="line"><span class="lineno">   44</span>        <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a>(password);</div>
-<div class="line"><span class="lineno">   45</span>    }</div>
-<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a8163d62db05ab246309990462de8e896"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">nexilis::AuthConfig::setPassword</a></div><div class="ttdeci">void setPassword(const std::string &amp;password)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00060">auth_config.hh:60</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00043">43</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   44</span>    {</div>
+<div class="line"><span class="lineno">   45</span>        <a class="code hl_function" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">setPassword</a>(password);</div>
+<div class="line"><span class="lineno">   46</span>    }</div>
+<div class="ttc" id="aclassnexilis_1_1AuthConfig_html_a8163d62db05ab246309990462de8e896"><div class="ttname"><a href="../../d0/db6/classnexilis_1_1AuthConfig.html#a8163d62db05ab246309990462de8e896">nexilis::AuthConfig::setPassword</a></div><div class="ttdeci">void setPassword(const std::string &amp;password)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/d62/auth__config_8hh_source.html#l00077">auth_config.hh:77</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1388,6 +1488,69 @@ Here is the call graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a0a7b821dc783c1ab285ead02e717558c" name="a0a7b821dc783c1ab285ead02e717558c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a7b821dc783c1ab285ead02e717558c">&#9670;&#160;</a></span>setPriorityAccountPredicate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::ServerConfig::setPriorityAccountPredicate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html#a097757ab1f248859e3bb457014db3898">PriorityAccountPredicate</a>&#160;</td>
+          <td class="paramname"><em>predicate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00107">107</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>    {</div>
+<div class="line"><span class="lineno">  109</span>        m_priorityAccountPredicate = std::move(predicate);</div>
+<div class="line"><span class="lineno">  110</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ab2e8d13259f122f3da7917ef65ab56ea" name="ab2e8d13259f122f3da7917ef65ab56ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2e8d13259f122f3da7917ef65ab56ea">&#9670;&#160;</a></span>setReservedClientSlots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::ServerConfig::setReservedClientSlots </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Keep this many client slots for priority accounts. Configure the priority predicate before admitting clients; without it, no account qualifies for the reserved capacity. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00096">96</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   97</span>    {</div>
+<div class="line"><span class="lineno">   98</span>        m_reservedClientSlots = count;</div>
+<div class="line"><span class="lineno">   99</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a3fd5e7c60f10acbf9838223560b7f2bc" name="a3fd5e7c60f10acbf9838223560b7f2bc"></a>
@@ -1460,10 +1623,10 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00192">192</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  193</span>    {</div>
-<div class="line"><span class="lineno">  194</span>        m_tls = enabled;</div>
-<div class="line"><span class="lineno">  195</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00222">222</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  223</span>    {</div>
+<div class="line"><span class="lineno">  224</span>        m_tls = enabled;</div>
+<div class="line"><span class="lineno">  225</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1502,11 +1665,11 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <p>Install a PEM certificate and its private key. Keep the key on the server and publish only the certificate's public-key SHA-256 pin. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00199">199</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  200</span>    {</div>
-<div class="line"><span class="lineno">  201</span>        m_tlsCertificatePem = std::move(certificatePem);</div>
-<div class="line"><span class="lineno">  202</span>        m_tlsPrivateKeyPem = std::move(privateKeyPem);</div>
-<div class="line"><span class="lineno">  203</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../df/d27/server__config_8hh_source.html#l00229">229</a> of file <a class="el" href="../../df/d27/server__config_8hh_source.html">server_config.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  230</span>    {</div>
+<div class="line"><span class="lineno">  231</span>        m_tlsCertificatePem = std::move(certificatePem);</div>
+<div class="line"><span class="lineno">  232</span>        m_tlsPrivateKeyPem = std::move(privateKeyPem);</div>
+<div class="line"><span class="lineno">  233</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>

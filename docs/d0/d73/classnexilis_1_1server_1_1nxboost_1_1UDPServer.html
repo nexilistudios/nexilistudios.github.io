@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -184,7 +184,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aec6ad7663eb0189bbc1a9093e5f621aa inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deleted copy assignment operator.  <br /></td></tr>
 <tr class="separator:aec6ad7663eb0189bbc1a9093e5f621aa inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc28f386e1e3efc2dbc709181047eefa inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol" id="r_afc28f386e1e3efc2dbc709181047eefa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html">ServerConfig</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#afc28f386e1e3efc2dbc709181047eefa">getSettings</a> ()</td></tr>
-<tr class="memdesc:afc28f386e1e3efc2dbc709181047eefa inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the settings for given server protocol.  <br /></td></tr>
 <tr class="separator:afc28f386e1e3efc2dbc709181047eefa inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86ef0444531ff4b2a72a36aa2dfccb26 inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol" id="r_a86ef0444531ff4b2a72a36aa2dfccb26"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a86ef0444531ff4b2a72a36aa2dfccb26">hasActiveConnections</a> () const</td></tr>
 <tr class="memdesc:a86ef0444531ff4b2a72a36aa2dfccb26 inherit pub_methods_classnexilis_1_1server_1_1ServerProtocol"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if there are active connections.  <br /></td></tr>
@@ -831,8 +830,8 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="../../d6/dd2/nxboost_2udp__server_8cc_source.html#l00138">138</a> of file <a class="el" href="../../d6/dd2/nxboost_2udp__server_8cc_source.html">udp_server.cc</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  139</span>{</div>
-<div class="line"><span class="lineno">  140</span>    <span class="comment">// Password-protected sessions are established over pinned TLS Boost TCP;</span></div>
-<div class="line"><span class="lineno">  141</span>    <span class="comment">// gameplay UDP is authenticated with the per-session token MAC.</span></div>
+<div class="line"><span class="lineno">  140</span>    <span class="comment">// Gameplay UDP follows an established TCP session and is authenticated</span></div>
+<div class="line"><span class="lineno">  141</span>    <span class="comment">// with the per-session token MAC.</span></div>
 <div class="line"><span class="lineno">  142</span>    <span class="keywordflow">if</span> (!m_stopped || m_stopped-&gt;load() || m_receiveThread.joinable())</div>
 <div class="line"><span class="lineno">  143</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">  144</span> </div>
@@ -916,7 +915,7 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">  164</span>    <a class="code hl_function" href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a62494bb2dd0c80e8e20e33aa712748d1">cleanupDatagramTransports</a>(<a class="code hl_enumvalue" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa3cd943e502fb66b1006ae938431bec8d">User::Transport::boostUdp</a>, *<span class="keyword">this</span>);</div>
 <div class="line"><span class="lineno">  165</span>    m_socketState-&gt;close();</div>
 <div class="line"><span class="lineno">  166</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_a62494bb2dd0c80e8e20e33aa712748d1"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a62494bb2dd0c80e8e20e33aa712748d1">nexilis::server::ServerProtocol::cleanupDatagramTransports</a></div><div class="ttdeci">void cleanupDatagramTransports(User::Transport transport, NXProtocol &amp;protocol)</div><div class="ttdoc">Drop every active datagram transport of the given kind on stop.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00194">server_protocol.cc:194</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ServerProtocol_html_a62494bb2dd0c80e8e20e33aa712748d1"><div class="ttname"><a href="../../de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a62494bb2dd0c80e8e20e33aa712748d1">nexilis::server::ServerProtocol::cleanupDatagramTransports</a></div><div class="ttdeci">void cleanupDatagramTransports(User::Transport transport, NXProtocol &amp;protocol)</div><div class="ttdoc">Drop every active datagram transport of the given kind on stop.</div><div class="ttdef"><b>Definition</b> <a href="../../dd/dfa/server__protocol_8cc_source.html#l00198">server_protocol.cc:198</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1User_html_a7c1b63209cf1ea24fc883cd878b3ba1fa3cd943e502fb66b1006ae938431bec8d"><div class="ttname"><a href="../../d4/d3a/classnexilis_1_1server_1_1User.html#a7c1b63209cf1ea24fc883cd878b3ba1fa3cd943e502fb66b1006ae938431bec8d">nexilis::server::User::Transport::boostUdp</a></div><div class="ttdeci">@ boostUdp</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>

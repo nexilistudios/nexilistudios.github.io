@@ -14,5 +14,6 @@ var searchData=
   ['nexilis_5fmax_5fbroadcast_5flength_11',['NEXILIS_MAX_BROADCAST_LENGTH',['../d8/d34/namespacenexilis.html#ad1c71a6e3a20cb7ad1822e75b1d6a1f4',1,'nexilis']]],
   ['nexilis_5fmax_5fjson_5fmessage_12',['NEXILIS_MAX_JSON_MESSAGE',['../d8/d34/namespacenexilis.html#a55ce89b28f747effbc16956e848bccaf',1,'nexilis']]],
   ['nexilis_5fmax_5fposition_13',['NEXILIS_MAX_POSITION',['../d8/d34/namespacenexilis.html#a31c0a59e4056f48915f1ae3155a5484f',1,'nexilis']]],
-  ['notice_14',['notice',['../d2/dab/structnexilis_1_1client_1_1ClientAPI_1_1BombMatchEvent.html#a967928ddc837dba20bc17e67458b787a',1,'nexilis::client::ClientAPI::BombMatchEvent']]]
+  ['nexilis_5fmin_5fmax_5fcommand_5frate_14',['NEXILIS_MIN_MAX_COMMAND_RATE',['../d8/d34/namespacenexilis.html#a410a52ef4e57d7b62925632af237269d',1,'nexilis']]],
+  ['notice_15',['notice',['../d2/dab/structnexilis_1_1client_1_1ClientAPI_1_1BombMatchEvent.html#a967928ddc837dba20bc17e67458b787a',1,'nexilis::client::ClientAPI::BombMatchEvent']]]
 ];

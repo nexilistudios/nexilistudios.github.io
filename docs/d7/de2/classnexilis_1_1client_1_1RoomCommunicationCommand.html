@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -105,8 +105,8 @@ Collaboration diagram for nexilis::client::RoomCommunicationCommand:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ab458e309c507b3afe42d8100a18637a8" id="r_ab458e309c507b3afe42d8100a18637a8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand.html#ab458e309c507b3afe42d8100a18637a8">RoomCommunicationCommand</a> (std::string action, uint64_t room_id, uint64_t client_id, const std::string &amp;message)</td></tr>
-<tr class="separator:ab458e309c507b3afe42d8100a18637a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5097dfb469f46cc894cb4c3b4d9488b5" id="r_a5097dfb469f46cc894cb4c3b4d9488b5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand.html#a5097dfb469f46cc894cb4c3b4d9488b5">RoomCommunicationCommand</a> (std::string action, uint64_t room_id, uint64_t client_id, const std::string &amp;message, bool replayed=false)</td></tr>
+<tr class="separator:a5097dfb469f46cc894cb4c3b4d9488b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30655a8c10bf10fc3cea99fd3c13d39c" id="r_a30655a8c10bf10fc3cea99fd3c13d39c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865">ReadResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand.html#a30655a8c10bf10fc3cea99fd3c13d39c">execute</a> (<a class="el" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html">ClientAPI</a> &amp;api, <a class="el" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html">ClientAPI::ClientAPIData</a> &amp;data) override</td></tr>
 <tr class="separator:a30655a8c10bf10fc3cea99fd3c13d39c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classnexilis_1_1client_1_1BaseAPICommand"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classnexilis_1_1client_1_1BaseAPICommand')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../d1/d17/classnexilis_1_1client_1_1BaseAPICommand.html">nexilis::client::BaseAPICommand</a></td></tr>
@@ -117,8 +117,8 @@ Public Member Functions</h2></td></tr>
 <div class="textblock">
 <p class="definition">Definition at line <a class="el" href="../../d7/d41/communication_8hh_source.html#l00028">28</a> of file <a class="el" href="../../d7/d41/communication_8hh_source.html">communication.hh</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ab458e309c507b3afe42d8100a18637a8" name="ab458e309c507b3afe42d8100a18637a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab458e309c507b3afe42d8100a18637a8">&#9670;&#160;</a></span>RoomCommunicationCommand()</h2>
+<a id="a5097dfb469f46cc894cb4c3b4d9488b5" name="a5097dfb469f46cc894cb4c3b4d9488b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5097dfb469f46cc894cb4c3b4d9488b5">&#9670;&#160;</a></span>RoomCommunicationCommand()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148,7 +148,13 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const std::string &amp;&#160;</td>
-          <td class="paramname"><em>message</em>&#160;</td>
+          <td class="paramname"><em>message</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>replayed</em> = <code>false</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -164,9 +170,10 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="../../d7/d41/communication_8hh_source.html#l00031">31</a> of file <a class="el" href="../../d7/d41/communication_8hh_source.html">communication.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   32</span>        : m_action(action), m_room_id(room_id), m_client_id(client_id), m_message(message)</div>
-<div class="line"><span class="lineno">   33</span>    {</div>
-<div class="line"><span class="lineno">   34</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>        : m_action(action), m_room_id(room_id), m_client_id(client_id),</div>
+<div class="line"><span class="lineno">   34</span>          m_message(message), m_replayed(replayed)</div>
+<div class="line"><span class="lineno">   35</span>    {</div>
+<div class="line"><span class="lineno">   36</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -207,59 +214,62 @@ Public Member Functions</h2></td></tr>
 
 <p>Implements <a class="el" href="../../d1/d17/classnexilis_1_1client_1_1BaseAPICommand.html#a31532b009a22010d29df9b4fcdd775dc">nexilis::client::BaseAPICommand</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d41/communication_8hh_source.html#l00036">36</a> of file <a class="el" href="../../d7/d41/communication_8hh_source.html">communication.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   37</span>    {</div>
-<div class="line"><span class="lineno">   38</span>        <span class="keyword">auto</span>&amp; mtx = data.getRoomsMutex();</div>
-<div class="line"><span class="lineno">   39</span>        std::lock_guard&lt;std::mutex&gt; lock(*mtx);</div>
-<div class="line"><span class="lineno">   40</span> </div>
-<div class="line"><span class="lineno">   41</span>        <span class="keyword">auto</span>&amp; rooms = data.getCurrentlyActiveRooms();</div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d41/communication_8hh_source.html#l00038">38</a> of file <a class="el" href="../../d7/d41/communication_8hh_source.html">communication.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>    {</div>
+<div class="line"><span class="lineno">   40</span>        <span class="keyword">auto</span>&amp; mtx = data.getRoomsMutex();</div>
+<div class="line"><span class="lineno">   41</span>        std::lock_guard&lt;std::mutex&gt; lock(*mtx);</div>
 <div class="line"><span class="lineno">   42</span> </div>
-<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;broadcast&quot;</span> || m_action == <span class="stringliteral">&quot;broadcast_encrypted&quot;</span>)</div>
-<div class="line"><span class="lineno">   44</span>        {</div>
-<div class="line"><span class="lineno">   45</span>            <span class="comment">// Encrypted messages are relayed as base64 ciphertext. Invalid</span></div>
-<div class="line"><span class="lineno">   46</span>            <span class="comment">// ciphertext must not become an application message.</span></div>
-<div class="line"><span class="lineno">   47</span>            std::string payload = m_message;</div>
-<div class="line"><span class="lineno">   48</span>            <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;broadcast_encrypted&quot;</span>)</div>
-<div class="line"><span class="lineno">   49</span>            {</div>
-<div class="line"><span class="lineno">   50</span>                <span class="keyword">const</span> <span class="keyword">auto</span> key = <a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a25750d1a862b6c76306e8fecd8cab6ac">crypto::deriveMessageKey</a>(api.getClientPassword(), m_room_id);</div>
-<div class="line"><span class="lineno">   51</span>                <span class="keyword">const</span> <span class="keyword">auto</span> sealed = <a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#ad3d0b0446a8906d86bb5adcbd4f887e7">crypto::fromBase64</a>(m_message);</div>
-<div class="line"><span class="lineno">   52</span>                <span class="keywordflow">if</span> (key.empty() || sealed.empty() || !<a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a357b18a5a56166871a3766fa89d16dea">crypto::decrypt</a>(key, sealed, payload))</div>
-<div class="line"><span class="lineno">   53</span>                {</div>
-<div class="line"><span class="lineno">   54</span>                    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;broadcast_encrypted: failed to decrypt message&quot;</span>);</div>
-<div class="line"><span class="lineno">   55</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
-<div class="line"><span class="lineno">   56</span>                }</div>
-<div class="line"><span class="lineno">   57</span>            }</div>
-<div class="line"><span class="lineno">   58</span> </div>
-<div class="line"><span class="lineno">   59</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp;&amp; <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> = rooms.begin(); <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> != rooms.end(); <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>++)</div>
-<div class="line"><span class="lineno">   60</span>            {</div>
-<div class="line"><span class="lineno">   61</span>                ClientSession* sender = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   62</span>                <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; client : <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients())</div>
-<div class="line"><span class="lineno">   63</span>                {</div>
-<div class="line"><span class="lineno">   64</span>                    <span class="keywordflow">if</span> (client.getId() == m_client_id)</div>
-<div class="line"><span class="lineno">   65</span>                    {</div>
-<div class="line"><span class="lineno">   66</span>                        sender = &amp;client;</div>
-<div class="line"><span class="lineno">   67</span>                    }</div>
-<div class="line"><span class="lineno">   68</span>                }</div>
-<div class="line"><span class="lineno">   69</span> </div>
-<div class="line"><span class="lineno">   70</span>                <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId() == m_room_id)</div>
-<div class="line"><span class="lineno">   71</span>                {</div>
-<div class="line"><span class="lineno">   72</span>                    Room::Communication newMessage(payload, sender);</div>
-<div class="line"><span class="lineno">   73</span>                    [[maybe_unused]] <span class="keyword">auto</span> message_id = newMessage.getId();</div>
-<div class="line"><span class="lineno">   74</span>                    <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;addMessage(std::move(newMessage));</div>
-<div class="line"><span class="lineno">   75</span> </div>
-<div class="line"><span class="lineno">   76</span>                    assert(<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;containsCommunication(message_id));</div>
-<div class="line"><span class="lineno">   77</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a260ca9dd8a4577fc00b7bd5810298076">ReadResult::success</a>;</div>
-<div class="line"><span class="lineno">   78</span>                }</div>
-<div class="line"><span class="lineno">   79</span>            }</div>
-<div class="line"><span class="lineno">   80</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
-<div class="line"><span class="lineno">   81</span>        }</div>
-<div class="line"><span class="lineno">   82</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;multicast&quot;</span>)</div>
-<div class="line"><span class="lineno">   83</span>        {</div>
-<div class="line"><span class="lineno">   84</span>            <span class="comment">// Multicast implementation would go here</span></div>
-<div class="line"><span class="lineno">   85</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a63877363c706f5095d05a54f8b57b0ae">ReadResult::not_implemented</a>;</div>
+<div class="line"><span class="lineno">   43</span>        <span class="keyword">auto</span>&amp; rooms = data.getCurrentlyActiveRooms();</div>
+<div class="line"><span class="lineno">   44</span> </div>
+<div class="line"><span class="lineno">   45</span>        <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;broadcast&quot;</span> || m_action == <span class="stringliteral">&quot;broadcast_encrypted&quot;</span>)</div>
+<div class="line"><span class="lineno">   46</span>        {</div>
+<div class="line"><span class="lineno">   47</span>            <span class="comment">// Encrypted messages are relayed as base64 ciphertext. Invalid</span></div>
+<div class="line"><span class="lineno">   48</span>            <span class="comment">// ciphertext must not become an application message.</span></div>
+<div class="line"><span class="lineno">   49</span>            std::string payload = m_message;</div>
+<div class="line"><span class="lineno">   50</span>            <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;broadcast_encrypted&quot;</span>)</div>
+<div class="line"><span class="lineno">   51</span>            {</div>
+<div class="line"><span class="lineno">   52</span>                <span class="keyword">const</span> <span class="keyword">auto</span> broadcastKey = api.getBroadcastEncryptionKey();</div>
+<div class="line"><span class="lineno">   53</span>                <span class="keyword">const</span> <span class="keyword">auto</span> key = !broadcastKey.empty()</div>
+<div class="line"><span class="lineno">   54</span>                                         ? broadcastKey</div>
+<div class="line"><span class="lineno">   55</span>                                         : <a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a25750d1a862b6c76306e8fecd8cab6ac">crypto::deriveMessageKey</a>(api.getClientPassword(), m_room_id);</div>
+<div class="line"><span class="lineno">   56</span>                <span class="keyword">const</span> <span class="keyword">auto</span> sealed = <a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#ad3d0b0446a8906d86bb5adcbd4f887e7">crypto::fromBase64</a>(m_message);</div>
+<div class="line"><span class="lineno">   57</span>                <span class="keywordflow">if</span> (key.empty() || sealed.empty() || !<a class="code hl_function" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a357b18a5a56166871a3766fa89d16dea">crypto::decrypt</a>(key, sealed, payload))</div>
+<div class="line"><span class="lineno">   58</span>                {</div>
+<div class="line"><span class="lineno">   59</span>                    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;broadcast_encrypted: failed to decrypt message&quot;</span>);</div>
+<div class="line"><span class="lineno">   60</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
+<div class="line"><span class="lineno">   61</span>                }</div>
+<div class="line"><span class="lineno">   62</span>            }</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>            <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp;&amp; <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> = rooms.begin(); <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> != rooms.end(); <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>++)</div>
+<div class="line"><span class="lineno">   65</span>            {</div>
+<div class="line"><span class="lineno">   66</span>                ClientSession* sender = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">   67</span>                <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; client : <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients())</div>
+<div class="line"><span class="lineno">   68</span>                {</div>
+<div class="line"><span class="lineno">   69</span>                    <span class="keywordflow">if</span> (client.getId() == m_client_id)</div>
+<div class="line"><span class="lineno">   70</span>                    {</div>
+<div class="line"><span class="lineno">   71</span>                        sender = &amp;client;</div>
+<div class="line"><span class="lineno">   72</span>                    }</div>
+<div class="line"><span class="lineno">   73</span>                }</div>
+<div class="line"><span class="lineno">   74</span> </div>
+<div class="line"><span class="lineno">   75</span>                <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId() == m_room_id)</div>
+<div class="line"><span class="lineno">   76</span>                {</div>
+<div class="line"><span class="lineno">   77</span>                    Room::Communication newMessage(payload, sender, m_replayed);</div>
+<div class="line"><span class="lineno">   78</span>                    [[maybe_unused]] <span class="keyword">auto</span> message_id = newMessage.getId();</div>
+<div class="line"><span class="lineno">   79</span>                    <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;addMessage(std::move(newMessage));</div>
+<div class="line"><span class="lineno">   80</span> </div>
+<div class="line"><span class="lineno">   81</span>                    assert(<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;containsCommunication(message_id));</div>
+<div class="line"><span class="lineno">   82</span>                    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a260ca9dd8a4577fc00b7bd5810298076">ReadResult::success</a>;</div>
+<div class="line"><span class="lineno">   83</span>                }</div>
+<div class="line"><span class="lineno">   84</span>            }</div>
+<div class="line"><span class="lineno">   85</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
 <div class="line"><span class="lineno">   86</span>        }</div>
-<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
-<div class="line"><span class="lineno">   88</span>    }</div>
+<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (m_action == <span class="stringliteral">&quot;multicast&quot;</span>)</div>
+<div class="line"><span class="lineno">   88</span>        {</div>
+<div class="line"><span class="lineno">   89</span>            <span class="comment">// Multicast implementation would go here</span></div>
+<div class="line"><span class="lineno">   90</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a63877363c706f5095d05a54f8b57b0ae">ReadResult::not_implemented</a>;</div>
+<div class="line"><span class="lineno">   91</span>        }</div>
+<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">ReadResult::failure</a>;</div>
+<div class="line"><span class="lineno">   93</span>    }</div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a49959aac4210e93d1ccd1977e08dba80"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">nexilis::Log::error</a></div><div class="ttdeci">static void error(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00123">log.hh:123</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1client_html_ac26aef7623575a5f6e0f89c9ffa31865a260ca9dd8a4577fc00b7bd5810298076"><div class="ttname"><a href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a260ca9dd8a4577fc00b7bd5810298076">nexilis::client::ReadResult::success</a></div><div class="ttdeci">@ success</div><div class="ttdoc">Command success.</div></div>
 <div class="ttc" id="anamespacenexilis_1_1client_html_ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021"><div class="ttname"><a href="../../d2/dbe/namespacenexilis_1_1client.html#ac26aef7623575a5f6e0f89c9ffa31865a3ee28fe1a60c95b89d29317f122c7021">nexilis::client::ReadResult::failure</a></div><div class="ttdeci">@ failure</div><div class="ttdoc">Successfull failure.</div></div>
@@ -273,29 +283,33 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand_a30655a8c10bf10fc3cea99fd3c13d39c_cgraph.png" border="0" usemap="#ad7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand_a30655a8c10bf10fc3cea99fd3c13d39c_cgraph" alt=""/></div>
 <map name="ad7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand_a30655a8c10bf10fc3cea99fd3c13d39c_cgraph" id="ad7/de2/classnexilis_1_1client_1_1RoomCommunicationCommand_a30655a8c10bf10fc3cea99fd3c13d39c_cgraph">
-<area shape="rect" title=" " alt="" coords="5,175,264,215"/>
+<area shape="rect" title=" " alt="" coords="5,203,264,243"/>
 <area shape="rect" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a357b18a5a56166871a3766fa89d16dea" title=" " alt="" coords="374,5,545,31"/>
-<area shape="poly" title=" " alt="" coords="151,173,215,106,261,69,311,40,360,24,361,29,313,44,264,74,219,110,154,177"/>
+<area shape="poly" title=" " alt="" coords="147,201,173,165,210,121,257,76,311,40,360,23,361,28,313,44,260,80,214,125,177,169,151,204"/>
 <area shape="rect" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a25750d1a862b6c76306e8fecd8cab6ac" title=" " alt="" coords="337,55,582,80"/>
-<area shape="poly" title=" " alt="" coords="162,173,227,130,268,107,311,89,338,81,339,86,313,94,271,112,230,134,165,177"/>
+<area shape="poly" title=" " alt="" coords="154,201,220,144,264,114,311,89,332,81,334,86,313,94,267,118,223,148,158,205"/>
 <area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="392,104,527,129"/>
-<area shape="poly" title=" " alt="" coords="193,173,311,138,378,125,379,130,313,143,194,178"/>
+<area shape="poly" title=" " alt="" coords="170,201,234,168,311,138,378,123,379,128,313,143,237,173,172,206"/>
 <area shape="rect" href="../../d0/dd2/namespacenexilis_1_1crypto.html#ad3d0b0446a8906d86bb5adcbd4f887e7" title=" " alt="" coords="359,153,560,179"/>
-<area shape="poly" title=" " alt="" coords="264,181,345,174,345,179,264,186"/>
-<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="371,203,547,243"/>
-<area shape="poly" title=" " alt="" coords="264,204,358,212,358,217,264,209"/>
-<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#a827d09d95f7d81fa2cd69c75bdc71f3e" title=" " alt="" coords="312,267,607,307"/>
-<area shape="poly" title=" " alt="" coords="191,213,313,253,347,262,346,267,311,258,189,218"/>
-<area shape="rect" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc" title=" " alt="" coords="372,331,547,371"/>
-<area shape="poly" title=" " alt="" coords="160,213,226,266,268,293,313,317,359,333,358,338,311,322,265,298,223,270,156,217"/>
-<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#a89bf770a7a9d8bb30c56a961fbf9e697" title=" " alt="" coords="342,395,577,435"/>
-<area shape="poly" title=" " alt="" coords="151,214,177,251,214,296,260,342,313,381,331,390,328,394,311,386,257,347,210,300,172,254,147,217"/>
-<area shape="rect" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a158a21da925098de2c09afa7439fa3c7" title=" " alt="" coords="655,51,841,76"/>
-<area shape="poly" title=" " alt="" coords="582,63,641,62,641,67,582,68"/>
-<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="665,101,831,141"/>
-<area shape="poly" title=" " alt="" coords="527,115,651,117,651,122,527,120"/>
-<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="676,203,820,243"/>
-<area shape="poly" title=" " alt="" coords="548,221,662,221,662,226,548,226"/>
+<area shape="poly" title=" " alt="" coords="245,201,312,189,370,178,371,184,312,194,246,206"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#aa2352addee865be2ebb3ed095cb14f16" title=" " alt="" coords="355,203,564,243"/>
+<area shape="poly" title=" " alt="" coords="264,221,341,221,341,226,264,226"/>
+<area shape="rect" href="../../d5/da0/classnexilis_1_1client_1_1ClientAPI.html#a1d349e7fdcb435d5b06ac0ced0ae883f" title=" " alt="" coords="371,267,547,307"/>
+<area shape="poly" title=" " alt="" coords="238,241,358,265,357,270,236,246"/>
+<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#a827d09d95f7d81fa2cd69c75bdc71f3e" title=" " alt="" coords="312,331,607,371"/>
+<area shape="poly" title=" " alt="" coords="168,241,233,280,313,317,337,325,336,330,311,322,231,284,165,246"/>
+<area shape="rect" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc" title=" " alt="" coords="372,395,547,435"/>
+<area shape="poly" title=" " alt="" coords="154,242,219,311,263,349,313,381,359,398,357,403,311,386,260,353,215,315,150,245"/>
+<area shape="rect" href="../../d1/df0/classnexilis_1_1client_1_1ClientAPI_1_1ClientAPIData.html#a89bf770a7a9d8bb30c56a961fbf9e697" title=" " alt="" coords="342,459,577,499"/>
+<area shape="poly" title=" " alt="" coords="148,242,172,285,208,341,256,398,283,423,313,445,331,454,328,459,311,450,280,427,252,401,204,344,167,288,143,245"/>
+<area shape="rect" href="../../d0/dd2/namespacenexilis_1_1crypto.html#a158a21da925098de2c09afa7439fa3c7" title=" " alt="" coords="666,51,853,76"/>
+<area shape="poly" title=" " alt="" coords="582,63,652,62,652,67,582,68"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="676,101,843,141"/>
+<area shape="poly" title=" " alt="" coords="527,115,662,117,662,122,527,120"/>
+<area shape="rect" href="../../d1/dd9/classnexilis_1_1client_1_1ClientConfig.html#a3da88043a0c5538841f7becfb7a63fae" title=" " alt="" coords="655,203,864,243"/>
+<area shape="poly" title=" " alt="" coords="564,221,641,221,641,226,564,226"/>
+<area shape="rect" href="../../d0/db6/classnexilis_1_1AuthConfig.html#a224803f2acfd5f3b94cba96ec7de4aef" title=" " alt="" coords="687,267,831,307"/>
+<area shape="poly" title=" " alt="" coords="547,285,673,285,673,290,547,290"/>
 </map>
 </div>
 

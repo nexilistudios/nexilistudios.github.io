@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -204,8 +204,8 @@ Static Public Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   36</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
 <div class="line"><span class="lineno">   37</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a66755adfac1917c8b8791a018f31c643"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">nexilis::Log::info</a></div><div class="ttdeci">static void info(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00111">log.hh:111</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_a8dc941be1df851c4d426e39dcad676d1"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">nexilis::server::Command::sendMessageToClient</a></div><div class="ttdeci">static bool sendMessageToClient(nx_data data, User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Send a response only through the protocol that received the request.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00643">command.cc:643</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_ac07fa7fe08cfa3955f7fdb9d3c2f7267"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#ac07fa7fe08cfa3955f7fdb9d3c2f7267">nexilis::server::Command::clientMessageData</a></div><div class="ttdeci">static nx_data clientMessageData(CommandType cmd, const std::string &amp;type, uint64_t message_id, const ClientMsgType &amp;params)</div><div class="ttdoc">Convert ClientMsgType to nx_data (and add a ' ') as a last character.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00843">command.cc:843</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_a8dc941be1df851c4d426e39dcad676d1"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">nexilis::server::Command::sendMessageToClient</a></div><div class="ttdeci">static bool sendMessageToClient(nx_data data, User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Send a response only through the protocol that received the request.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00646">command.cc:646</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_ac07fa7fe08cfa3955f7fdb9d3c2f7267"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#ac07fa7fe08cfa3955f7fdb9d3c2f7267">nexilis::server::Command::clientMessageData</a></div><div class="ttdeci">static nx_data clientMessageData(CommandType cmd, const std::string &amp;type, uint64_t message_id, const ClientMsgType &amp;params)</div><div class="ttdoc">Convert ClientMsgType to nx_data (and add a ' ') as a last character.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00846">command.cc:846</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_html_ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">nexilis::server::CommandResult::success</a></div><div class="ttdeci">@ success</div></div>
 <div class="ttc" id="anamespacenexilis_html_a8f790e76d29111011e1f71fb2b20027badf9831df9099278e4ae2d2e21f626e13"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027badf9831df9099278e4ae2d2e21f626e13">nexilis::CommandType::getting</a></div><div class="ttdeci">@ getting</div></div>
 </div><!-- fragment --><div class="dynheader">
@@ -786,19 +786,20 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   74</span>            {<span class="stringliteral">&quot;id&quot;</span>, boost::json::value(user.getId())},</div>
 <div class="line"><span class="lineno">   75</span>            {<span class="stringliteral">&quot;room_id&quot;</span>, boost::json::value(user.getRoomId())},</div>
 <div class="line"><span class="lineno">   76</span>            {<span class="stringliteral">&quot;player_authored&quot;</span>, boost::json::value(<span class="keyword">true</span>)},</div>
-<div class="line"><span class="lineno">   77</span>            {<span class="stringliteral">&quot;message&quot;</span>, boost::json::value(messageData)}};</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    <span class="keyword">auto</span> roomCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(user.getRoomId(), user, args.getData(), params, args.getMessageId());</div>
-<div class="line"><span class="lineno">   80</span>    <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(roomCommand, user, args.getProtocol());</div>
-<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
-<div class="line"><span class="lineno">   82</span>}</div>
+<div class="line"><span class="lineno">   77</span>            {<span class="stringliteral">&quot;replayed&quot;</span>, boost::json::value(<span class="keyword">false</span>)},</div>
+<div class="line"><span class="lineno">   78</span>            {<span class="stringliteral">&quot;message&quot;</span>, boost::json::value(messageData)}};</div>
+<div class="line"><span class="lineno">   79</span> </div>
+<div class="line"><span class="lineno">   80</span>    <span class="keyword">auto</span> roomCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(user.getRoomId(), user, args.getData(), params, args.getMessageId());</div>
+<div class="line"><span class="lineno">   81</span>    <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(roomCommand, user, args.getProtocol());</div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
+<div class="line"><span class="lineno">   83</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a191e4c013bad219e746e8e56682d65e1"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">nexilis::Log::warning</a></div><div class="ttdeci">static void warning(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00117">log.hh:117</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1Log_html_a49959aac4210e93d1ccd1977e08dba80"><div class="ttname"><a href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">nexilis::Log::error</a></div><div class="ttdeci">static void error(const T &amp;data, const Args &amp;... args)</div><div class="ttdef"><b>Definition</b> <a href="../../d3/de3/log_8hh_source.html#l00123">log.hh:123</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1RoomCommandType_html_ab8c9579b168841027cda6285c68e6431aa073b01b1ce707445692c86e40617563"><div class="ttname"><a href="../../db/d0c/classnexilis_1_1RoomCommandType.html#ab8c9579b168841027cda6285c68e6431aa073b01b1ce707445692c86e40617563">nexilis::RoomCommandType::Communication::broadcast_encrypted</a></div><div class="ttdeci">@ broadcast_encrypted</div><div class="ttdoc">Like broadcast, but the payload is a base64 ciphertext blob.</div></div>
 <div class="ttc" id="aclassnexilis_1_1Util_html_a37837fd204fbf43eaacd572d621da92e"><div class="ttname"><a href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">nexilis::Util::removeAmountOfBytesFromVector</a></div><div class="ttdeci">static nx_data removeAmountOfBytesFromVector(nx_data original, uint8_t amount)</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00379">util.cc:379</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1Util_html_a62d9441f50a65ef0cd3c2040be81d746"><div class="ttname"><a href="../../dd/de4/classnexilis_1_1Util.html#a62d9441f50a65ef0cd3c2040be81d746">nexilis::Util::convertToString</a></div><div class="ttdeci">static std::string convertToString(nx_data bytes)</div><div class="ttdoc">Convert nx_data to string.</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00063">util.cc:63</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_ae1b6f4a7a7b7a3aa79c34d492d2cd786"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">nexilis::server::Command::sendRoomCommand</a></div><div class="ttdeci">static bool sendRoomCommand(const nx_data &amp;data, User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Send message in room context.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00778">command.cc:778</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_aebfc9a226b33efebbd8025f46fc94d87"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">nexilis::server::Command::createRoomCommand</a></div><div class="ttdeci">static nx_data createRoomCommand(uint64_t roomId, User &amp;user, const nx_data &amp;messageData, const ClientMsgType &amp;params, uint64_t messageId)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00709">command.cc:709</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_ae1b6f4a7a7b7a3aa79c34d492d2cd786"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">nexilis::server::Command::sendRoomCommand</a></div><div class="ttdeci">static bool sendRoomCommand(const nx_data &amp;data, User &amp;user, NXProtocol &amp;protocol)</div><div class="ttdoc">Send message in room context.</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00781">command.cc:781</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_aebfc9a226b33efebbd8025f46fc94d87"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">nexilis::server::Command::createRoomCommand</a></div><div class="ttdeci">static nx_data createRoomCommand(uint64_t roomId, User &amp;user, const nx_data &amp;messageData, const ClientMsgType &amp;params, uint64_t messageId)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00712">command.cc:712</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1GameplayLimits_html_a9b88aeeb73f66ec125e1c23f78612560"><div class="ttname"><a href="../../dd/d16/classnexilis_1_1server_1_1GameplayLimits.html#a9b88aeeb73f66ec125e1c23f78612560">nexilis::server::GameplayLimits::get</a></div><div class="ttdeci">static const GameplayLimits &amp; get()</div><div class="ttdef"><b>Definition</b> <a href="../../d3/d9f/gameplay__limits_8hh_source.html#l00213">gameplay_limits.hh:213</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_ab485886b13f88d861cf50ad148391fb5"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">nexilis::server::RoomStorage::getRoomById</a></div><div class="ttdeci">static std::shared_ptr&lt; Room &gt; getRoomById(uint64_t id)</div><div class="ttdef"><b>Definition</b> <a href="../../df/d00/room__storage_8cc_source.html#l00116">room_storage.cc:116</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_html_ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33"><div class="ttname"><a href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">nexilis::server::CommandResult::invalid_input</a></div><div class="ttdeci">@ invalid_input</div></div>
@@ -1063,8 +1064,8 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  103</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8aed744da269cef0cd2c26401c63f58980">CommandResult::failed_room_send</a>;</div>
 <div class="line"><span class="lineno">  104</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1RoomData_html_a30cb19551acfa5508f5f29d096c8f76ea38e0791348f0496a0cbf3c07b64afed1"><div class="ttname"><a href="../../de/d38/classnexilis_1_1RoomData.html#a30cb19551acfa5508f5f29d096c8f76ea38e0791348f0496a0cbf3c07b64afed1">nexilis::RoomData::Context::_3D</a></div><div class="ttdeci">@ _3D</div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_a3dd9830391321a1d787ead830eab56e8"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a3dd9830391321a1d787ead830eab56e8">nexilis::server::RoomLimits::getMaxGameItemsPerRoom</a></div><div class="ttdeci">std::size_t getMaxGameItemsPerRoom() const</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00067">room_limits.hh:67</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_a738f19c0d18278e184ac06aff820a7a3"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3">nexilis::server::RoomLimits::get</a></div><div class="ttdeci">static const RoomLimits &amp; get()</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00099">room_limits.hh:99</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_a3dd9830391321a1d787ead830eab56e8"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a3dd9830391321a1d787ead830eab56e8">nexilis::server::RoomLimits::getMaxGameItemsPerRoom</a></div><div class="ttdeci">std::size_t getMaxGameItemsPerRoom() const</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00072">room_limits.hh:72</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_a738f19c0d18278e184ac06aff820a7a3"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3">nexilis::server::RoomLimits::get</a></div><div class="ttdeci">static const RoomLimits &amp; get()</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00143">room_limits.hh:143</a></div></div>
 <div class="ttc" id="agroup__FrontConversions_html_gaec46455eb176c0b96e53c8be7b679ff7"><div class="ttname"><a href="../../dc/dc3/group__FrontConversions.html#gaec46455eb176c0b96e53c8be7b679ff7">nexilis::Util::vector3fFromFront</a></div><div class="ttdeci">static Vector3f vector3fFromFront(const nx_data &amp;vec)</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00486">util.cc:486</a></div></div>
 <div class="ttc" id="agroup__RandFunctions_html_gacb4f385a6c9480e76c639947e185ff07"><div class="ttname"><a href="../../df/d06/group__RandFunctions.html#gacb4f385a6c9480e76c639947e185ff07">nexilis::Util::getRandomUint64</a></div><div class="ttdeci">static uint64_t getRandomUint64()</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00346">util.cc:346</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_1_1validation_html_a1aba72c479578f7b9f72d250ac7af505"><div class="ttname"><a href="../../d3/db2/namespacenexilis_1_1server_1_1validation.html#a1aba72c479578f7b9f72d250ac7af505">nexilis::server::validation::isValidAssetPath</a></div><div class="ttdeci">bool isValidAssetPath(std::string_view path)</div><div class="ttdoc">Check that a path is relative and consists of safe path segments.</div><div class="ttdef"><b>Definition</b> <a href="../../d4/d4d/validation_8hh_source.html#l00042">validation.hh:42</a></div></div>
@@ -1623,7 +1624,7 @@ Here is the caller graph for this function:</div>
 <div class="ttc" id="aclassnexilis_1_1RoomData_html_a30cb19551acfa5508f5f29d096c8f76e"><div class="ttname"><a href="../../de/d38/classnexilis_1_1RoomData.html#a30cb19551acfa5508f5f29d096c8f76e">nexilis::RoomData::Context</a></div><div class="ttdeci">Context</div><div class="ttdef"><b>Definition</b> <a href="../../df/d7c/room__data_8hh_source.html#l00028">room_data.hh:29</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_a0876ea79c0baac9349e0b157a62b509d"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#a0876ea79c0baac9349e0b157a62b509d">nexilis::server::RoomStorage::allowsClientCreation</a></div><div class="ttdeci">static bool allowsClientCreation(const User &amp;user, const RoomData &amp;roomData)</div><div class="ttdoc">Returns false when no handler is installed or the handler rejects/throws.</div><div class="ttdef"><b>Definition</b> <a href="../../df/d00/room__storage_8cc_source.html#l00039">room_storage.cc:39</a></div></div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_a960c286fc25bbcdc5241085bb5cb9032"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#a960c286fc25bbcdc5241085bb5cb9032">nexilis::server::RoomStorage::add</a></div><div class="ttdeci">static bool add(Room &amp;&amp;room, std::size_t maxRooms=std::numeric_limits&lt; std::size_t &gt;::max(), std::size_t maxRoomsPerCreator=std::numeric_limits&lt; std::size_t &gt;::max())</div><div class="ttdef"><b>Definition</b> <a href="../../df/d00/room__storage_8cc_source.html#l00073">room_storage.cc:73</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Room_html"><div class="ttname"><a href="../../d1/d01/classnexilis_1_1server_1_1Room.html">nexilis::server::Room</a></div><div class="ttdoc">Room objects to be stored in the RoomStorage.</div><div class="ttdef"><b>Definition</b> <a href="../../dc/d7f/server_2room_8hh_source.html#l00039">room.hh:40</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Room_html"><div class="ttname"><a href="../../d1/d01/classnexilis_1_1server_1_1Room.html">nexilis::server::Room</a></div><div class="ttdoc">Room objects to be stored in the RoomStorage.</div><div class="ttdef"><b>Definition</b> <a href="../../dc/d7f/server_2room_8hh_source.html#l00040">room.hh:41</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1832,16 +1833,17 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  132</span>                {<span class="stringliteral">&quot;room_id&quot;</span>, boost::json::value(roomId)},</div>
 <div class="line"><span class="lineno">  133</span>                {<span class="stringliteral">&quot;client_id&quot;</span>, boost::json::value(broadcast.clientId)},</div>
 <div class="line"><span class="lineno">  134</span>                {<span class="stringliteral">&quot;player_authored&quot;</span>, boost::json::value(<span class="keyword">true</span>)},</div>
-<div class="line"><span class="lineno">  135</span>                {<span class="stringliteral">&quot;message&quot;</span>, boost::json::value(broadcast.message)}};</div>
-<div class="line"><span class="lineno">  136</span>        <span class="keyword">auto</span> broadcastMsg = Command::clientMessageData(CommandType::room, <span class="stringliteral">&quot;communication&quot;</span>, 0, broadcastParams);</div>
-<div class="line"><span class="lineno">  137</span>        Command::sendMessageToClient(broadcastMsg, user, protocol);</div>
-<div class="line"><span class="lineno">  138</span>    }</div>
-<div class="line"><span class="lineno">  139</span> </div>
-<div class="line"><span class="lineno">  140</span>    <span class="keywordflow">return</span> CommandResult::success;</div>
-<div class="line"><span class="lineno">  141</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_acdb61fe86e1f6a500b143675bd774503"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">nexilis::server::ClientStorage::getClientById</a></div><div class="ttdeci">static std::shared_ptr&lt; User &gt; getClientById(uint64_t id)</div><div class="ttdoc">Retain the returned handle throughout the operation on the user.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00088">client_storage.cc:88</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_a8631b008f64aeb1150a6ba0d6127d164"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">nexilis::server::Command::createRoomLeaderboardCommand</a></div><div class="ttdeci">static nx_data createRoomLeaderboardCommand(uint64_t roomId, User &amp;user, boost::json::array entries, uint64_t messageId)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00764">command.cc:764</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_acc25c71aa48b549e2626f4cf5431ae14"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">nexilis::server::Command::playerStatsEntries</a></div><div class="ttdeci">static boost::json::array playerStatsEntries(const Room &amp;room, const std::vector&lt; uint64_t &gt; &amp;clientIds)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00744">command.cc:744</a></div></div>
+<div class="line"><span class="lineno">  135</span>                {<span class="stringliteral">&quot;replayed&quot;</span>, boost::json::value(<span class="keyword">true</span>)},</div>
+<div class="line"><span class="lineno">  136</span>                {<span class="stringliteral">&quot;message&quot;</span>, boost::json::value(broadcast.message)}};</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keyword">auto</span> broadcastMsg = Command::clientMessageData(CommandType::room, <span class="stringliteral">&quot;communication&quot;</span>, 0, broadcastParams);</div>
+<div class="line"><span class="lineno">  138</span>        Command::sendMessageToClient(broadcastMsg, user, protocol);</div>
+<div class="line"><span class="lineno">  139</span>    }</div>
+<div class="line"><span class="lineno">  140</span> </div>
+<div class="line"><span class="lineno">  141</span>    <span class="keywordflow">return</span> CommandResult::success;</div>
+<div class="line"><span class="lineno">  142</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_acdb61fe86e1f6a500b143675bd774503"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">nexilis::server::ClientStorage::getClientById</a></div><div class="ttdeci">static std::shared_ptr&lt; User &gt; getClientById(uint64_t id)</div><div class="ttdoc">Retain the returned handle throughout the operation on the user.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00098">client_storage.cc:98</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_a8631b008f64aeb1150a6ba0d6127d164"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">nexilis::server::Command::createRoomLeaderboardCommand</a></div><div class="ttdeci">static nx_data createRoomLeaderboardCommand(uint64_t roomId, User &amp;user, boost::json::array entries, uint64_t messageId)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00767">command.cc:767</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1Command_html_acc25c71aa48b549e2626f4cf5431ae14"><div class="ttname"><a href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">nexilis::server::Command::playerStatsEntries</a></div><div class="ttdeci">static boost::json::array playerStatsEntries(const Room &amp;room, const std::vector&lt; uint64_t &gt; &amp;clientIds)</div><div class="ttdef"><b>Definition</b> <a href="../../d2/dfb/command_8cc_source.html#l00747">command.cc:747</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2127,82 +2129,102 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/df6/remove_8cc_source.html#l00027">27</a> of file <a class="el" href="../../df/df6/remove_8cc_source.html">remove.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
-<div class="line"><span class="lineno">   29</span>    <span class="keyword">auto</span> payload = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">Util::removeAmountOfBytesFromVector</a>(args.getData(), 3);</div>
-<div class="line"><span class="lineno">   30</span>    <span class="keywordflow">if</span> (payload.size() &lt; <span class="keyword">sizeof</span>(uint64_t))</div>
-<div class="line"><span class="lineno">   31</span>    {</div>
-<div class="line"><span class="lineno">   32</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;Remove room: Insufficient payload&quot;</span>);</div>
-<div class="line"><span class="lineno">   33</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   34</span>    }</div>
-<div class="line"><span class="lineno">   35</span>    uint64_t roomId = Util::convertToType&lt;uint64_t&gt;(payload);</div>
-<div class="line"><span class="lineno">   36</span> </div>
-<div class="line"><span class="lineno">   37</span>    <span class="keyword">auto</span> <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> = <a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">RoomStorage::getRoomById</a>(roomId);</div>
-<div class="line"><span class="lineno">   38</span> </div>
-<div class="line"><span class="lineno">   39</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>)</div>
-<div class="line"><span class="lineno">   40</span>    {</div>
-<div class="line"><span class="lineno">   41</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;Cannot find room with specified id!&quot;</span>);</div>
-<div class="line"><span class="lineno">   42</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   43</span>    }</div>
-<div class="line"><span class="lineno">   44</span> </div>
-<div class="line"><span class="lineno">   45</span>    <span class="comment">// Only the creator can remove the room, and client-requested removal is</span></div>
-<div class="line"><span class="lineno">   46</span>    <span class="comment">// disabled unless the room explicitly opts in.</span></div>
-<div class="line"><span class="lineno">   47</span>    <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getCreatorId() != args.getUser().getId())</div>
-<div class="line"><span class="lineno">   48</span>    {</div>
-<div class="line"><span class="lineno">   49</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;User does not have permission to remove room!&quot;</span>);</div>
-<div class="line"><span class="lineno">   50</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
-<div class="line"><span class="lineno">   51</span>    }</div>
-<div class="line"><span class="lineno">   52</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;isClientRoomRemovalAllowed())</div>
-<div class="line"><span class="lineno">   53</span>    {</div>
-<div class="line"><span class="lineno">   54</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Client room removal is disabled for room &quot;</span>, roomId);</div>
-<div class="line"><span class="lineno">   55</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
-<div class="line"><span class="lineno">   56</span>    }</div>
-<div class="line"><span class="lineno">   57</span> </div>
-<div class="line"><span class="lineno">   58</span>    <span class="comment">// Keep the member list while the room is still published. Unpublish it</span></div>
-<div class="line"><span class="lineno">   59</span>    <span class="comment">// before notification so no new client can join a room being removed.</span></div>
-<div class="line"><span class="lineno">   60</span>    <span class="keyword">auto</span> roomClients = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients();</div>
-<div class="line"><span class="lineno">   61</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> actorIsMember = std::find(roomClients.begin(), roomClients.end(),</div>
-<div class="line"><span class="lineno">   62</span>                                         args.getUser().getId()) != roomClients.end();</div>
-<div class="line"><span class="lineno">   63</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#a60ddd20d836bcba2269b81bec626c235">RoomStorage::remove</a>(roomId))</div>
-<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>    <span class="keyword">auto</span>&amp; user = args.getUser();</div>
-<div class="line"><span class="lineno">   67</span>    <span class="keyword">auto</span> roomCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(roomId, user, args.getData(), {},</div>
-<div class="line"><span class="lineno">   68</span>                                                  args.getMessageId());</div>
-<div class="line"><span class="lineno">   69</span>    <span class="comment">// A peer must not receive the creator&#39;s request callback ID.</span></div>
-<div class="line"><span class="lineno">   70</span>    <span class="keyword">auto</span> peerCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(roomId, user, args.getData(), {}, 0);</div>
-<div class="line"><span class="lineno">   71</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> clientId : roomClients)</div>
-<div class="line"><span class="lineno">   72</span>    {</div>
-<div class="line"><span class="lineno">   73</span>        <span class="keyword">auto</span> storedClient = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(clientId);</div>
-<div class="line"><span class="lineno">   74</span>        User* client = clientId == user.getId() ? &amp;user : storedClient.get();</div>
-<div class="line"><span class="lineno">   75</span>        <span class="keywordflow">if</span> (client &amp;&amp; client-&gt;getRoomId() == roomId)</div>
-<div class="line"><span class="lineno">   76</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(clientId == user.getId() ? roomCommand : peerCommand,</div>
-<div class="line"><span class="lineno">   77</span>                                         *client, args.getProtocol());</div>
-<div class="line"><span class="lineno">   78</span>    }</div>
-<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">if</span> (!actorIsMember)</div>
-<div class="line"><span class="lineno">   80</span>        <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(roomCommand, user, args.getProtocol());</div>
-<div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>    <span class="comment">// Clear membership after notification, without overwriting a concurrent</span></div>
-<div class="line"><span class="lineno">   83</span>    <span class="comment">// transition to another room.</span></div>
-<div class="line"><span class="lineno">   84</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> clientId : roomClients)</div>
-<div class="line"><span class="lineno">   85</span>    {</div>
-<div class="line"><span class="lineno">   86</span>        <span class="keyword">auto</span> storedClient = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(clientId);</div>
-<div class="line"><span class="lineno">   87</span>        User* client = clientId == user.getId() ? &amp;user : storedClient.get();</div>
-<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">if</span> (!client)</div>
-<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   90</span>        std::lock_guard lock(client-&gt;roomTransitionMutex());</div>
-<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">if</span> (client-&gt;getRoomId() == roomId)</div>
-<div class="line"><span class="lineno">   92</span>            client-&gt;setRoomId(0);</div>
-<div class="line"><span class="lineno">   93</span>    }</div>
-<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">if</span> (!actorIsMember)</div>
+<p class="definition">Definition at line <a class="el" href="../../df/df6/remove_8cc_source.html#l00050">50</a> of file <a class="el" href="../../df/df6/remove_8cc_source.html">remove.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   51</span>{</div>
+<div class="line"><span class="lineno">   52</span>    <span class="keyword">auto</span> payload = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">Util::removeAmountOfBytesFromVector</a>(args.getData(), 3);</div>
+<div class="line"><span class="lineno">   53</span>    <span class="keywordflow">if</span> (payload.size() &lt; <span class="keyword">sizeof</span>(uint64_t))</div>
+<div class="line"><span class="lineno">   54</span>    {</div>
+<div class="line"><span class="lineno">   55</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;Remove room: Insufficient payload&quot;</span>);</div>
+<div class="line"><span class="lineno">   56</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   57</span>    }</div>
+<div class="line"><span class="lineno">   58</span>    uint64_t roomId = Util::convertToType&lt;uint64_t&gt;(payload);</div>
+<div class="line"><span class="lineno">   59</span> </div>
+<div class="line"><span class="lineno">   60</span>    <span class="keyword">auto</span> <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a> = <a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#ab485886b13f88d861cf50ad148391fb5">RoomStorage::getRoomById</a>(roomId);</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>)</div>
+<div class="line"><span class="lineno">   63</span>    {</div>
+<div class="line"><span class="lineno">   64</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;Cannot find room with specified id!&quot;</span>);</div>
+<div class="line"><span class="lineno">   65</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   66</span>    }</div>
+<div class="line"><span class="lineno">   67</span> </div>
+<div class="line"><span class="lineno">   68</span>    <span class="comment">// Only the creator can remove the room, and client-requested removal is</span></div>
+<div class="line"><span class="lineno">   69</span>    <span class="comment">// disabled unless the room explicitly opts in.</span></div>
+<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getCreatorId() != args.getUser().getId())</div>
+<div class="line"><span class="lineno">   71</span>    {</div>
+<div class="line"><span class="lineno">   72</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;User does not have permission to remove room!&quot;</span>);</div>
+<div class="line"><span class="lineno">   73</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
+<div class="line"><span class="lineno">   74</span>    }</div>
+<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;isClientRoomRemovalAllowed())</div>
+<div class="line"><span class="lineno">   76</span>    {</div>
+<div class="line"><span class="lineno">   77</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Client room removal is disabled for room &quot;</span>, roomId);</div>
+<div class="line"><span class="lineno">   78</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
+<div class="line"><span class="lineno">   79</span>    }</div>
+<div class="line"><span class="lineno">   80</span> </div>
+<div class="line"><span class="lineno">   81</span>    <span class="comment">// Keep the member list while the room is still published. Unpublish it</span></div>
+<div class="line"><span class="lineno">   82</span>    <span class="comment">// before notification so no new client can join a room being removed.</span></div>
+<div class="line"><span class="lineno">   83</span>    <span class="keyword">auto</span> roomClients = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients();</div>
+<div class="line"><span class="lineno">   84</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> actorIsMember = std::find(roomClients.begin(), roomClients.end(),</div>
+<div class="line"><span class="lineno">   85</span>                                         args.getUser().getId()) != roomClients.end();</div>
+<div class="line"><span class="lineno">   86</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#a60ddd20d836bcba2269b81bec626c235">RoomStorage::remove</a>(roomId))</div>
+<div class="line"><span class="lineno">   87</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   88</span> </div>
+<div class="line"><span class="lineno">   89</span>    <span class="keyword">auto</span>&amp; user = args.getUser();</div>
+<div class="line"><span class="lineno">   90</span>    <span class="keyword">auto</span> roomCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(roomId, user, args.getData(), {},</div>
+<div class="line"><span class="lineno">   91</span>                                                  args.getMessageId());</div>
+<div class="line"><span class="lineno">   92</span>    <span class="comment">// A peer must not receive the creator&#39;s request callback ID.</span></div>
+<div class="line"><span class="lineno">   93</span>    <span class="keyword">auto</span> peerCommand = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(roomId, user, args.getData(), {}, 0);</div>
+<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> clientId : roomClients)</div>
 <div class="line"><span class="lineno">   95</span>    {</div>
-<div class="line"><span class="lineno">   96</span>        std::lock_guard lock(user.roomTransitionMutex());</div>
-<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">if</span> (user.getRoomId() == roomId)</div>
-<div class="line"><span class="lineno">   98</span>            user.setRoomId(0);</div>
-<div class="line"><span class="lineno">   99</span>    }</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
-<div class="line"><span class="lineno">  102</span>}</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keyword">auto</span> storedClient = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(clientId);</div>
+<div class="line"><span class="lineno">   97</span>        User* client = clientId == user.getId() ? &amp;user : storedClient.get();</div>
+<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">if</span> (client &amp;&amp; client-&gt;getRoomId() == roomId)</div>
+<div class="line"><span class="lineno">   99</span>        {</div>
+<div class="line"><span class="lineno">  100</span>            <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  101</span>            {</div>
+<div class="line"><span class="lineno">  102</span>                <span class="keywordflow">if</span> (clientId == user.getId())</div>
+<div class="line"><span class="lineno">  103</span>                    <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(roomCommand, *client, args.getProtocol());</div>
+<div class="line"><span class="lineno">  104</span>                <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  105</span>                    sendRemovalToPeer(peerCommand, *client);</div>
+<div class="line"><span class="lineno">  106</span>            }</div>
+<div class="line"><span class="lineno">  107</span>            <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  108</span>            {</div>
+<div class="line"><span class="lineno">  109</span>                <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Room removal notification failed for user &quot;</span>, clientId);</div>
+<div class="line"><span class="lineno">  110</span>            }</div>
+<div class="line"><span class="lineno">  111</span>        }</div>
+<div class="line"><span class="lineno">  112</span>    }</div>
+<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">if</span> (!actorIsMember)</div>
+<div class="line"><span class="lineno">  114</span>    {</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">  116</span>        {</div>
+<div class="line"><span class="lineno">  117</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(roomCommand, user, args.getProtocol());</div>
+<div class="line"><span class="lineno">  118</span>        }</div>
+<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  120</span>        {</div>
+<div class="line"><span class="lineno">  121</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Room removal response failed for user &quot;</span>, user.getId());</div>
+<div class="line"><span class="lineno">  122</span>        }</div>
+<div class="line"><span class="lineno">  123</span>    }</div>
+<div class="line"><span class="lineno">  124</span> </div>
+<div class="line"><span class="lineno">  125</span>    <span class="comment">// Clear membership after notification, without overwriting a concurrent</span></div>
+<div class="line"><span class="lineno">  126</span>    <span class="comment">// transition to another room.</span></div>
+<div class="line"><span class="lineno">  127</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> clientId : roomClients)</div>
+<div class="line"><span class="lineno">  128</span>    {</div>
+<div class="line"><span class="lineno">  129</span>        <span class="keyword">auto</span> storedClient = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(clientId);</div>
+<div class="line"><span class="lineno">  130</span>        User* client = clientId == user.getId() ? &amp;user : storedClient.get();</div>
+<div class="line"><span class="lineno">  131</span>        <span class="keywordflow">if</span> (!client)</div>
+<div class="line"><span class="lineno">  132</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  133</span>        std::lock_guard lock(client-&gt;roomTransitionMutex());</div>
+<div class="line"><span class="lineno">  134</span>        <span class="keywordflow">if</span> (client-&gt;getRoomId() == roomId)</div>
+<div class="line"><span class="lineno">  135</span>            client-&gt;setRoomId(0);</div>
+<div class="line"><span class="lineno">  136</span>    }</div>
+<div class="line"><span class="lineno">  137</span>    <span class="keywordflow">if</span> (!actorIsMember)</div>
+<div class="line"><span class="lineno">  138</span>    {</div>
+<div class="line"><span class="lineno">  139</span>        std::lock_guard lock(user.roomTransitionMutex());</div>
+<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">if</span> (user.getRoomId() == roomId)</div>
+<div class="line"><span class="lineno">  141</span>            user.setRoomId(0);</div>
+<div class="line"><span class="lineno">  142</span>    }</div>
+<div class="line"><span class="lineno">  143</span> </div>
+<div class="line"><span class="lineno">  144</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
+<div class="line"><span class="lineno">  145</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1server_1_1RoomStorage_html_a60ddd20d836bcba2269b81bec626c235"><div class="ttname"><a href="../../db/d96/classnexilis_1_1server_1_1RoomStorage.html#a60ddd20d836bcba2269b81bec626c235">nexilis::server::RoomStorage::remove</a></div><div class="ttdeci">static bool remove(uint64_t id)</div><div class="ttdoc">Remove from future lookups. Existing handles keep the room alive.</div><div class="ttdef"><b>Definition</b> <a href="../../df/d00/room__storage_8cc_source.html#l00125">room_storage.cc:125</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
@@ -2562,7 +2584,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   76</span>    }</div>
 <div class="line"><span class="lineno">   77</span>}</div>
 <div class="ttc" id="aclassnexilis_1_1Object2D_html"><div class="ttname"><a href="../../de/d8f/classnexilis_1_1Object2D.html">nexilis::Object2D</a></div><div class="ttdef"><b>Definition</b> <a href="../../d9/d28/object__2d_8hh_source.html#l00026">object_2d.hh:27</a></div></div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_aa643b683d20917d0bdb307471433e392"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#aa643b683d20917d0bdb307471433e392">nexilis::server::RoomLimits::getMaxObjectsPerRoom</a></div><div class="ttdeci">std::size_t getMaxObjectsPerRoom() const</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00057">room_limits.hh:57</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_aa643b683d20917d0bdb307471433e392"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#aa643b683d20917d0bdb307471433e392">nexilis::server::RoomLimits::getMaxObjectsPerRoom</a></div><div class="ttdeci">std::size_t getMaxObjectsPerRoom() const</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00062">room_limits.hh:62</a></div></div>
 <div class="ttc" id="agroup__FrontConversions_html_ga8d1b1a673789c515f56504d33f4b7ba6"><div class="ttname"><a href="../../dc/dc3/group__FrontConversions.html#ga8d1b1a673789c515f56504d33f4b7ba6">nexilis::Util::vector2fFromFront</a></div><div class="ttdeci">static Vector2f vector2fFromFront(const nx_data &amp;vec)</div><div class="ttdef"><b>Definition</b> <a href="../../d9/d6f/util_8cc_source.html#l00472">util.cc:472</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_1_1validation_html_a0aa3629003ab583977853d4ea0cf0de9"><div class="ttname"><a href="../../d3/db2/namespacenexilis_1_1server_1_1validation.html#a0aa3629003ab583977853d4ea0cf0de9">nexilis::server::validation::isValidDimensions</a></div><div class="ttdeci">bool isValidDimensions(const Vector2f &amp;dimensions)</div><div class="ttdef"><b>Definition</b> <a href="../../d4/d4d/validation_8hh_source.html#l00096">validation.hh:96</a></div></div>
 <div class="ttc" id="anamespacenexilis_1_1server_1_1validation_html_a43e1f6ed0e4a13168ede22a2b81b1064"><div class="ttname"><a href="../../d3/db2/namespacenexilis_1_1server_1_1validation.html#a43e1f6ed0e4a13168ede22a2b81b1064">nexilis::server::validation::isValidOptionalAssetPath</a></div><div class="ttdeci">bool isValidOptionalAssetPath(std::string_view path)</div><div class="ttdoc">An empty asset path means &quot;no asset&quot;, which is valid for room objects.</div><div class="ttdef"><b>Definition</b> <a href="../../d4/d4d/validation_8hh_source.html#l00064">validation.hh:64</a></div></div>
@@ -5745,7 +5767,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   35</span>    <span class="keyword">auto</span> payload = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">Util::removeAmountOfBytesFromVector</a>(args.getData(), 3);</div>
 <div class="line"><span class="lineno">   36</span>    std::string team = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a62d9441f50a65ef0cd3c2040be81d746">Util::convertToString</a>(payload);</div>
 <div class="line"><span class="lineno">   37</span> </div>
-<div class="line"><span class="lineno">   38</span>    <span class="keywordflow">if</span> (team != <span class="stringliteral">&quot;Terrorist&quot;</span> &amp;&amp; team != <span class="stringliteral">&quot;Counter Terrorist&quot;</span>)</div>
+<div class="line"><span class="lineno">   38</span>    <span class="keywordflow">if</span> (team.empty() || team.size() &gt; 64 || team.find(<span class="charliteral">&#39;\0&#39;</span>) != std::string::npos)</div>
 <div class="line"><span class="lineno">   39</span>    {</div>
 <div class="line"><span class="lineno">   40</span>        <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a191e4c013bad219e746e8e56682d65e1">Log::warning</a>(<span class="stringliteral">&quot;Set team: Unknown team &#39;&quot;</span>, team, <span class="stringliteral">&quot;&#39; from user &quot;</span>, user.getId());</div>
 <div class="line"><span class="lineno">   41</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
@@ -5758,28 +5780,26 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   48</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a3ee28fe1a60c95b89d29317f122c7021">CommandResult::failure</a>;</div>
 <div class="line"><span class="lineno">   49</span>    }</div>
 <div class="line"><span class="lineno">   50</span> </div>
-<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;canSelectTeam(user.getId()))</div>
+<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;trySelectTeam(user.getId(), team))</div>
 <div class="line"><span class="lineno">   52</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   53</span> </div>
-<div class="line"><span class="lineno">   54</span>    <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;setPlayerTeam(user.getId(), team);</div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">Log::info</a>(<span class="stringliteral">&quot;Player &quot;</span>, user.getId(), <span class="stringliteral">&quot; [&quot;</span>, user.getUsername(), <span class="stringliteral">&quot;] joined team &quot;</span>, team);</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    <span class="comment">// Announce the joining player&#39;s stats to the whole room so every client</span></div>
-<div class="line"><span class="lineno">   58</span>    <span class="comment">// can keep its local leaderboard table up to date...</span></div>
-<div class="line"><span class="lineno">   59</span>    <span class="keyword">auto</span> statsPayload = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">Command::createRoomLeaderboardCommand</a>(</div>
-<div class="line"><span class="lineno">   60</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId(), user,</div>
-<div class="line"><span class="lineno">   61</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">Command::playerStatsEntries</a>(*<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>, {user.getId()}), 0);</div>
-<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;broadcastToAll(statsPayload);</div>
-<div class="line"><span class="lineno">   63</span> </div>
-<div class="line"><span class="lineno">   64</span>    <span class="comment">// ...and seed the joining player with everyone currently in the room.</span></div>
-<div class="line"><span class="lineno">   65</span>    <span class="keyword">auto</span> fullPayload = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">Command::createRoomLeaderboardCommand</a>(</div>
-<div class="line"><span class="lineno">   66</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId(), user,</div>
-<div class="line"><span class="lineno">   67</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">Command::playerStatsEntries</a>(*<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>, <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients()),</div>
-<div class="line"><span class="lineno">   68</span>            args.getMessageId());</div>
-<div class="line"><span class="lineno">   69</span>    <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(fullPayload, user, args.getProtocol());</div>
-<div class="line"><span class="lineno">   70</span> </div>
-<div class="line"><span class="lineno">   71</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
-<div class="line"><span class="lineno">   72</span>}</div>
+<div class="line"><span class="lineno">   53</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">Log::info</a>(<span class="stringliteral">&quot;Player &quot;</span>, user.getId(), <span class="stringliteral">&quot; [&quot;</span>, user.getUsername(), <span class="stringliteral">&quot;] joined team &quot;</span>, team);</div>
+<div class="line"><span class="lineno">   54</span> </div>
+<div class="line"><span class="lineno">   55</span>    <span class="comment">// Announce the joining player&#39;s stats to the whole room so every client</span></div>
+<div class="line"><span class="lineno">   56</span>    <span class="comment">// can keep its local leaderboard table up to date...</span></div>
+<div class="line"><span class="lineno">   57</span>    <span class="keyword">auto</span> statsPayload = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">Command::createRoomLeaderboardCommand</a>(</div>
+<div class="line"><span class="lineno">   58</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId(), user,</div>
+<div class="line"><span class="lineno">   59</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">Command::playerStatsEntries</a>(*<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>, {user.getId()}), 0);</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;broadcastToAll(statsPayload);</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>    <span class="comment">// ...and seed the joining player with everyone currently in the room.</span></div>
+<div class="line"><span class="lineno">   63</span>    <span class="keyword">auto</span> fullPayload = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8631b008f64aeb1150a6ba0d6127d164">Command::createRoomLeaderboardCommand</a>(</div>
+<div class="line"><span class="lineno">   64</span>            <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getId(), user,</div>
+<div class="line"><span class="lineno">   65</span>            <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#acc25c71aa48b549e2626f4cf5431ae14">Command::playerStatsEntries</a>(*<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>, <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getClients()),</div>
+<div class="line"><span class="lineno">   66</span>            args.getMessageId());</div>
+<div class="line"><span class="lineno">   67</span>    <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(fullPayload, user, args.getProtocol());</div>
+<div class="line"><span class="lineno">   68</span> </div>
+<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
+<div class="line"><span class="lineno">   70</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -5972,40 +5992,41 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   91</span> </div>
 <div class="line"><span class="lineno">   92</span>    <span class="keyword">const</span> <span class="keyword">auto</span> shooterTeam = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerTeam(user.getId());</div>
 <div class="line"><span class="lineno">   93</span>    <span class="keyword">const</span> <span class="keyword">auto</span> targetTeam = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerTeam(targetId);</div>
-<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">if</span> (shooterTeam.empty() || targetTeam.empty() || shooterTeam == targetTeam)</div>
-<div class="line"><span class="lineno">   95</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   96</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;canDamage(user.getId(), targetId))</div>
-<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   98</span>    <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerHealth(user.getId()) &lt;= 0.0f)</div>
-<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">  100</span> </div>
-<div class="line"><span class="lineno">  101</span>    <span class="comment">// Only triggers a death when this hit actually brought the target from</span></div>
-<div class="line"><span class="lineno">  102</span>    <span class="comment">// alive to dead. Shots that land on an already-dead (not yet respawned)</span></div>
-<div class="line"><span class="lineno">  103</span>    <span class="comment">// player are no-ops, so a kill/death is never recorded twice.</span></div>
-<div class="line"><span class="lineno">  104</span>    <span class="keywordtype">bool</span> causedDeath = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;damagePlayer(targetId, damage);</div>
-<div class="line"><span class="lineno">  105</span>    <span class="keywordtype">float</span> newHealth = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerHealth(targetId);</div>
-<div class="line"><span class="lineno">  106</span> </div>
-<div class="line"><span class="lineno">  107</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">Log::info</a>(<span class="stringliteral">&quot;Player &quot;</span>, user.getId(), <span class="stringliteral">&quot; shot player &quot;</span>, targetId,</div>
-<div class="line"><span class="lineno">  108</span>              <span class="stringliteral">&quot; for &quot;</span>, damage, <span class="stringliteral">&quot; damage. HP: &quot;</span>, newHealth);</div>
-<div class="line"><span class="lineno">  109</span> </div>
-<div class="line"><span class="lineno">  110</span>    std::map&lt;std::string, boost::json::value&gt; params{</div>
-<div class="line"><span class="lineno">  111</span>            {<span class="stringliteral">&quot;target_id&quot;</span>, boost::json::value(targetId)},</div>
-<div class="line"><span class="lineno">  112</span>            {<span class="stringliteral">&quot;damage&quot;</span>, boost::json::value(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(damage))},</div>
-<div class="line"><span class="lineno">  113</span>            {<span class="stringliteral">&quot;new_health&quot;</span>, boost::json::value(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(newHealth))}};</div>
-<div class="line"><span class="lineno">  114</span> </div>
-<div class="line"><span class="lineno">  115</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(</div>
-<div class="line"><span class="lineno">  116</span>                <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(</div>
-<div class="line"><span class="lineno">  117</span>                        user.getRoomId(), user, args.getData(), params, args.getMessageId()),</div>
-<div class="line"><span class="lineno">  118</span>                user, args.getProtocol()) == <span class="keyword">false</span>)</div>
-<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8aed744da269cef0cd2c26401c63f58980">CommandResult::failed_room_send</a>;</div>
-<div class="line"><span class="lineno">  120</span> </div>
-<div class="line"><span class="lineno">  121</span>    <span class="keywordflow">if</span> (causedDeath)</div>
-<div class="line"><span class="lineno">  122</span>    {</div>
-<div class="line"><span class="lineno">  123</span>        <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;onPlayerDied(user.getId(), targetId);</div>
-<div class="line"><span class="lineno">  124</span>    }</div>
-<div class="line"><span class="lineno">  125</span> </div>
-<div class="line"><span class="lineno">  126</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
-<div class="line"><span class="lineno">  127</span>}</div>
+<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">if</span> (shooterTeam.empty() || targetTeam.empty() ||</div>
+<div class="line"><span class="lineno">   95</span>        (shooterTeam == targetTeam &amp;&amp; !<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;isTeamDamageEnabled()))</div>
+<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   97</span>    <span class="keywordflow">if</span> (!<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;canDamage(user.getId(), targetId))</div>
+<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">if</span> (<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerHealth(user.getId()) &lt;= 0.0f)</div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">  101</span> </div>
+<div class="line"><span class="lineno">  102</span>    <span class="comment">// Only triggers a death when this hit actually brought the target from</span></div>
+<div class="line"><span class="lineno">  103</span>    <span class="comment">// alive to dead. Shots that land on an already-dead (not yet respawned)</span></div>
+<div class="line"><span class="lineno">  104</span>    <span class="comment">// player are no-ops, so a kill/death is never recorded twice.</span></div>
+<div class="line"><span class="lineno">  105</span>    <span class="keywordtype">bool</span> causedDeath = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;damagePlayer(targetId, damage);</div>
+<div class="line"><span class="lineno">  106</span>    <span class="keywordtype">float</span> newHealth = <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;getPlayerHealth(targetId);</div>
+<div class="line"><span class="lineno">  107</span> </div>
+<div class="line"><span class="lineno">  108</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a66755adfac1917c8b8791a018f31c643">Log::info</a>(<span class="stringliteral">&quot;Player &quot;</span>, user.getId(), <span class="stringliteral">&quot; shot player &quot;</span>, targetId,</div>
+<div class="line"><span class="lineno">  109</span>              <span class="stringliteral">&quot; for &quot;</span>, damage, <span class="stringliteral">&quot; damage. HP: &quot;</span>, newHealth);</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>    std::map&lt;std::string, boost::json::value&gt; params{</div>
+<div class="line"><span class="lineno">  112</span>            {<span class="stringliteral">&quot;target_id&quot;</span>, boost::json::value(targetId)},</div>
+<div class="line"><span class="lineno">  113</span>            {<span class="stringliteral">&quot;damage&quot;</span>, boost::json::value(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(damage))},</div>
+<div class="line"><span class="lineno">  114</span>            {<span class="stringliteral">&quot;new_health&quot;</span>, boost::json::value(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(newHealth))}};</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(</div>
+<div class="line"><span class="lineno">  117</span>                <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#aebfc9a226b33efebbd8025f46fc94d87">Command::createRoomCommand</a>(</div>
+<div class="line"><span class="lineno">  118</span>                        user.getRoomId(), user, args.getData(), params, args.getMessageId()),</div>
+<div class="line"><span class="lineno">  119</span>                user, args.getProtocol()) == <span class="keyword">false</span>)</div>
+<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8aed744da269cef0cd2c26401c63f58980">CommandResult::failed_room_send</a>;</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>    <span class="keywordflow">if</span> (causedDeath)</div>
+<div class="line"><span class="lineno">  123</span>    {</div>
+<div class="line"><span class="lineno">  124</span>        <a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027bafef2576d54dbde017a3a8e4df699ef6d">room</a>-&gt;onPlayerDied(user.getId(), targetId);</div>
+<div class="line"><span class="lineno">  125</span>    }</div>
+<div class="line"><span class="lineno">  126</span> </div>
+<div class="line"><span class="lineno">  127</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
+<div class="line"><span class="lineno">  128</span>}</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -6160,7 +6181,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   38</span>                   ? <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a></div>
 <div class="line"><span class="lineno">   39</span>                   : <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8acb5e100e5a9a3e7f6d1fd97512215282">CommandResult::error</a>;</div>
 <div class="line"><span class="lineno">   40</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_ae358e954fbc75f4c9917a2c98af9a854"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#ae358e954fbc75f4c9917a2c98af9a854">nexilis::server::ClientStorage::updateId</a></div><div class="ttdeci">static bool updateId(User &amp;user, uint64_t id)</div><div class="ttdoc">Change a registered user's ID under the registry lock; reject collisions.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00119">client_storage.cc:119</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1server_1_1ClientStorage_html_ae358e954fbc75f4c9917a2c98af9a854"><div class="ttname"><a href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#ae358e954fbc75f4c9917a2c98af9a854">nexilis::server::ClientStorage::updateId</a></div><div class="ttdeci">static bool updateId(User &amp;user, uint64_t id)</div><div class="ttdoc">Change a registered user's ID under the registry lock; reject collisions.</div><div class="ttdef"><b>Definition</b> <a href="../../d6/d56/client__storage_8cc_source.html#l00129">client_storage.cc:129</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -6233,79 +6254,119 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d08/username_8cc_source.html#l00026">26</a> of file <a class="el" href="../../d7/d08/username_8cc_source.html">username.cc</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
-<div class="line"><span class="lineno">   28</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<span class="stringliteral">&quot;setting::general::username&quot;</span>, args);</div>
-<div class="line"><span class="lineno">   29</span>    <span class="keyword">const</span> <span class="keyword">auto</span> maximum = <a class="code hl_function" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3">RoomLimits::get</a>().<a class="code hl_function" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5e5201f55a637f70c1d104236a6ef5ee">getMaxUsernameLength</a>();</div>
-<div class="line"><span class="lineno">   30</span>    <span class="keywordflow">if</span> (maximum == 0 || args.getData().size() &lt; 3 || args.getData().size() - 3 &gt; maximum)</div>
-<div class="line"><span class="lineno">   31</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
-<div class="line"><span class="lineno">   32</span>    <span class="keyword">auto</span> payload = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">Util::removeAmountOfBytesFromVector</a>(args.getData(), 3);</div>
-<div class="line"><span class="lineno">   33</span>    std::string username = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a62d9441f50a65ef0cd3c2040be81d746">Util::convertToString</a>(payload);</div>
-<div class="line"><span class="lineno">   34</span> </div>
-<div class="line"><span class="lineno">   35</span>    <span class="comment">// Setting the username for internal client.</span></div>
-<div class="line"><span class="lineno">   36</span>    <span class="keyword">auto</span> client = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(args.getUser().getId());</div>
-<div class="line"><span class="lineno">   37</span>    <span class="keywordflow">if</span> (client)</div>
-<div class="line"><span class="lineno">   38</span>    {</div>
-<div class="line"><span class="lineno">   39</span>        client-&gt;setUsername(username);</div>
-<div class="line"><span class="lineno">   40</span>    }</div>
-<div class="line"><span class="lineno">   41</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   42</span>    {</div>
-<div class="line"><span class="lineno">   43</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8acb5e100e5a9a3e7f6d1fd97512215282">CommandResult::error</a>;</div>
-<div class="line"><span class="lineno">   44</span>    }</div>
-<div class="line"><span class="lineno">   45</span> </div>
-<div class="line"><span class="lineno">   46</span>    <span class="keyword">auto</span> data = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ac07fa7fe08cfa3955f7fdb9d3c2f7267">Command::clientMessageData</a>(<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027ba7dc22b2c6a992f0232345df41303f5ea">CommandType::setting</a>, <span class="stringliteral">&quot;username&quot;</span>, args.getMessageId(),</div>
-<div class="line"><span class="lineno">   47</span>                                           {{<span class="stringliteral">&quot;client_id&quot;</span>, boost::json::value(args.getUser().getId())},</div>
-<div class="line"><span class="lineno">   48</span>                                            {<span class="stringliteral">&quot;username&quot;</span>, boost::json::value(username)}});</div>
-<div class="line"><span class="lineno">   49</span> </div>
-<div class="line"><span class="lineno">   50</span>    <span class="comment">// Notify the room so peers can display this client&#39;s username.</span></div>
-<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">if</span> (client-&gt;getRoomId() != 0)</div>
-<div class="line"><span class="lineno">   52</span>    {</div>
-<div class="line"><span class="lineno">   53</span>        <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(data, args.getUser(), args.getProtocol());</div>
-<div class="line"><span class="lineno">   54</span>    }</div>
-<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   56</span>    {</div>
-<div class="line"><span class="lineno">   57</span>        <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(data, args.getUser(), args.getProtocol());</div>
-<div class="line"><span class="lineno">   58</span>    }</div>
-<div class="line"><span class="lineno">   59</span> </div>
-<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
-<div class="line"><span class="lineno">   61</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1server_1_1RoomLimits_html_a5e5201f55a637f70c1d104236a6ef5ee"><div class="ttname"><a href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5e5201f55a637f70c1d104236a6ef5ee">nexilis::server::RoomLimits::getMaxUsernameLength</a></div><div class="ttdeci">std::size_t getMaxUsernameLength() const</div><div class="ttdef"><b>Definition</b> <a href="../../d1/de9/room__limits_8hh_source.html#l00077">room_limits.hh:77</a></div></div>
+<p class="definition">Definition at line <a class="el" href="../../d7/d08/username_8cc_source.html#l00057">57</a> of file <a class="el" href="../../d7/d08/username_8cc_source.html">username.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>{</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982">Log::debug</a>(<span class="stringliteral">&quot;setting::general::username&quot;</span>, args);</div>
+<div class="line"><span class="lineno">   60</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; limits = <a class="code hl_function" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3">RoomLimits::get</a>();</div>
+<div class="line"><span class="lineno">   61</span>    <span class="keyword">const</span> <span class="keyword">auto</span> maximum = limits.getMaxUsernameLength();</div>
+<div class="line"><span class="lineno">   62</span>    <span class="keywordflow">if</span> (maximum == 0 || args.getData().size() &lt; 3 || args.getData().size() - 3 &gt; maximum)</div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   64</span>    <span class="keyword">auto</span> payload = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e">Util::removeAmountOfBytesFromVector</a>(args.getData(), 3);</div>
+<div class="line"><span class="lineno">   65</span>    std::string username = <a class="code hl_function" href="../../dd/de4/classnexilis_1_1Util.html#a62d9441f50a65ef0cd3c2040be81d746">Util::convertToString</a>(payload);</div>
+<div class="line"><span class="lineno">   66</span>    <span class="keywordflow">if</span> (hasInvalidUsernameBytes(username))</div>
+<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a1080ed39e08a161dc545804658700e33">CommandResult::invalid_input</a>;</div>
+<div class="line"><span class="lineno">   68</span> </div>
+<div class="line"><span class="lineno">   69</span>    <span class="comment">// Serialize validation and mutation so two clients cannot claim the same</span></div>
+<div class="line"><span class="lineno">   70</span>    <span class="comment">// name concurrently.</span></div>
+<div class="line"><span class="lineno">   71</span>    <span class="keyword">static</span> std::mutex usernameMutex;</div>
+<div class="line"><span class="lineno">   72</span>    std::lock_guard lock(usernameMutex);</div>
+<div class="line"><span class="lineno">   73</span> </div>
+<div class="line"><span class="lineno">   74</span>    <span class="keyword">const</span> <span class="keyword">auto</span> normalized = asciiLower(username);</div>
+<div class="line"><span class="lineno">   75</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; reserved = limits.getReservedUsernames();</div>
+<div class="line"><span class="lineno">   76</span>    <span class="keywordflow">if</span> (std::any_of(reserved.begin(), reserved.end(),</div>
+<div class="line"><span class="lineno">   77</span>                    [&amp;](<span class="keyword">const</span> std::string&amp; name)</div>
+<div class="line"><span class="lineno">   78</span>                    { return asciiLower(name) == normalized; }))</div>
+<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
+<div class="line"><span class="lineno">   80</span> </div>
+<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">if</span> (limits.areUsernamesUnique())</div>
+<div class="line"><span class="lineno">   82</span>    {</div>
+<div class="line"><span class="lineno">   83</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; client : ClientStorage::getAllClients())</div>
+<div class="line"><span class="lineno">   84</span>        {</div>
+<div class="line"><span class="lineno">   85</span>            <span class="keywordflow">if</span> (client-&gt;getId() == args.getUser().getId())</div>
+<div class="line"><span class="lineno">   86</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   87</span>            <span class="keywordflow">if</span> (asciiLower(client-&gt;getUsername()) == normalized)</div>
+<div class="line"><span class="lineno">   88</span>                <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
+<div class="line"><span class="lineno">   89</span>        }</div>
+<div class="line"><span class="lineno">   90</span>    }</div>
+<div class="line"><span class="lineno">   91</span> </div>
+<div class="line"><span class="lineno">   92</span>    <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; validator = limits.getUsernameValidator())</div>
+<div class="line"><span class="lineno">   93</span>    {</div>
+<div class="line"><span class="lineno">   94</span>        <span class="keywordflow">try</span></div>
+<div class="line"><span class="lineno">   95</span>        {</div>
+<div class="line"><span class="lineno">   96</span>            <span class="keywordflow">if</span> (!validator(username, args.getUser().getAccountId()))</div>
+<div class="line"><span class="lineno">   97</span>                <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a36fd540552b3b1b34e8f0bd8897cbf1e">CommandResult::unauthorized</a>;</div>
+<div class="line"><span class="lineno">   98</span>        }</div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">catch</span> (...)</div>
+<div class="line"><span class="lineno">  100</span>        {</div>
+<div class="line"><span class="lineno">  101</span>            <a class="code hl_function" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80">Log::error</a>(<span class="stringliteral">&quot;Username validator failed&quot;</span>);</div>
+<div class="line"><span class="lineno">  102</span>            <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8acb5e100e5a9a3e7f6d1fd97512215282">CommandResult::error</a>;</div>
+<div class="line"><span class="lineno">  103</span>        }</div>
+<div class="line"><span class="lineno">  104</span>    }</div>
+<div class="line"><span class="lineno">  105</span> </div>
+<div class="line"><span class="lineno">  106</span>    <span class="comment">// Setting the username for internal client.</span></div>
+<div class="line"><span class="lineno">  107</span>    <span class="keyword">auto</span> client = <a class="code hl_function" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503">ClientStorage::getClientById</a>(args.getUser().getId());</div>
+<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">if</span> (!client)</div>
+<div class="line"><span class="lineno">  109</span>        <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8acb5e100e5a9a3e7f6d1fd97512215282">CommandResult::error</a>;</div>
+<div class="line"><span class="lineno">  110</span>    client-&gt;setUsername(username);</div>
+<div class="line"><span class="lineno">  111</span> </div>
+<div class="line"><span class="lineno">  112</span>    <span class="keyword">auto</span> data = <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ac07fa7fe08cfa3955f7fdb9d3c2f7267">Command::clientMessageData</a>(<a class="code hl_enumvalue" href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027ba7dc22b2c6a992f0232345df41303f5ea">CommandType::setting</a>, <span class="stringliteral">&quot;username&quot;</span>, args.getMessageId(),</div>
+<div class="line"><span class="lineno">  113</span>                                           {{<span class="stringliteral">&quot;client_id&quot;</span>, boost::json::value(args.getUser().getId())},</div>
+<div class="line"><span class="lineno">  114</span>                                            {<span class="stringliteral">&quot;username&quot;</span>, boost::json::value(username)}});</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>    <span class="comment">// Notify the room so peers can display this client&#39;s username.</span></div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">if</span> (client-&gt;getRoomId() != 0)</div>
+<div class="line"><span class="lineno">  118</span>    {</div>
+<div class="line"><span class="lineno">  119</span>        <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ae1b6f4a7a7b7a3aa79c34d492d2cd786">Command::sendRoomCommand</a>(data, args.getUser(), args.getProtocol());</div>
+<div class="line"><span class="lineno">  120</span>    }</div>
+<div class="line"><span class="lineno">  121</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  122</span>    {</div>
+<div class="line"><span class="lineno">  123</span>        <a class="code hl_function" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a8dc941be1df851c4d426e39dcad676d1">Command::sendMessageToClient</a>(data, args.getUser(), args.getProtocol());</div>
+<div class="line"><span class="lineno">  124</span>    }</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>    <span class="keywordflow">return</span> <a class="code hl_enumvalue" href="../../d5/dc9/namespacenexilis_1_1server.html#ad2a6e9324ab4a6d38ffee623ce29a9d8a260ca9dd8a4577fc00b7bd5810298076">CommandResult::success</a>;</div>
+<div class="line"><span class="lineno">  127</span>}</div>
 <div class="ttc" id="anamespacenexilis_html_a8f790e76d29111011e1f71fb2b20027ba7dc22b2c6a992f0232345df41303f5ea"><div class="ttname"><a href="../../d8/d34/namespacenexilis.html#a8f790e76d29111011e1f71fb2b20027ba7dc22b2c6a992f0232345df41303f5ea">nexilis::CommandType::setting</a></div><div class="ttdeci">@ setting</div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../dc/dcd/structnexilis_1_1server_1_1ServerImpl_a2b966ab982b96ce50f2cabb471bd7b56_cgraph.png" border="0" usemap="#adc/dcd/structnexilis_1_1server_1_1ServerImpl_a2b966ab982b96ce50f2cabb471bd7b56_cgraph" alt=""/></div>
 <map name="adc/dcd/structnexilis_1_1server_1_1ServerImpl_a2b966ab982b96ce50f2cabb471bd7b56_cgraph" id="adc/dcd/structnexilis_1_1server_1_1ServerImpl_a2b966ab982b96ce50f2cabb471bd7b56_cgraph">
-<area shape="rect" title=" " alt="" coords="5,349,199,389"/>
+<area shape="rect" title=" " alt="" coords="5,399,199,439"/>
 <area shape="rect" href="../../da/d15/classnexilis_1_1server_1_1Command.html#ac07fa7fe08cfa3955f7fdb9d3c2f7267" title="Convert ClientMsgType to nx_data (and add a &#39; &#39;) as a last character." alt="" coords="267,57,456,97"/>
-<area shape="poly" title=" " alt="" coords="106,348,122,299,150,234,190,166,216,135,245,107,253,102,256,106,248,111,220,138,195,169,154,237,127,301,111,350"/>
+<area shape="poly" title=" " alt="" coords="104,398,117,341,143,262,162,220,184,179,212,141,245,107,253,101,256,106,248,111,216,144,189,182,166,223,148,264,122,342,109,399"/>
 <area shape="rect" href="../../dd/de4/classnexilis_1_1Util.html#a62d9441f50a65ef0cd3c2040be81d746" title="Convert nx_data to string." alt="" coords="278,121,445,161"/>
-<area shape="poly" title=" " alt="" coords="110,348,130,310,160,263,198,214,245,173,264,162,266,166,248,177,202,218,164,266,135,313,115,350"/>
+<area shape="poly" title=" " alt="" coords="107,398,123,351,152,290,192,226,217,197,245,171,264,159,267,164,248,175,221,200,196,229,156,293,128,353,112,400"/>
 <area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a8818a693340eed14a9110c9988eac982" title="All the overloaded printing functions." alt="" coords="289,186,433,211"/>
-<area shape="poly" title=" " alt="" coords="115,348,167,285,204,250,245,222,275,209,277,214,248,226,207,255,171,288,119,351"/>
-<area shape="rect" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3" title=" " alt="" coords="247,235,476,261"/>
-<area shape="poly" title=" " alt="" coords="126,347,179,308,246,271,270,262,272,267,248,276,182,312,129,351"/>
-<area shape="rect" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503" title="Retain the returned handle throughout the operation on the user." alt="" coords="256,285,467,325"/>
-<area shape="poly" title=" " alt="" coords="183,347,266,326,267,331,184,352"/>
-<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#ad025461696f36ad9e397171a8c8c37c0" title=" " alt="" coords="276,349,447,389"/>
-<area shape="poly" title=" " alt="" coords="199,367,262,367,262,372,199,372"/>
-<area shape="rect" href="../../dc/dcb/classnexilis_1_1BaseClient.html#a2ef1dddc83ce3e9f573e144673189546" title=" " alt="" coords="290,413,433,453"/>
-<area shape="poly" title=" " alt="" coords="184,387,277,410,276,415,183,392"/>
-<area shape="rect" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5e5201f55a637f70c1d104236a6ef5ee" title=" " alt="" coords="261,477,461,517"/>
-<area shape="poly" title=" " alt="" coords="130,387,183,426,248,463,266,470,263,475,245,468,180,430,127,392"/>
-<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#a8fe32f1095d007598edf936e5be53f1d" title=" " alt="" coords="276,541,447,581"/>
-<area shape="poly" title=" " alt="" coords="118,388,169,456,206,495,248,527,265,536,262,541,245,532,202,499,165,460,114,391"/>
-<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#ab0f8e94e52cb97cba7df5c6a44093e25" title=" " alt="" coords="276,605,447,645"/>
-<area shape="poly" title=" " alt="" coords="113,389,131,431,159,486,199,543,222,569,248,591,265,601,262,606,245,595,218,573,195,546,155,489,126,433,108,391"/>
-<area shape="rect" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e" title=" " alt="" coords="259,669,464,709"/>
-<area shape="poly" title=" " alt="" coords="110,389,124,442,151,515,169,553,191,590,218,625,248,655,255,660,252,664,245,659,214,629,187,593,164,555,146,517,119,444,105,390"/>
+<area shape="poly" title=" " alt="" coords="110,397,129,359,159,311,197,263,245,222,275,208,277,213,248,226,201,266,163,314,134,362,115,400"/>
+<area shape="rect" href="../../dc/dbc/classnexilis_1_1Log.html#a49959aac4210e93d1ccd1977e08dba80" title=" " alt="" coords="294,235,429,261"/>
+<area shape="poly" title=" " alt="" coords="115,397,167,334,204,300,245,271,279,257,281,262,248,276,207,304,171,338,119,400"/>
+<area shape="rect" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a738f19c0d18278e184ac06aff820a7a3" title=" " alt="" coords="247,285,476,310"/>
+<area shape="poly" title=" " alt="" coords="126,396,179,357,246,320,270,311,272,316,248,325,182,362,129,400"/>
+<area shape="rect" href="../../d4/d3a/classnexilis_1_1server_1_1User.html#aa2659eef2ff3a1a32606e32ae69b6a16" title="Stable application&#45;validated account identity; empty for legacy users." alt="" coords="285,335,437,375"/>
+<area shape="poly" title=" " alt="" coords="183,396,271,374,272,379,184,401"/>
+<area shape="rect" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#aaea84dd6f0296109d1c006d421650dc2" title="Snapshot of owning handles. This does not lock mutable user fields." alt="" coords="256,399,467,439"/>
+<area shape="poly" title=" " alt="" coords="199,416,242,416,242,421,199,421"/>
+<area shape="rect" href="../../da/de9/classnexilis_1_1server_1_1ClientStorage.html#acdb61fe86e1f6a500b143675bd774503" title="Retain the returned handle throughout the operation on the user." alt="" coords="256,463,467,503"/>
+<area shape="poly" title=" " alt="" coords="184,436,267,457,266,462,183,441"/>
+<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#ad025461696f36ad9e397171a8c8c37c0" title=" " alt="" coords="276,527,447,567"/>
+<area shape="poly" title=" " alt="" coords="130,437,183,475,248,512,266,520,263,525,245,517,180,479,127,441"/>
+<area shape="rect" href="../../dc/dcb/classnexilis_1_1BaseClient.html#a2ef1dddc83ce3e9f573e144673189546" title=" " alt="" coords="290,591,433,631"/>
+<area shape="poly" title=" " alt="" coords="118,437,169,506,206,544,248,576,278,591,276,596,245,581,202,548,165,509,114,440"/>
+<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#a8fe32f1095d007598edf936e5be53f1d" title=" " alt="" coords="276,655,447,695"/>
+<area shape="poly" title=" " alt="" coords="113,438,131,480,159,535,199,592,222,618,248,641,265,651,262,655,245,645,218,622,195,596,155,538,126,483,108,440"/>
+<area shape="rect" href="../../d9/df3/classnexilis_1_1server_1_1DefaultArgs.html#ab0f8e94e52cb97cba7df5c6a44093e25" title=" " alt="" coords="276,719,447,759"/>
+<area shape="poly" title=" " alt="" coords="110,438,124,492,151,564,169,602,191,640,218,674,248,705,265,715,262,720,245,709,214,678,187,643,164,605,146,566,119,493,105,440"/>
+<area shape="rect" href="../../dd/de4/classnexilis_1_1Util.html#a37837fd204fbf43eaacd572d621da92e" title=" " alt="" coords="259,783,464,823"/>
+<area shape="poly" title=" " alt="" coords="108,438,119,502,142,592,161,640,184,687,213,731,248,769,254,773,251,777,245,773,209,734,180,689,156,642,137,593,113,504,103,439"/>
 <area shape="rect" href="../../d9/d3d/group__BytevectorConversions.html#ga38e516c60d98cb71153ded26ce2b67e5" title=" " alt="" coords="531,29,698,69"/>
 <area shape="poly" title=" " alt="" coords="456,64,517,57,518,63,456,70"/>
 <area shape="rect" href="../../d7/de9/classnexilis_1_1Json.html#a176086cccd2bb63f85a178a5b7eca0bd" title=" " alt="" coords="524,94,705,119"/>
 <area shape="poly" title=" " alt="" coords="456,86,510,92,510,97,456,91"/>
 <area shape="poly" title=" " alt="" coords="568,30,565,20,572,10,589,5,615,3,644,6,660,13,658,18,643,11,615,8,590,10,575,15,570,21,573,28"/>
-<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="531,179,698,219"/>
-<area shape="poly" title=" " alt="" coords="433,196,518,196,518,201,433,201"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#aa9bd79fb1a1804924e3440947c6ab117" title="Send debug message." alt="" coords="531,176,698,216"/>
+<area shape="poly" title=" " alt="" coords="433,195,518,194,518,200,434,201"/>
+<area shape="rect" href="../../db/d91/classnexilis_1_1logger_1_1Logger.html#acc02567dd7e4103305110bafbfd40c08" title="Send error message." alt="" coords="531,240,698,280"/>
+<area shape="poly" title=" " alt="" coords="429,249,518,253,518,258,429,254"/>
 </map>
 </div>
 <div class="dynheader">

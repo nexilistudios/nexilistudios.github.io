@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -275,6 +275,8 @@ Functions</h2></td></tr>
 <tr class="separator:ab8a86026a82d3ecf2d7b5ba3ecf43acc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a602f3e732545ab368fb4531ff89cb01d" id="r_a602f3e732545ab368fb4531ff89cb01d"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/room__c_8cc.html#a602f3e732545ab368fb4531ff89cb01d">nexilis_communication_get_sender_id</a> (const <a class="el" href="../../df/d07/structnexilis__Communication.html">nexilis_Communication</a> *communication)</td></tr>
 <tr class="separator:a602f3e732545ab368fb4531ff89cb01d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd84366ca64623e4a59b723658d6d054" id="r_abd84366ca64623e4a59b723658d6d054"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d09/room__c_8cc.html#abd84366ca64623e4a59b723658d6d054">nexilis_communication_was_replayed</a> (const <a class="el" href="../../df/d07/structnexilis__Communication.html">nexilis_Communication</a> *communication)</td></tr>
+<tr class="separator:abd84366ca64623e4a59b723658d6d054"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="a428de0995606a0be8470e4c31e609fe3" name="a428de0995606a0be8470e4c31e609fe3"></a>
@@ -417,7 +419,7 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">  319</span>    }</div>
 <div class="line"><span class="lineno">  320</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  321</span>}</div>
-<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a64901692a18b26e2bdb03f0bf49e94fc"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">nexilis::client::Room::Communication::getId</a></div><div class="ttdeci">uint64_t getId() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00078">room.hh:78</a></div></div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_a64901692a18b26e2bdb03f0bf49e94fc"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a64901692a18b26e2bdb03f0bf49e94fc">nexilis::client::Room::Communication::getId</a></div><div class="ttdeci">uint64_t getId() const</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00084">room.hh:84</a></div></div>
 </div><!-- fragment --><div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -505,6 +507,41 @@ Here is the call graph for this function:</div>
 <map name="ad5/d09/room__c_8cc_a602f3e732545ab368fb4531ff89cb01d_cgraph" id="ad5/d09/room__c_8cc_a602f3e732545ab368fb4531ff89cb01d_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,179,45"/>
 <area shape="rect" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#a445c7eec0a7a702f29fcf0e5eee1a5e4" title=" " alt="" coords="227,5,445,45"/>
+<area shape="poly" title=" " alt="" coords="179,23,213,23,213,28,179,28"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abd84366ca64623e4a59b723658d6d054" name="abd84366ca64623e4a59b723658d6d054"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd84366ca64623e4a59b723658d6d054">&#9670;&#160;</a></span>nexilis_communication_was_replayed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool nexilis_communication_was_replayed </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/d07/structnexilis__Communication.html">nexilis_Communication</a> *&#160;</td>
+          <td class="paramname"><em>communication</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d5/d09/room__c_8cc_source.html#l00330">330</a> of file <a class="el" href="../../d5/d09/room__c_8cc_source.html">room_c.cc</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  331</span>{</div>
+<div class="line"><span class="lineno">  332</span>    <span class="keywordflow">return</span> communication &amp;&amp; communication-&gt;<a class="code hl_variable" href="../../df/d07/structnexilis__Communication.html#a450a2bb817d08ee50e1a2fc83310c2a4">communication</a> &amp;&amp;</div>
+<div class="line"><span class="lineno">  333</span>           communication-&gt;<a class="code hl_variable" href="../../df/d07/structnexilis__Communication.html#a450a2bb817d08ee50e1a2fc83310c2a4">communication</a>-&gt;<a class="code hl_function" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245">wasReplayed</a>();</div>
+<div class="line"><span class="lineno">  334</span>}</div>
+<div class="ttc" id="aclassnexilis_1_1client_1_1Room_1_1Communication_html_ac0cb3605ee52d8756dbc48d20bbd8245"><div class="ttname"><a href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245">nexilis::client::Room::Communication::wasReplayed</a></div><div class="ttdeci">bool wasReplayed() const</div><div class="ttdoc">True when the server sent this stored message on room join.</div><div class="ttdef"><b>Definition</b> <a href="../../d7/d99/client_2room_8hh_source.html#l00079">room.hh:79</a></div></div>
+</div><!-- fragment --><div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d5/d09/room__c_8cc_abd84366ca64623e4a59b723658d6d054_cgraph.png" border="0" usemap="#ad5/d09/room__c_8cc_abd84366ca64623e4a59b723658d6d054_cgraph" alt=""/></div>
+<map name="ad5/d09/room__c_8cc_abd84366ca64623e4a59b723658d6d054_cgraph" id="ad5/d09/room__c_8cc_abd84366ca64623e4a59b723658d6d054_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,179,45"/>
+<area shape="rect" href="../../de/d5b/classnexilis_1_1client_1_1Room_1_1Communication.html#ac0cb3605ee52d8756dbc48d20bbd8245" title="True when the server sent this stored message on room join." alt="" coords="227,5,455,45"/>
 <area shape="poly" title=" " alt="" coords="179,23,213,23,213,28,179,28"/>
 </map>
 </div>

@@ -1,31 +1,39 @@
 <map id="nexilis::server::ClientStorage::getAllClients" name="nexilis::server::ClientStorage::getAllClients">
-<area shape="rect" id="Node000001" title="Snapshot of owning handles. This does not lock mutable user fields." alt="" coords="772,309,983,349"/>
-<area shape="rect" id="Node000002" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a62494bb2dd0c80e8e20e33aa712748d1" title="Drop every active datagram transport of the given kind on stop." alt="" coords="502,165,719,205"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="834,304,782,270,723,236,662,208,665,203,725,231,785,265,837,299"/>
-<area shape="rect" id="Node000009" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a1579630f6d5ce660dd271816fa0441e6" title="Cancel remaining handshakes when the protocol stops." alt="" coords="502,245,719,285"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="779,309,694,288,695,283,781,303"/>
-<area shape="rect" id="Node000013" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a1b0ce5181d4092e523452f050874c1d7" title="Expire datagram transports that have been idle for too long." alt="" coords="497,309,724,349"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="758,332,724,332,724,327,758,327"/>
-<area shape="rect" id="Node000014" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ac7eb5c5c9a1c9637ab263c1020622bdf" title="Expire handshakes that never opened a session." alt="" coords="502,373,719,413"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="781,355,695,376,694,371,779,350"/>
-<area shape="rect" id="Node000015" href="$d6/dc0/classnexilis_1_1server_1_1ServerJson.html#a3409ea33f0fc844b8b1267f456cfdcb5" title=" " alt="" coords="515,437,706,477"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="840,360,787,395,725,428,694,440,692,435,723,423,784,390,837,355"/>
-<area shape="rect" id="Node000003" href="$df/ddc/classnexilis_1_1server_1_1af__inet_1_1UDPServer.html#a9f160f664a411ee41ab01634930ebe3f" title="NXProtocol::stop() implementation." alt="" coords="278,69,446,109"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="544,163,414,112,416,107,546,158"/>
-<area shape="rect" id="Node000006" href="$d0/d73/classnexilis_1_1server_1_1nxboost_1_1UDPServer.html#abc53a16b7207a2992af5e36f7d18b0cd" title="NXProtocol::stop() implementation." alt="" coords="275,165,449,205"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="488,188,450,188,450,183,488,183"/>
+<area shape="rect" id="Node000001" title="Snapshot of owning handles. This does not lock mutable user fields." alt="" coords="787,341,997,381"/>
+<area shape="rect" id="Node000002" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a62494bb2dd0c80e8e20e33aa712748d1" title="Drop every active datagram transport of the given kind on stop." alt="" coords="517,149,734,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="857,334,802,286,737,236,665,192,667,187,740,231,806,282,861,330"/>
+<area shape="rect" id="Node000009" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a1579630f6d5ce660dd271816fa0441e6" title="Cancel remaining handshakes when the protocol stops." alt="" coords="517,245,734,285"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="833,338,738,300,701,288,703,283,740,295,835,333"/>
+<area shape="rect" id="Node000013" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#a1b0ce5181d4092e523452f050874c1d7" title="Expire datagram transports that have been idle for too long." alt="" coords="512,309,739,349"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="773,350,739,346,739,340,773,344"/>
+<area shape="rect" id="Node000014" href="$de/df0/classnexilis_1_1server_1_1ServerProtocol.html#ac7eb5c5c9a1c9637ab263c1020622bdf" title="Expire handshakes that never opened a session." alt="" coords="517,373,734,413"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="773,378,734,383,734,378,773,373"/>
+<area shape="rect" id="Node000015" href="$d6/dc0/classnexilis_1_1server_1_1ServerJson.html#a3409ea33f0fc844b8b1267f456cfdcb5" title=" " alt="" coords="530,437,721,477"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="835,390,740,428,703,440,701,435,738,423,833,385"/>
+<area shape="rect" id="Node000016" href="$dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a2b966ab982b96ce50f2cabb471bd7b56" title=" " alt="" coords="529,501,722,541"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="865,393,810,444,776,469,740,492,712,504,710,499,737,487,773,465,806,439,861,389"/>
+<area shape="rect" id="Node000003" href="$df/ddc/classnexilis_1_1server_1_1af__inet_1_1UDPServer.html#a9f160f664a411ee41ab01634930ebe3f" title="NXProtocol::stop() implementation." alt="" coords="285,69,453,109"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="546,148,433,112,435,107,548,142"/>
+<area shape="rect" id="Node000006" href="$d0/d73/classnexilis_1_1server_1_1nxboost_1_1UDPServer.html#abc53a16b7207a2992af5e36f7d18b0cd" title="NXProtocol::stop() implementation." alt="" coords="282,149,457,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="503,172,457,172,457,167,503,167"/>
 <area shape="rect" id="Node000004" href="$df/ddc/classnexilis_1_1server_1_1af__inet_1_1UDPServer.html#abeef8102fec80fb7e42fe3745083a21f" title="Move assignment operator." alt="" coords="13,5,219,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="271,68,193,48,194,43,272,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="276,68,195,48,196,43,277,63"/>
 <area shape="rect" id="Node000005" href="$df/ddc/classnexilis_1_1server_1_1af__inet_1_1UDPServer.html#a50bf92a30646e072df669e53bacfeea0" title="Destructor." alt="" coords="5,69,227,109"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="264,92,227,92,227,87,264,87"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="272,92,227,92,227,87,272,87"/>
 <area shape="rect" id="Node000007" href="$d0/d73/classnexilis_1_1server_1_1nxboost_1_1UDPServer.html#a31d5dc5934fcde97b0e6c9afa4ea755a" title="Move assignment operator." alt="" coords="29,133,203,173"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="260,175,203,167,204,162,261,170"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="268,166,204,162,204,156,268,160"/>
 <area shape="rect" id="Node000008" href="$d0/d73/classnexilis_1_1server_1_1nxboost_1_1UDPServer.html#a4642f3d0d8ed9baf31087321b6e0948b" title="Destructor." alt="" coords="21,197,211,237"/>
-<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="262,201,211,208,210,202,261,196"/>
-<area shape="rect" id="Node000010" href="$d6/d58/classnexilis_1_1server_1_1nxboost_1_1TCPServer.html#a25730adef60b0adcd5a4d1d408d02244" title="NXProtocol::stop() implementation." alt="" coords="275,261,449,301"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="488,276,450,278,449,273,488,271"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="269,191,212,202,211,197,268,186"/>
+<area shape="rect" id="Node000010" href="$d6/d58/classnexilis_1_1server_1_1nxboost_1_1TCPServer.html#a25730adef60b0adcd5a4d1d408d02244" title="NXProtocol::stop() implementation." alt="" coords="282,261,457,301"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="503,276,457,279,457,273,503,270"/>
 <area shape="rect" id="Node000011" href="$d6/d58/classnexilis_1_1server_1_1nxboost_1_1TCPServer.html#a7523a615b69382cd9fd719034423d13e" title="Move assignment operator." alt="" coords="29,261,203,301"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="261,284,203,284,203,279,261,279"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="268,284,204,284,204,279,268,279"/>
 <area shape="rect" id="Node000012" href="$d6/d58/classnexilis_1_1server_1_1nxboost_1_1TCPServer.html#a82fccf956c3f0110a339642081ff9c68" title="Destructor." alt="" coords="25,325,207,365"/>
-<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="272,307,194,328,193,323,271,302"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="277,307,196,328,195,323,276,302"/>
+<area shape="rect" id="Node000017" href="$da/d15/classnexilis_1_1server_1_1Command.html#a205831cf4657d0a80391beba1cfd953d" title=" " alt="" coords="275,501,464,541"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="515,524,464,524,464,519,515,519"/>
+<area shape="rect" id="Node000018" href="$da/d15/classnexilis_1_1server_1_1Command.html#a523ea35f6efde10413e9718e50a96e70" title=" " alt="" coords="21,469,211,509"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="261,510,210,504,211,499,262,505"/>
+<area shape="rect" id="Node000019" href="$d2/ddb/classnexilis_1_1CommandSpec.html#aef29f82a5d0156d94bc168e0ee7fdeb0" title="Shorthand for server&#45;side command dispatch." alt="" coords="31,533,201,573"/>
+<area shape="poly" id="edge18_Node000017_Node000019" title=" " alt="" coords="261,538,202,545,201,540,261,532"/>
 </map>

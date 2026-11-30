@@ -1,9 +1,17 @@
 <map id="nexilis::udp_auth::makeSession" name="nexilis::udp_auth::makeSession">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,147,45"/>
-<area shape="rect" id="Node000002" href="$dc/dfa/namespacenexilis_1_1message__auth.html#ad2fb5d3e62f9c5f3575c57b5fd4277bf" title=" " alt="" coords="195,5,363,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,23,181,23,181,28,147,28"/>
-<area shape="rect" id="Node000003" href="$dc/dfa/namespacenexilis_1_1message__auth.html#a3bffff3bf649a82f183135f488be12f9" title=" " alt="" coords="411,13,608,38"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="363,23,397,23,397,28,363,28"/>
-<area shape="rect" id="Node000004" href="$dc/dfa/namespacenexilis_1_1message__auth.html#ab8ae1f049786d898466a6d38b12efae4" title=" " alt="" coords="656,5,824,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="608,23,642,23,642,28,608,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,147,95"/>
+<area shape="rect" id="Node000002" href="$d0/dd2/namespacenexilis_1_1crypto.html#a93344453594f582e84c06d4226ef3862" title=" " alt="" coords="195,5,365,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,53,220,32,222,37,148,58"/>
+<area shape="rect" id="Node000003" href="$db/d44/namespacenexilis_1_1udp__auth.html#a3d3b220f9f75874ee369f79656539a00" title=" " alt="" coords="209,55,351,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,73,196,73,196,78,147,78"/>
+<area shape="rect" id="Node000006" href="$dc/dfa/namespacenexilis_1_1message__auth.html#ad2fb5d3e62f9c5f3575c57b5fd4277bf" title=" " alt="" coords="196,119,364,159"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="141,93,203,113,202,118,140,98"/>
+<area shape="rect" id="Node000004" href="$db/d44/namespacenexilis_1_1udp__auth.html#a8ebdfdbacb3e3300981bb53464c13439" title=" " alt="" coords="441,55,583,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="351,73,428,73,428,78,351,78"/>
+<area shape="rect" id="Node000005" href="$db/d44/namespacenexilis_1_1udp__auth.html#aa1f541692b6481211358719845a76ad3" title=" " alt="" coords="672,55,813,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="583,73,658,73,658,78,583,78"/>
+<area shape="rect" id="Node000007" href="$dc/dfa/namespacenexilis_1_1message__auth.html#a3bffff3bf649a82f183135f488be12f9" title=" " alt="" coords="413,127,611,152"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="364,137,400,137,400,142,364,142"/>
+<area shape="rect" id="Node000008" href="$dc/dfa/namespacenexilis_1_1message__auth.html#ab8ae1f049786d898466a6d38b12efae4" title=" " alt="" coords="659,119,827,159"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="611,137,645,137,645,142,611,142"/>
 </map>

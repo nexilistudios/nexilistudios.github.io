@@ -21,7 +21,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.11-unstable</span>
+   <div id="projectname">nexilis<span id="projectnumber">&#160;0.0.12-unstable</span>
    </div>
    <div id="projectbrief">Nexilis Client/Server API documentation.</div>
   </td>
@@ -75,6 +75,7 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="../../d6/ddb/classnexilis_1_1server_1_1RoomLimits-members.html">List of all members</a>  </div>
@@ -84,6 +85,11 @@ $(function() {
 
 <p><code>#include &lt;<a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>&gt;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a9dee33fdd470833f0526fdf2445c30d4" id="r_a9dee33fdd470833f0526fdf2445c30d4"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">UsernameValidator</a> = std::function&lt; bool(std::string_view, std::string_view)&gt;</td></tr>
+<tr class="separator:a9dee33fdd470833f0526fdf2445c30d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a942d08a30d11c603b3a1b1953a19186a" id="r_a942d08a30d11c603b3a1b1953a19186a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a942d08a30d11c603b3a1b1953a19186a">setMaxRooms</a> (std::size_t maxRooms)</td></tr>
@@ -111,6 +117,20 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a91de29c15ff97f977f01a6762a24c3b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5e5201f55a637f70c1d104236a6ef5ee" id="r_a5e5201f55a637f70c1d104236a6ef5ee"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5e5201f55a637f70c1d104236a6ef5ee">getMaxUsernameLength</a> () const</td></tr>
 <tr class="separator:a5e5201f55a637f70c1d104236a6ef5ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1d5a2eb47d6a0bb5dd664ca010dbcce" id="r_ab1d5a2eb47d6a0bb5dd664ca010dbcce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#ab1d5a2eb47d6a0bb5dd664ca010dbcce">setUsernameValidator</a> (<a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">UsernameValidator</a> validator)</td></tr>
+<tr class="separator:ab1d5a2eb47d6a0bb5dd664ca010dbcce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add48da1db63e68ebd68bd167d979dfc6" id="r_add48da1db63e68ebd68bd167d979dfc6"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">UsernameValidator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#add48da1db63e68ebd68bd167d979dfc6">getUsernameValidator</a> () const</td></tr>
+<tr class="separator:add48da1db63e68ebd68bd167d979dfc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82c70a6ac2ece8315c3c1c9ee3987848" id="r_a82c70a6ac2ece8315c3c1c9ee3987848"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a82c70a6ac2ece8315c3c1c9ee3987848">setReservedUsernames</a> (std::unordered_set&lt; std::string &gt; names)</td></tr>
+<tr class="separator:a82c70a6ac2ece8315c3c1c9ee3987848"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0efd3850f669045bac15c0a310f82a24" id="r_a0efd3850f669045bac15c0a310f82a24"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a0efd3850f669045bac15c0a310f82a24">addReservedUsername</a> (std::string name)</td></tr>
+<tr class="separator:a0efd3850f669045bac15c0a310f82a24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5dcb34be3cd45e0930e6563518f2e5dd" id="r_a5dcb34be3cd45e0930e6563518f2e5dd"><td class="memItemLeft" align="right" valign="top">const std::unordered_set&lt; std::string &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5dcb34be3cd45e0930e6563518f2e5dd">getReservedUsernames</a> () const</td></tr>
+<tr class="separator:a5dcb34be3cd45e0930e6563518f2e5dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a919936899a4d27fdc3206d2206a9ba60" id="r_a919936899a4d27fdc3206d2206a9ba60"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a919936899a4d27fdc3206d2206a9ba60">setUsernamesUnique</a> (bool unique)</td></tr>
+<tr class="separator:a919936899a4d27fdc3206d2206a9ba60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d9af61ccc04d4bacb9c24708ae6f84b" id="r_a5d9af61ccc04d4bacb9c24708ae6f84b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a5d9af61ccc04d4bacb9c24708ae6f84b">areUsernamesUnique</a> () const</td></tr>
+<tr class="separator:a5d9af61ccc04d4bacb9c24708ae6f84b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -124,8 +144,26 @@ Static Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Limits the server enforces on client-created rooms and room resources. Every limit has a default and is configurable through the server's <a class="el" href="../../d2/da3/classnexilis_1_1server_1_1ServerConfig.html">ServerConfig</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00029">29</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-</div><h2 class="groupheader">Member Function Documentation</h2>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00034">34</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+</div><h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="a9dee33fdd470833f0526fdf2445c30d4" name="a9dee33fdd470833f0526fdf2445c30d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dee33fdd470833f0526fdf2445c30d4">&#9670;&#160;</a></span>UsernameValidator</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">nexilis::server::RoomLimits::UsernameValidator</a> =  std::function&lt;bool(std::string_view, std::string_view)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Additional policy for client-requested usernames. The library always rejects empty names, NUL bytes, and control characters before calling this validator. The account ID is empty for unauthenticated sessions. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00090">90</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
 <a id="ad34b08ecbf7002d03dd64969496e76d0" name="ad34b08ecbf7002d03dd64969496e76d0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad34b08ecbf7002d03dd64969496e76d0">&#9670;&#160;</a></span>_initialize()</h2>
 
@@ -151,10 +189,10 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Bind the limits the static command handlers enforce. The pointer is refreshed on every dispatch so a fresh <a class="el" href="../../da/d15/classnexilis_1_1server_1_1Command.html">Command</a> does not leave handlers reading a destroyed configuration's limits. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00092">92</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   93</span>    {</div>
-<div class="line"><span class="lineno">   94</span>        m_limits = &amp;limits;</div>
-<div class="line"><span class="lineno">   95</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00136">136</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  137</span>    {</div>
+<div class="line"><span class="lineno">  138</span>        m_limits = &amp;limits;</div>
+<div class="line"><span class="lineno">  139</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -170,6 +208,67 @@ Here is the caller graph for this function:</div>
 </map>
 </div>
 
+</div>
+</div>
+<a id="a0efd3850f669045bac15c0a310f82a24" name="a0efd3850f669045bac15c0a310f82a24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0efd3850f669045bac15c0a310f82a24">&#9670;&#160;</a></span>addReservedUsername()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::RoomLimits::addReservedUsername </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00106">106</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  107</span>    {</div>
+<div class="line"><span class="lineno">  108</span>        m_reservedUsernames.insert(std::move(name));</div>
+<div class="line"><span class="lineno">  109</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a5d9af61ccc04d4bacb9c24708ae6f84b" name="a5d9af61ccc04d4bacb9c24708ae6f84b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d9af61ccc04d4bacb9c24708ae6f84b">&#9670;&#160;</a></span>areUsernamesUnique()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool nexilis::server::RoomLimits::areUsernamesUnique </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00121">121</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>    {</div>
+<div class="line"><span class="lineno">  123</span>        <span class="keywordflow">return</span> m_usernamesUnique;</div>
+<div class="line"><span class="lineno">  124</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a738f19c0d18278e184ac06aff820a7a3" name="a738f19c0d18278e184ac06aff820a7a3"></a>
@@ -196,11 +295,11 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>The limits the static command handlers enforce, or the defaults when no configuration has been bound yet. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00099">99</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  100</span>    {</div>
-<div class="line"><span class="lineno">  101</span>        <span class="keyword">static</span> <span class="keyword">const</span> RoomLimits defaults;</div>
-<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span> m_limits ? *m_limits : defaults;</div>
-<div class="line"><span class="lineno">  103</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00143">143</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  144</span>    {</div>
+<div class="line"><span class="lineno">  145</span>        <span class="keyword">static</span> <span class="keyword">const</span> RoomLimits defaults;</div>
+<div class="line"><span class="lineno">  146</span>        <span class="keywordflow">return</span> m_limits ? *m_limits : defaults;</div>
+<div class="line"><span class="lineno">  147</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -261,10 +360,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00067">67</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   68</span>    {</div>
-<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span> m_maxGameItemsPerRoom;</div>
-<div class="line"><span class="lineno">   70</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00072">72</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>    {</div>
+<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">return</span> m_maxGameItemsPerRoom;</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -307,10 +406,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00057">57</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>        <span class="keywordflow">return</span> m_maxObjectsPerRoom;</div>
-<div class="line"><span class="lineno">   60</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00062">62</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   63</span>    {</div>
+<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">return</span> m_maxObjectsPerRoom;</div>
+<div class="line"><span class="lineno">   65</span>    }</div>
 </div><!-- fragment --><div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -362,10 +461,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00037">37</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   38</span>    {</div>
-<div class="line"><span class="lineno">   39</span>        <span class="keywordflow">return</span> m_maxRooms;</div>
-<div class="line"><span class="lineno">   40</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00042">42</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   43</span>    {</div>
+<div class="line"><span class="lineno">   44</span>        <span class="keywordflow">return</span> m_maxRooms;</div>
+<div class="line"><span class="lineno">   45</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -392,10 +491,10 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00047">47</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   48</span>    {</div>
-<div class="line"><span class="lineno">   49</span>        <span class="keywordflow">return</span> m_maxRoomsPerClient;</div>
-<div class="line"><span class="lineno">   50</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00052">52</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   53</span>    {</div>
+<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">return</span> m_maxRoomsPerClient;</div>
+<div class="line"><span class="lineno">   55</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -422,27 +521,71 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00077">77</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   78</span>    {</div>
-<div class="line"><span class="lineno">   79</span>        <span class="keywordflow">return</span> m_maxUsernameLength;</div>
-<div class="line"><span class="lineno">   80</span>    }</div>
-</div><!-- fragment --><div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><img src="../../d9/d73/classnexilis_1_1server_1_1RoomLimits_a5e5201f55a637f70c1d104236a6ef5ee_icgraph.png" border="0" usemap="#ad9/d73/classnexilis_1_1server_1_1RoomLimits_a5e5201f55a637f70c1d104236a6ef5ee_icgraph" alt=""/></div>
-<map name="ad9/d73/classnexilis_1_1server_1_1RoomLimits_a5e5201f55a637f70c1d104236a6ef5ee_icgraph" id="ad9/d73/classnexilis_1_1server_1_1RoomLimits_a5e5201f55a637f70c1d104236a6ef5ee_icgraph">
-<area shape="rect" title=" " alt="" coords="721,37,921,77"/>
-<area shape="rect" href="../../dc/dcd/structnexilis_1_1server_1_1ServerImpl.html#a2b966ab982b96ce50f2cabb471bd7b56" title=" " alt="" coords="480,37,673,77"/>
-<area shape="poly" title=" " alt="" coords="708,60,673,60,673,55,708,55"/>
-<area shape="rect" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a205831cf4657d0a80391beba1cfd953d" title=" " alt="" coords="243,37,432,77"/>
-<area shape="poly" title=" " alt="" coords="466,60,432,60,432,55,466,55"/>
-<area shape="rect" href="../../da/d15/classnexilis_1_1server_1_1Command.html#a523ea35f6efde10413e9718e50a96e70" title=" " alt="" coords="5,5,195,45"/>
-<area shape="poly" title=" " alt="" coords="229,45,194,41,195,35,230,40"/>
-<area shape="rect" href="../../d2/ddb/classnexilis_1_1CommandSpec.html#aef29f82a5d0156d94bc168e0ee7fdeb0" title="Shorthand for server&#45;side command dispatch." alt="" coords="15,69,185,109"/>
-<area shape="poly" title=" " alt="" coords="230,75,186,80,185,75,229,69"/>
-</map>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00082">82</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>    {</div>
+<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">return</span> m_maxUsernameLength;</div>
+<div class="line"><span class="lineno">   85</span>    }</div>
+</div><!-- fragment -->
 </div>
+</div>
+<a id="a5dcb34be3cd45e0930e6563518f2e5dd" name="a5dcb34be3cd45e0930e6563518f2e5dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dcb34be3cd45e0930e6563518f2e5dd">&#9670;&#160;</a></span>getReservedUsernames()</h2>
 
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::unordered_set&lt; std::string &gt; &amp; nexilis::server::RoomLimits::getReservedUsernames </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00110">110</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  111</span>    {</div>
+<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">return</span> m_reservedUsernames;</div>
+<div class="line"><span class="lineno">  113</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="add48da1db63e68ebd68bd167d979dfc6" name="add48da1db63e68ebd68bd167d979dfc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add48da1db63e68ebd68bd167d979dfc6">&#9670;&#160;</a></span>getUsernameValidator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">UsernameValidator</a> &amp; nexilis::server::RoomLimits::getUsernameValidator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00095">95</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   96</span>    {</div>
+<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">return</span> m_usernameValidator;</div>
+<div class="line"><span class="lineno">   98</span>    }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a2a2f1dd8d2f64a5668cdb0adddbbaf24" name="a2a2f1dd8d2f64a5668cdb0adddbbaf24"></a>
@@ -469,10 +612,10 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 <p>Whether the limits the static command handlers enforce have been bound to a live configuration. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00084">84</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>    {</div>
-<div class="line"><span class="lineno">   86</span>        <span class="keywordflow">return</span> m_limits != <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">   87</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00128">128</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  129</span>    {</div>
+<div class="line"><span class="lineno">  130</span>        <span class="keywordflow">return</span> m_limits != <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  131</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -502,10 +645,10 @@ Here is the caller graph for this function:</div>
 
 <p>Maximum GameItemsPerRoom; zero rejects client requests for this resource. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00063">63</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   64</span>    {</div>
-<div class="line"><span class="lineno">   65</span>        m_maxGameItemsPerRoom = value;</div>
-<div class="line"><span class="lineno">   66</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00068">68</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>    {</div>
+<div class="line"><span class="lineno">   70</span>        m_maxGameItemsPerRoom = value;</div>
+<div class="line"><span class="lineno">   71</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -535,10 +678,10 @@ Here is the caller graph for this function:</div>
 
 <p>Maximum ObjectsPerRoom; zero rejects client requests for this resource. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00053">53</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   54</span>    {</div>
-<div class="line"><span class="lineno">   55</span>        m_maxObjectsPerRoom = value;</div>
-<div class="line"><span class="lineno">   56</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00058">58</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>    {</div>
+<div class="line"><span class="lineno">   60</span>        m_maxObjectsPerRoom = value;</div>
+<div class="line"><span class="lineno">   61</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -568,10 +711,10 @@ Here is the caller graph for this function:</div>
 
 <p>Maximum number of rooms the server keeps at once. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00033">33</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   34</span>    {</div>
-<div class="line"><span class="lineno">   35</span>        m_maxRooms = maxRooms;</div>
-<div class="line"><span class="lineno">   36</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00038">38</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   39</span>    {</div>
+<div class="line"><span class="lineno">   40</span>        m_maxRooms = maxRooms;</div>
+<div class="line"><span class="lineno">   41</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -601,10 +744,10 @@ Here is the caller graph for this function:</div>
 
 <p>Maximum number of rooms one client may create. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00043">43</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   44</span>    {</div>
-<div class="line"><span class="lineno">   45</span>        m_maxRoomsPerClient = maxRoomsPerClient;</div>
-<div class="line"><span class="lineno">   46</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00048">48</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   49</span>    {</div>
+<div class="line"><span class="lineno">   50</span>        m_maxRoomsPerClient = maxRoomsPerClient;</div>
+<div class="line"><span class="lineno">   51</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -634,10 +777,105 @@ Here is the caller graph for this function:</div>
 
 <p>Maximum UsernameLength; zero rejects client requests for this resource. </p>
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00073">73</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   74</span>    {</div>
-<div class="line"><span class="lineno">   75</span>        m_maxUsernameLength = value;</div>
-<div class="line"><span class="lineno">   76</span>    }</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00078">78</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   79</span>    {</div>
+<div class="line"><span class="lineno">   80</span>        m_maxUsernameLength = value;</div>
+<div class="line"><span class="lineno">   81</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a82c70a6ac2ece8315c3c1c9ee3987848" name="a82c70a6ac2ece8315c3c1c9ee3987848"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82c70a6ac2ece8315c3c1c9ee3987848">&#9670;&#160;</a></span>setReservedUsernames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::RoomLimits::setReservedUsernames </td>
+          <td>(</td>
+          <td class="paramtype">std::unordered_set&lt; std::string &gt;&#160;</td>
+          <td class="paramname"><em>names</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Names clients may not set for themselves. Comparisons are case-insensitive for ASCII names; server code may still assign them. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00102">102</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  103</span>    {</div>
+<div class="line"><span class="lineno">  104</span>        m_reservedUsernames = std::move(names);</div>
+<div class="line"><span class="lineno">  105</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a919936899a4d27fdc3206d2206a9ba60" name="a919936899a4d27fdc3206d2206a9ba60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a919936899a4d27fdc3206d2206a9ba60">&#9670;&#160;</a></span>setUsernamesUnique()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::RoomLimits::setUsernamesUnique </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>unique</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reject usernames already used by another live client. Comparison is case-insensitive for ASCII names. Disabled by default. </p>
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00117">117</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  118</span>    {</div>
+<div class="line"><span class="lineno">  119</span>        m_usernamesUnique = unique;</div>
+<div class="line"><span class="lineno">  120</span>    }</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ab1d5a2eb47d6a0bb5dd664ca010dbcce" name="ab1d5a2eb47d6a0bb5dd664ca010dbcce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1d5a2eb47d6a0bb5dd664ca010dbcce">&#9670;&#160;</a></span>setUsernameValidator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void nexilis::server::RoomLimits::setUsernameValidator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d9/d73/classnexilis_1_1server_1_1RoomLimits.html#a9dee33fdd470833f0526fdf2445c30d4">UsernameValidator</a>&#160;</td>
+          <td class="paramname"><em>validator</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de9/room__limits_8hh_source.html#l00091">91</a> of file <a class="el" href="../../d1/de9/room__limits_8hh_source.html">room_limits.hh</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   92</span>    {</div>
+<div class="line"><span class="lineno">   93</span>        m_usernameValidator = std::move(validator);</div>
+<div class="line"><span class="lineno">   94</span>    }</div>
 </div><!-- fragment -->
 </div>
 </div>

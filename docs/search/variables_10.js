@@ -1,11 +1,14 @@
 var searchData=
 [
-  ['tag_5fsize_0',['tag_size',['../dc/dfa/namespacenexilis_1_1message__auth.html#a1a932ed7c1e6f0209a0d14f3269ac53e',1,'nexilis::message_auth']]],
-  ['target_5fid_1',['target_id',['../d4/da4/structnexilis_1_1client_1_1ClientAPI_1_1DamageEvent.html#a73d35c9c4029201ef788dcfd9f71f217',1,'nexilis::client::ClientAPI::DamageEvent::target_id'],['../d2/df5/structnexilis_1_1client_1_1ClientAPI_1_1RespawnEvent.html#a0e599b9990a01faf357705cf38454438',1,'nexilis::client::ClientAPI::RespawnEvent::target_id']]],
-  ['targetid_2',['targetId',['../d6/d57/structnexilis_1_1server_1_1Room_1_1ShotHit.html#ab829eded77ad3a936fbd80c29e76bc38',1,'nexilis::server::Room::ShotHit']]],
-  ['team_3',['team',['../d6/d2f/structnexilis_1_1client_1_1ClientAPI_1_1LeaderboardEntry.html#a27a15f401e8b6ed82f5ab1f913d6d293',1,'nexilis::client::ClientAPI::LeaderboardEntry::team'],['../d2/dab/structnexilis_1_1client_1_1ClientAPI_1_1BombMatchEvent.html#a244becc40de61e312385cf6d14400edd',1,'nexilis::client::ClientAPI::BombMatchEvent::team']]],
-  ['terrorist_5fscore_4',['terrorist_score',['../d2/dab/structnexilis_1_1client_1_1ClientAPI_1_1BombMatchEvent.html#a03dfc313daac621ddb3fea0a9a437251',1,'nexilis::client::ClientAPI::BombMatchEvent']]],
-  ['token_5fsize_5',['token_size',['../db/d44/namespacenexilis_1_1udp__auth.html#adaedecfef98423fd40aa321748b99766',1,'nexilis::udp_auth']]],
-  ['transportactive_6',['transportActive',['../d6/d1f/structnexilis_1_1server_1_1User_1_1TransportStatus.html#a8597640a685d7e761d8f9bceb6a3b9cd',1,'nexilis::server::User::TransportStatus']]],
-  ['transportcount_7',['transportCount',['../d4/d3a/classnexilis_1_1server_1_1User.html#ab13ef2cc86d67d91d35ae66b9dc7ba12',1,'nexilis::server::User']]]
+  ['s_5fshutdownrequested_0',['s_shutdownRequested',['../de/d1b/classnexilis_1_1server_1_1SignalHandler.html#a9b6538b11a58c9db94e6313cd3bcf415',1,'nexilis::server::SignalHandler']]],
+  ['seconds_1',['seconds',['../d2/dab/structnexilis_1_1client_1_1ClientAPI_1_1BombMatchEvent.html#aefa5106944ade9960337c7905c880966',1,'nexilis::client::ClientAPI::BombMatchEvent']]],
+  ['sender_5fid_2',['sender_id',['../df/d45/structnexilis_1_1client_1_1ClientAPI_1_1ChatSnapshot.html#a9f2ea7371aa191963db3241d5a153af7',1,'nexilis::client::ClientAPI::ChatSnapshot']]],
+  ['serverdata_3',['serverData',['../d2/ddb/classnexilis_1_1CommandSpec.html#aec981188a1d5ff3e4c692c50ddbb09ec',1,'nexilis::CommandSpec']]],
+  ['session_4',['session',['../db/d44/namespacenexilis_1_1udp__auth.html#ae849a5db5bf868abc55dd820b6070f2b',1,'nexilis::udp_auth']]],
+  ['settings_5',['settings',['../d2/ddb/classnexilis_1_1CommandSpec.html#afc50e6b00cc7d7d6682756270bee864f',1,'nexilis::CommandSpec']]],
+  ['shooter_5fid_6',['shooter_id',['../d4/da4/structnexilis_1_1client_1_1ClientAPI_1_1DamageEvent.html#aec7f3dc6363890898f12faefad5417be',1,'nexilis::client::ClientAPI::DamageEvent::shooter_id'],['../da/d3c/structnexilis_1_1client_1_1ClientAPI_1_1Player2DShootEvent.html#a777ae637dc117c2f6ad9d7d0216078b7',1,'nexilis::client::ClientAPI::Player2DShootEvent::shooter_id']]],
+  ['socket_7',['socket',['../d0/de6/structnexilis_1_1server_1_1nxboost_1_1UDPServer_1_1SocketState.html#a585826ea64a2c4e231ae27839db2e993',1,'nexilis::server::nxboost::UDPServer::SocketState']]],
+  ['sound_8',['sound',['../dc/dfc/structnexilis_1_1client_1_1ClientAPI_1_1AudioEvent.html#a64abce5860e93e5069fea62a65589bca',1,'nexilis::client::ClientAPI::AudioEvent']]],
+  ['state_9',['state',['../d1/d4f/structnexilis_1_1client_1_1ClientAPI_1_1AnimationEvent.html#a93fce18250e6455cf806a4262546288c',1,'nexilis::client::ClientAPI::AnimationEvent']]],
+  ['status_10',['status',['../d7/d79/structnexilis_1_1client_1_1ClientAPI_1_1RemoteGameItemSnapshot.html#a7c790eb4892419a510351ba76dfeb8b5',1,'nexilis::client::ClientAPI::RemoteGameItemSnapshot']]]
 ];
